@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: Yılbaşı Hediye Rehberi (ilk ödevdeki GiftGuidePage; orijinal vans.com.tr/hediye-rehberi düzeni).
+// Organism: Yılbaşı Hediye Rehberi (orijinal vans.com.tr/hediye-rehberi düzeni).
 // Tam ekran video + "İlham almak için kaydır" → koyu zeminde iki eğik polaroid ve metin → "Ailemizle tanış"
 // → 4 aile bölümü (yapışkan aile fotoğrafı + hediye kartları) → "Daha Fazlasını Keşfet" ve "SSS" akordeonları.
 // Kartlar hediye önerisi sayfasını (/hediye-rehberi/<kişi>) açar.
