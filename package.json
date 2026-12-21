@@ -14,8 +14,7 @@
     "typecheck": "nuxi typecheck && tsc -p server-api/tsconfig.json",
     "test": "vitest run",
     "seed:firebase": "tsx scripts/seed-firebase.ts",
-    "git:gecmis": "node scripts/git-gecmisi.mjs",
-    "github:yukle": "node scripts/github-yukle.mjs"
+    "veri:aktar": "node scripts/veri-aktar.mjs ../src"
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.0",
