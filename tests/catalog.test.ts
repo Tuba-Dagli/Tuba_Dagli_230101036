@@ -60,6 +60,19 @@ describe('filtreleme, sıralama, sayfalama', () => {
     expect(typeTotal).toBe(db.products.length)
   })
 
+  it('cinsiyet, ürün tipi, kategori ve stok filtreleri facet sayılarıyla tutarlıdır', () => {
+    const facets = buildFacets(db.products)
+    const groupTotal = facets.groups.reduce((sum, facet) => sum + facet.count, 0)
+    expect(groupTotal).toBe(db.products.length)
+    const canta = facets.kinds.find((facet) => facet.value === 'canta')
+    expect(canta).toBeDefined()
+    expect(filterProducts(db.products, parseProductQuery({ kind: 'canta' }))).toHaveLength(canta?.count ?? -1)
+    expect(filterProducts(db.products, parseProductQuery({ inStock: 'true' }))).toHaveLength(facets.inStock)
+    expect(() => parseProductQuery({ group: 'uzay' })).toThrow()
+    const best = sortProducts(db.products, 'bestseller')
+    expect(best[0]?.isBestSeller).toBe(true)
+  })
+
   it('liste yanıtı ürün görselinin yolunu döndürür', () => {
     const response = listProducts(parseProductQuery({ limit: '3' }), ORIGIN)
     expect(response.data[0].images[0]).toMatch(/^(\/images\/|https:\/\/)/)

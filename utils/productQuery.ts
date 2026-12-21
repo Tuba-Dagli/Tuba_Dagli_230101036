@@ -1,10 +1,11 @@
 // URL sorgusu (route.query) ↔ ProductQuery dönüşümleri: filtreler adres çubuğunda tutulur,
 // böylece SSR, geri/ileri ve paylaşılan bağlantılar aynı listeyi gösterir.
 import type { LocationQuery, LocationQueryRaw } from 'vue-router'
-import type { Gender, ProductQuery, SortOption } from '~/types'
+import type { Gender, ProductGroup, ProductQuery, SortOption } from '~/types'
 
-const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating']
+const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller']
 const GENDERS: Gender[] = ['kadin', 'erkek', 'cocuk', 'unisex']
+const GROUPS: ProductGroup[] = ['ayakkabi', 'giyim', 'aksesuar']
 
 function first(value: LocationQuery[string]): string | undefined {
   if (Array.isArray(value)) return value[0] ?? undefined
@@ -35,6 +36,10 @@ export function queryToProductQuery(query: LocationQuery): ProductQuery {
     type: list(query.tip),
     color: list(query.renk),
     size: list(query.beden),
+    genders: list(query.cins)?.filter((item): item is Gender => GENDERS.includes(item as Gender)),
+    group: list(query.grup)?.filter((item): item is ProductGroup => GROUPS.includes(item as ProductGroup)),
+    kind: list(query.kategori),
+    inStock: first(query.stok) === '1' ? true : undefined,
     minPrice: num(query.min),
     maxPrice: num(query.max),
     onSale: first(query.indirim) === '1' ? true : undefined,
@@ -51,6 +56,10 @@ export function productQueryToQuery(input: ProductQuery): LocationQueryRaw {
   if (input.type?.length) out.tip = input.type.join(',')
   if (input.color?.length) out.renk = input.color.join(',')
   if (input.size?.length) out.beden = input.size.join(',')
+  if (input.genders?.length) out.cins = input.genders.join(',')
+  if (input.group?.length) out.grup = input.group.join(',')
+  if (input.kind?.length) out.kategori = input.kind.join(',')
+  if (input.inStock) out.stok = '1'
   if (input.minPrice != null) out.min = String(input.minPrice)
   if (input.maxPrice != null) out.max = String(input.maxPrice)
   if (input.onSale) out.indirim = '1'
@@ -73,13 +82,15 @@ export function productQueryToApi(input: ProductQuery): Record<string, string | 
   return out
 }
 
+/** Orijinal sitedeki filtre panelinin "Sıralama" seçenekleri, aynı sırayla */
 export const SORT_OPTIONS: Array<{ value: SortOption; label: string }> = [
-  { value: 'recommended', label: 'Önerilen' },
-  { value: 'newest', label: 'En yeniler' },
-  { value: 'price-asc', label: 'Artan fiyat' },
-  { value: 'price-desc', label: 'Azalan fiyat' },
-  { value: 'discount', label: 'İndirim oranı' },
-  { value: 'rating', label: 'En yüksek puan' }
+  { value: 'recommended', label: 'Önerilen Sıralama' },
+  { value: 'price-asc', label: 'Artan Fiyat' },
+  { value: 'price-desc', label: 'Azalan Fiyat' },
+  { value: 'newest', label: 'Yeni Gelenler' },
+  { value: 'bestseller', label: 'Çok Satanlar' },
+  { value: 'discount', label: 'İndirime Göre' },
+  { value: 'rating', label: 'En Yüksek Puan' }
 ]
 
 /** Sabit sayfa filtrelerinin (kategori, kampanya…) üzerine URL'deki tanımlı alanları yazar */
@@ -97,6 +108,10 @@ export function hasActiveFilters(query: ProductQuery): boolean {
     query.type?.length ||
       query.color?.length ||
       query.size?.length ||
+      query.genders?.length ||
+      query.group?.length ||
+      query.kind?.length ||
+      query.inStock ||
       query.minPrice != null ||
       query.maxPrice != null ||
       query.onSale ||

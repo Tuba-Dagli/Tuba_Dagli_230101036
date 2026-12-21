@@ -17,7 +17,6 @@ const props = withDefaults(
 const route = useRoute()
 const router = useRouter()
 const ui = useUiStore()
-const { isDesktop } = useBreakpoint()
 
 const userQuery = computed(() => queryToProductQuery(route.query))
 const query = computed<ProductQuery>(() => ({ ...mergeProductQuery(props.baseQuery, userQuery.value), limit: 24 }))
@@ -26,7 +25,6 @@ const query = computed<ProductQuery>(() => ({ ...mergeProductQuery(props.baseQue
 const { products, meta, facets, pending, error, refresh } = useProducts(`listing:${props.fetchKey}`, query, props.endpoint)
 
 const errorText = computed(() => (error.value ? apiErrorMessage(error.value) : ''))
-const filtersOpen = ref(false)
 const listTop = ref<HTMLElement | null>(null)
 const countText = computed(() => `${meta.value.total} Ürün`)
 const filtered = computed(() => hasActiveFilters(userQuery.value))
@@ -72,10 +70,11 @@ const sort = computed<SortOption>({
   set: (value) => update({ sort: value === 'recommended' ? undefined : value })
 })
 
-function toggleFilters(): void {
-  if (isDesktop.value) filtersOpen.value = !filtersOpen.value
-  else ui.openDrawer('filters')
+// Orijinal sitedeki gibi "Filtrele" her genişlikte soldan açılan çekmeceyi açar
+function openFilters(): void {
+  ui.openDrawer('filters')
 }
+const sortValue = computed(() => sort.value)
 
 // Seçili filtreler etiket olarak gösterilir; her biri tek tıkla kaldırılabilir.
 interface ActiveChip {
@@ -89,6 +88,16 @@ const chips = computed<ActiveChip[]>(() => {
   const out: ActiveChip[] = []
   const labelOf = (list: Array<{ value: string; label: string }> | undefined, value: string): string =>
     list?.find((item) => item.value === value)?.label ?? value
+  for (const value of q.genders ?? []) {
+    out.push({ key: `g-${value}`, label: labelOf(facets.value?.genders, value), remove: () => update({ genders: q.genders?.filter((v) => v !== value) }) })
+  }
+  for (const value of q.group ?? []) {
+    out.push({ key: `p-${value}`, label: labelOf(facets.value?.groups, value), remove: () => update({ group: q.group?.filter((v) => v !== value) }) })
+  }
+  for (const value of q.kind ?? []) {
+    out.push({ key: `k-${value}`, label: labelOf(facets.value?.kinds, value), remove: () => update({ kind: q.kind?.filter((v) => v !== value) }) })
+  }
+  if (q.inStock) out.push({ key: 'stock', label: 'Stoğu Olanlar', remove: () => update({ inStock: undefined }) })
   for (const value of q.type ?? []) {
     out.push({ key: `t-${value}`, label: labelOf(facets.value?.types, value), remove: () => update({ type: q.type?.filter((v) => v !== value) }) })
   }
@@ -119,8 +128,8 @@ const chips = computed<ActiveChip[]>(() => {
     </header>
 
     <div ref="listTop" class="listing__toolbar">
-      <button type="button" class="listing__filter-btn" :aria-expanded="filtersOpen" @click="toggleFilters">
-        {{ filtersOpen ? 'Filtreyi Gizle' : 'Filtrele' }}
+      <button type="button" class="listing__filter-btn" :aria-expanded="ui.activeDrawer === 'filters'" @click="openFilters">
+        Filtrele
         <AppIcon name="filter" :size="20" />
       </button>
       <p class="listing__count" aria-live="polite">{{ countText }}</p>
@@ -131,12 +140,7 @@ const chips = computed<ActiveChip[]>(() => {
       <li><button type="button" class="listing__clear" @click="clearAll">Tümünü temizle</button></li>
     </ul>
 
-    <div class="listing__layout" :class="{ 'has-filters': filtersOpen }">
-      <aside v-if="filtersOpen" class="listing__sidebar" aria-label="Filtreler">
-        <SortSelect v-model="sort" class="listing__sort" />
-        <FilterPanel :facets="facets" :query="userQuery" @update="update" @clear="clearAll" />
-      </aside>
-
+    <div class="listing__layout">
       <div class="listing__content">
         <ErrorState v-if="error" :message="errorText" @retry="refresh()" />
         <template v-else>
@@ -160,13 +164,15 @@ const chips = computed<ActiveChip[]>(() => {
       </div>
     </div>
 
-    <BaseDrawer :open="ui.activeDrawer === 'filters'" title="Filtrele" @close="ui.closeDrawer()">
+    <BaseDrawer :open="ui.activeDrawer === 'filters'" title="Filtrele" side="left" width="420px" @close="ui.closeDrawer()">
       <div class="listing__drawer">
-        <SortSelect v-model="sort" class="listing__sort" />
-        <FilterPanel :facets="facets" :query="userQuery" @update="update" @clear="clearAll" />
+        <FilterPanel :facets="facets" :query="userQuery" :sort="sortValue" @update="update" @sort="sort = $event" />
       </div>
       <template #footer>
-        <AppButton block @click="ui.closeDrawer()">{{ meta.total }} ürünü gör</AppButton>
+        <div class="listing__drawer-actions">
+          <button type="button" class="listing__drawer-clear" :disabled="!filtered" @click="clearAll">Temizle</button>
+          <button type="button" class="listing__drawer-apply" @click="ui.closeDrawer()">Uygula ({{ meta.total }})</button>
+        </div>
       </template>
     </BaseDrawer>
   </section>
@@ -229,10 +235,6 @@ const chips = computed<ActiveChip[]>(() => {
   margin-left: auto;
 }
 
-.listing__sort {
-  margin-bottom: 16px;
-}
-
 .listing__first {
   display: block;
   margin: 12px auto 0;
@@ -261,21 +263,6 @@ const chips = computed<ActiveChip[]>(() => {
   text-decoration: underline;
 }
 
-.listing__layout.has-filters {
-  display: grid;
-  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
-  gap: 30px;
-}
-
-.listing__sidebar {
-  position: sticky;
-  top: calc(var(--header-offset, var(--header-h)) + 60px);
-  align-self: start;
-  max-height: calc(100vh - 140px);
-  overflow-y: auto;
-  padding-right: 8px;
-}
-
 .listing__results {
   transition: opacity 0.2s ease;
 }
@@ -289,14 +276,34 @@ const chips = computed<ActiveChip[]>(() => {
   padding: 0 24px 24px;
 }
 
-@media (max-width: 1023px) {
-  .listing__layout.has-filters {
-    display: block;
-  }
+.listing__drawer-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
 
-  .listing__sidebar {
-    display: none;
-  }
+.listing__drawer-clear,
+.listing__drawer-apply {
+  height: 48px;
+  border: 1px solid #262424;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.listing__drawer-clear {
+  color: #262424;
+  background: #fff;
+}
+
+.listing__drawer-clear:disabled {
+  color: #9a9a9a;
+  border-color: #d6d6d6;
+  cursor: not-allowed;
+}
+
+.listing__drawer-apply {
+  color: #fff;
+  background: #262424;
 }
 
 @media (max-width: 575px) {

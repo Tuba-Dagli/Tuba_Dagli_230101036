@@ -8,6 +8,7 @@ import type {
   PaginationMeta,
   Product,
   ProductFacets,
+  ProductGroup,
   ProductListResponse,
   ProductQuery,
   SearchSuggestion,
@@ -16,8 +17,71 @@ import type {
 import { db } from './db'
 import { badRequest, notFound } from './errors'
 
-const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating']
+const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller']
 const GENDERS: Gender[] = ['kadin', 'erkek', 'cocuk', 'unisex']
+const GROUPS: ProductGroup[] = ['ayakkabi', 'giyim', 'aksesuar']
+
+const GENDER_LABELS: Record<Gender, string> = { kadin: 'Kadın', erkek: 'Erkek', cocuk: 'Çocuk', unisex: 'Unisex' }
+const GROUP_LABELS: Record<ProductGroup, string> = { ayakkabi: 'Ayakkabı', giyim: 'Giyim', aksesuar: 'Aksesuar' }
+
+/** Ürün biçimi (shape) → filtre panelindeki "Kategori" (orijinal sitedeki Çanta, Çorap, Şapka …) */
+const KIND_BY_SHAPE: Record<string, { value: string; label: string }> = {
+  low: { value: 'ayakkabi', label: 'Ayakkabı' },
+  high: { value: 'ayakkabi', label: 'Ayakkabı' },
+  slip: { value: 'ayakkabi', label: 'Ayakkabı' },
+  sandal: { value: 'ayakkabi', label: 'Ayakkabı' },
+  bag: { value: 'canta', label: 'Çanta' },
+  backpack: { value: 'canta', label: 'Çanta' },
+  socks: { value: 'corap', label: 'Çorap' },
+  beanie: { value: 'sapka', label: 'Şapka' },
+  cap: { value: 'sapka', label: 'Şapka' },
+  tee: { value: 'tisort', label: 'Tişört' },
+  hoodie: { value: 'sweatshirt', label: 'Sweatshirt' },
+  jacket: { value: 'ceket', label: 'Ceket' },
+  pants: { value: 'pantolon', label: 'Pantolon' },
+  shorts: { value: 'sort', label: 'Şort' },
+  belt: { value: 'kemer', label: 'Kemer' }
+}
+
+/** Ürünün ana grubu, kategori kimliklerinin sonekinden çıkarılır (kadin-ayakkabi → ayakkabi) */
+export function productGroup(product: Product): ProductGroup | null {
+  for (const categorySlug of product.categorySlugs) {
+    const match = GROUPS.find((group) => categorySlug === group || categorySlug.endsWith(`-${group}`))
+    if (match) return match
+  }
+  return null
+}
+
+export function productKind(product: Product): { value: string; label: string } | null {
+  return KIND_BY_SHAPE[product.shape] ?? null
+}
+
+/** Ürün rengi → filtre panelindeki renk ailesi (orijinal sitedeki Siyah, Beyaz, Mavi, Yeşil, Bej …) */
+const COLOR_FAMILIES: Record<string, { value: string; label: string; hex: string }> = {
+  '#1b1b1b': { value: 'siyah', label: 'Siyah', hex: '#000000' },
+  '#f2efe8': { value: 'beyaz', label: 'Beyaz', hex: '#ffffff' },
+  '#2f5d9b': { value: 'mavi', label: 'Mavi', hex: '#283e8d' },
+  '#a9c7e8': { value: 'mavi', label: 'Mavi', hex: '#283e8d' },
+  '#1f2a44': { value: 'lacivert', label: 'Lacivert', hex: '#1f2a44' },
+  '#5b6b3a': { value: 'yesil', label: 'Yeşil', hex: '#528966' },
+  '#b07a3c': { value: 'bej', label: 'Bej', hex: '#d8c3a5' },
+  '#8a6a4a': { value: 'kahverengi', label: 'Kahverengi', hex: '#7b5137' },
+  '#7d7d7d': { value: 'gri', label: 'Gri', hex: '#8c8c8c' },
+  '#9a9a9a': { value: 'gri', label: 'Gri', hex: '#8c8c8c' },
+  '#3c3c3c': { value: 'gri', label: 'Gri', hex: '#8c8c8c' },
+  '#b3261e': { value: 'kirmizi', label: 'Kırmızı', hex: '#c8102e' },
+  '#6d1f2b': { value: 'bordo', label: 'Bordo', hex: '#6d1f2b' },
+  '#e8a3b8': { value: 'pembe', label: 'Pembe', hex: '#e8a3b8' },
+  '#7b5aa6': { value: 'mor', label: 'Mor', hex: '#7b5aa6' },
+  '#d9a62e': { value: 'sari', label: 'Sarı', hex: '#f1c232' },
+  '#e07a2e': { value: 'turuncu', label: 'Turuncu', hex: '#e07a2e' }
+}
+
+export function colorFamily(product: Product): { value: string; label: string; hex: string } {
+  return COLOR_FAMILIES[product.color.hex.toLowerCase()] ?? { value: slug(product.color.name), label: product.color.name, hex: product.color.hex }
+}
+
+const hasStock = (product: Product): boolean => product.sizes.some((size) => size.stock > 0)
 export const DEFAULT_LIMIT = 24
 export const MAX_LIMIT = 60
 
@@ -86,6 +150,14 @@ export function parseProductQuery(raw: RawQuery): ProductQuery {
   }
   const limit = positiveInt(raw, 'limit')
   if (limit && limit > MAX_LIMIT) throw badRequest(`"limit" en fazla ${MAX_LIMIT} olabilir.`)
+  const genders = list(raw, 'genders')
+  if (genders?.some((item) => !GENDERS.includes(item as Gender))) {
+    throw badRequest(`"genders" şu değerlerden oluşmalıdır: ${GENDERS.join(', ')}.`)
+  }
+  const group = list(raw, 'group')
+  if (group?.some((item) => !GROUPS.includes(item as ProductGroup))) {
+    throw badRequest(`"group" şu değerlerden oluşmalıdır: ${GROUPS.join(', ')}.`)
+  }
   const minPrice = price(raw, 'minPrice')
   const maxPrice = price(raw, 'maxPrice')
   if (minPrice !== undefined && maxPrice !== undefined && minPrice > maxPrice) {
@@ -99,6 +171,10 @@ export function parseProductQuery(raw: RawQuery): ProductQuery {
     type: list(raw, 'type'),
     color: list(raw, 'color'),
     size: list(raw, 'size'),
+    genders: genders as Gender[] | undefined,
+    group: group as ProductGroup[] | undefined,
+    kind: list(raw, 'kind'),
+    inStock: bool(raw, 'inStock'),
     minPrice,
     maxPrice,
     onSale: bool(raw, 'onSale'),
@@ -153,8 +229,6 @@ function matchesGender(product: Product, gender: Gender): boolean {
 }
 
 /** Kullanıcının panelden seçtiği filtreler (facet'ler bunlar uygulanmadan sayılır) */
-const PANEL_KEYS: Array<keyof ProductQuery> = ['type', 'color', 'size', 'minPrice', 'maxPrice']
-
 /** Koleksiyondaki ürünlerin sırası (id → sıra); koleksiyon yoksa 404 */
 export function collectionOrder(collectionSlug: string): Map<string, number> {
   const collection = db.collections.find((item) => item.slug === collectionSlug)
@@ -183,7 +257,17 @@ export function filterProducts(products: Product[], query: ProductQuery, skipPan
     }
     if (skipPanel) return true
     if (query.type && !query.type.includes(product.type)) return false
-    if (colors && !colors.includes(slug(product.color.name))) return false
+    if (query.genders && !query.genders.includes(product.gender)) return false
+    if (query.group) {
+      const group = productGroup(product)
+      if (!group || !query.group.includes(group)) return false
+    }
+    if (query.kind) {
+      const kind = productKind(product)
+      if (!kind || !query.kind.includes(kind.value)) return false
+    }
+    if (query.inStock && !hasStock(product)) return false
+    if (colors && !colors.includes(colorFamily(product).value) && !colors.includes(slug(product.color.name))) return false
     if (query.size && !product.sizes.some((size) => query.size?.includes(size.label) && size.stock > 0)) return false
     if (query.minPrice !== undefined && product.price < query.minPrice) return false
     if (query.maxPrice !== undefined && product.price > query.maxPrice) return false
@@ -208,6 +292,8 @@ export function sortProducts(products: Product[], sort: SortOption = 'recommende
       return sorted.sort((a, b) => b.price - a.price || byId(a, b))
     case 'discount':
       return sorted.sort((a, b) => b.discountRate - a.discountRate || byId(a, b))
+    case 'bestseller':
+      return sorted.sort((a, b) => Number(b.isBestSeller) - Number(a.isBestSeller) || b.reviewCount - a.reviewCount || byId(a, b))
     case 'rating':
       return sorted.sort((a, b) => b.rating - a.rating || b.reviewCount - a.reviewCount || byId(a, b))
     default:
@@ -245,11 +331,13 @@ const sizeRank = (label: string): number => {
 
 export function buildFacets(products: Product[]): ProductFacets {
   const prices = products.map((product) => product.price)
-  const colorHex = new Map(products.map((product) => [slug(product.color.name), product.color.hex]))
   return {
     types: countBy(products, (p) => [{ value: p.type, label: p.typeLabel }]).sort((a, b) => b.count - a.count),
-    colors: countBy(products, (p) => [{ value: slug(p.color.name), label: p.color.name }])
-      .map((facet) => ({ ...facet, hex: colorHex.get(facet.value) ?? '#ccc' }))
+    colors: countBy(products, (p) => {
+      const family = colorFamily(p)
+      return [{ value: family.value, label: family.label }]
+    })
+      .map((facet) => ({ ...facet, hex: Object.values(COLOR_FAMILIES).find((family) => family.value === facet.value)?.hex ?? '#ccc' }))
       .sort((a, b) => b.count - a.count),
     sizes: countBy(products, (p) => p.sizes.filter((s) => s.stock > 0).map((s) => ({ value: s.label, label: s.label }))).sort(
       (a, b) => sizeRank(a.value) - sizeRank(b.value)
@@ -257,6 +345,16 @@ export function buildFacets(products: Product[]): ProductFacets {
     brands: countBy(products, (p) => [
       { value: p.brandSlug, label: db.brands.find((b) => b.slug === p.brandSlug)?.name ?? p.brandSlug }
     ]).sort((a, b) => b.count - a.count),
+    genders: countBy(products, (p) => [{ value: p.gender, label: GENDER_LABELS[p.gender] }]).sort((a, b) => b.count - a.count),
+    groups: countBy(products, (p) => {
+      const group = productGroup(p)
+      return group ? [{ value: group, label: GROUP_LABELS[group] }] : []
+    }).sort((a, b) => b.count - a.count),
+    kinds: countBy(products, (p) => {
+      const kind = productKind(p)
+      return kind ? [kind] : []
+    }).sort((a, b) => b.count - a.count),
+    inStock: products.filter(hasStock).length,
     price: { min: prices.length ? Math.floor(Math.min(...prices)) : 0, max: prices.length ? Math.ceil(Math.max(...prices)) : 0 }
   }
 }

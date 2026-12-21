@@ -1,6 +1,9 @@
 import type { Gender, Product } from './product'
 
-export type SortOption = 'recommended' | 'newest' | 'price-asc' | 'price-desc' | 'discount' | 'rating'
+export type SortOption = 'recommended' | 'newest' | 'price-asc' | 'price-desc' | 'discount' | 'rating' | 'bestseller'
+
+/** Filtre panelindeki "Ürün Tipi": ürünün ana grubu */
+export type ProductGroup = 'ayakkabi' | 'giyim' | 'aksesuar'
 
 /** Ürün listeleme ve arama uçlarının ortak sorgu parametreleri */
 export interface ProductQuery {
@@ -11,6 +14,14 @@ export interface ProductQuery {
   type?: string[]
   color?: string[]
   size?: string[]
+  /** Filtre panelindeki "Cinsiyet" (çoklu seçim) */
+  genders?: Gender[]
+  /** Filtre panelindeki "Ürün Tipi": ayakkabi, giyim, aksesuar */
+  group?: ProductGroup[]
+  /** Filtre panelindeki "Kategori": canta, corap, sapka, tisort … */
+  kind?: string[]
+  /** "Stok Durumu › Stoğu Olanlar" */
+  inStock?: boolean
   minPrice?: number
   maxPrice?: number
   onSale?: boolean
@@ -43,6 +54,11 @@ export interface ProductFacets {
   colors: Array<FacetValue & { hex: string }>
   sizes: FacetValue[]
   brands: FacetValue[]
+  genders: FacetValue[]
+  groups: FacetValue[]
+  kinds: FacetValue[]
+  /** Stoğu olan ürün sayısı */
+  inStock: number
   price: { min: number; max: number }
 }
 

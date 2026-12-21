@@ -32,3 +32,15 @@ describe('URL sorgusu ↔ ürün sorgusu', () => {
     expect(hasActiveFilters({ size: ['40'] })).toBe(true)
   })
 })
+
+describe('filtre paneli parametreleri', () => {
+  it('cinsiyet, ürün tipi, kategori ve stok filtrelerini çözer, geçersiz değerleri atar', () => {
+    const query = queryToProductQuery({ cins: 'kadin,bilinmeyen', grup: 'ayakkabi,uzay', kategori: 'canta', stok: '1', sirala: 'bestseller' })
+    expect(query.genders).toEqual(['kadin'])
+    expect(query.group).toEqual(['ayakkabi'])
+    expect(query.kind).toEqual(['canta'])
+    expect(query.inStock).toBe(true)
+    expect(query.sort).toBe('bestseller')
+    expect(productQueryToQuery(query)).toEqual({ cins: 'kadin', grup: 'ayakkabi', kategori: 'canta', stok: '1', sirala: 'bestseller' })
+  })
+})
