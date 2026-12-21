@@ -97,8 +97,9 @@ onBeforeUnmount(() => observer?.disconnect())
     </div>
 
     <ul class="buybox__info">
-      <li><AppIcon name="truck" :size="20" /> 1.500 TL üzeri siparişlerde ücretsiz kargo, 2–4 iş gününde kargoda</li>
-      <li><AppIcon name="return" :size="20" /> 30 gün içinde ücretsiz iade</li>
+      <li><AppIcon name="truck" :size="20" /> 2500 TL ve üzeri ücretsiz kargo</li>
+      <li><AppIcon name="return" :size="20" /> Ücretsiz ve kolay iade seçeneği</li>
+      <li><AppIcon name="lock" :size="20" /> 7.500 TL ve üzeri vade farksız 6 taksit fırsatı</li>
       <li><AppIcon name="store" :size="20" /> <NuxtLink to="/magazalar">Bir mağazada bul</NuxtLink></li>
     </ul>
 
