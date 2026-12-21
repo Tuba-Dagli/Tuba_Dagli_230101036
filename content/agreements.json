@@ -1,0 +1,1703 @@
+{
+  "nav": [
+    {
+      "slug": "kvkk-aydinlatma-metni",
+      "label": "KVKK Aydınlatma Metni"
+    },
+    {
+      "slug": "mesafeli-satis-sozlesmesi",
+      "label": "Uzak Mesafeli Satış Sözleşmesi"
+    },
+    {
+      "slug": "cerez-politikasi",
+      "label": "Çerez Politikası"
+    },
+    {
+      "slug": "on-bilgilendirme-formu",
+      "label": "Ön Bilgilendirme Formu"
+    },
+    {
+      "slug": "uyelik-sozlesmesi",
+      "label": "Üyelik Sözleşmesi"
+    }
+  ],
+  "pages": {
+    "kvkk-aydinlatma-metni": {
+      "title": "KVKK Aydınlatma Metni",
+      "blocks": [
+        {
+          "h3": "AYDINLATMA METNİMİZ HAKKINDA"
+        },
+        {
+          "h3": [
+            {
+              "text": "METNİN TAMAMINA BURADAN ULAŞABİLİRSİNİZ",
+              "to": null,
+              "target": "kvkk-tam-metin",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "h3": "KAPSAM"
+        },
+        {
+          "p": [
+            "İşbu KVKK Aydınlatma Metni, RND Yazılım ve E-Ticaret Anonim Şirketi’nin işlettiği [",
+            {
+              "text": "www.vans.com.tr",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            "] alan adlı internet sitesi ve mobil uygulamanın kullanımı sırasında üyeler/ziyaretçiler/kullanıcılar tarafından VF Ege Giyim Sanayi ve Ticaret Ltd. Şti. (",
+            {
+              "text": "\"VF\"",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            ") ile paylaşılan ya da VF’nin veri sorumlusu olarak bu platformların kullanımı sırasında topladığı kişisel verilerin hangi amaçlarla ve yöntemlerle işlendiğini, hukuki sebeplerini ve mevzuattan doğan haklarınızı açıklamak amacıyla hazırlanmıştır."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-amac",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "TOPLADIĞIMIZ BİLGİLER VE İŞLEME AMAÇLARIMIZ"
+        },
+        {
+          "p": [
+            "Adınız, soyadınız, e-posta adresiniz, telefon numaranız, cinsiyetiniz, doğum tarihiniz, T.C. kimlik numaranız, vergi kimlik numaranız, kişisel ilgi alanlarınız, fatura ve teslimat adresleriniz; platform kullanımı kapsamında işlenen işlem güvenliği verileriniz (internet sitesi kullanım bilgileri, IP adresi, cihaz bilgileri vb.); platformun çalışması için çerezler ve çerez kayıtları; sosyal medya hesaplarıyla bağlanmanız halinde bu kanallar üzerinden paylaşılmasına onay verdiğiniz verilerinizi topluyoruz."
+          ]
+        },
+        {
+          "p": [
+            "Kişisel verilerinizi; platformun sunulması, sipariş ve satış sonrası süreçlerin yürütülmesi, müşteri ilişkileri süreçlerinin yönetilmesi, güvenliğin sağlanması, analiz ve iş geliştirme faaliyetleri ile pazarlama ve iletişim faaliyetleri amaçlarıyla işliyoruz."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-veriler",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "DAYANDIĞIMIZ HUKUKİ SEBEPLER"
+        },
+        {
+          "p": [
+            "Kişisel bilgilerinizi meşru menfaatlerimiz doğrultusunda, sizinle olan sözleşmemizin ifası amacıyla, hukuki yükümlülüklerimizi yerine getirmek için veya gerekli hallerde açık rızanıza dayanarak işliyoruz."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-veriler",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "KİŞİSEL BİLGİLERİNİZİ KİMLERE AKTARIYORUZ?"
+        },
+        {
+          "p": [
+            "Kişisel bilgilerinizi, size hizmetlerimizi sunmak için birlikte çalıştığımız hizmet sağlayıcılar, iş ortaklarımız, iştiraklerimiz ve uygulanabildiği hallerde ilgili kurum ve kuruluşlarla paylaşıyoruz."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-aktarim",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "HAKLARINIZ"
+        },
+        {
+          "p": [
+            "Kişisel bilgilerinize ilişkin olarak 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesinde sayılan haklara sahipsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-haklar",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "BİZE NASIL ULAŞABİLİRSİNİZ?"
+        },
+        {
+          "p": [
+            "Kişisel bilgilerinize ilişkin haklarınızı kullanmak için kvk_vfege@vfc.com adresine e-posta gönderebilir veya Akdeniz Mahallesi, Halit Ziya Bulvarı No:1, The Mercer Kat:6 Daire: 35, 35210 Konak / İzmir adresine yazılı başvuruda bulunabilirsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Daha fazla bilgi için ",
+            {
+              "text": "tıklayın",
+              "to": null,
+              "target": "kvkk-haklar",
+              "bold": false
+            },
+            "."
+          ]
+        },
+        {
+          "h3": "KVKK AYDINLATMA METNİ",
+          "id": "kvkk-tam-metin"
+        },
+        {
+          "p": [
+            {
+              "text": "Yürürlük tarihi:",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " İşbu KVKK Aydınlatma Metni ",
+            {
+              "text": "[22.07.2026]",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " tarihinde güncellenmiş olup bu tarih itibarıyla yürürlüktedir."
+          ]
+        },
+        {
+          "links": [
+            {
+              "text": "Bu Belge Neyi Amaçlar?",
+              "to": null,
+              "target": "kvkk-amac",
+              "bold": false
+            },
+            {
+              "text": "Hangi Kişisel Verilerinizi İşliyoruz?",
+              "to": null,
+              "target": "kvkk-veriler",
+              "bold": false
+            },
+            {
+              "text": "Kişisel Verilerinizi Nasıl Topluyoruz?",
+              "to": null,
+              "target": "kvkk-toplama",
+              "bold": false
+            },
+            {
+              "text": "Kişisel Verilerinizi Kimlere Ve Hangi Amaçla Aktarmaktayız?",
+              "to": null,
+              "target": "kvkk-aktarim",
+              "bold": false
+            },
+            {
+              "text": "Haklarınız nelerdir ve Nasıl Kullanabilirsiniz?",
+              "to": null,
+              "target": "kvkk-haklar",
+              "bold": false
+            }
+          ]
+        },
+        {
+          "h3": "BU BELGE NEYİ AMAÇLAR?",
+          "id": "kvkk-amac"
+        },
+        {
+          "p": [
+            "VF Ege Giyim Sanayi ve Ticaret Ltd. Şti. ",
+            {
+              "text": "(\"VF\")",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " olarak, kullanıcılarımızın hizmetlerimizden güvenli ve eksiksiz şekilde yararlanabilmesi için sitemizi kullanan üyelerimizin kişisel verilerinin gizliliğini korumaya çalışıyoruz. Bu doğrultuda işbu KVKK Aydınlatma Metni, üyelerimizin kişisel verilerinin 6698 sayılı Kişisel Verilerin Korunması Kanunu ",
+            {
+              "text": "(\"KVKK\")",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " ve ilgili mevzuat (birlikte ",
+            {
+              "text": "“Veri Koruma Mevzuatı”",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            ") ile tamamen uyumlu şekilde işlenmesi ve kullanıcılarımızın bu konuda bilgilendirilmesi amacıyla hazırlanmıştır."
+          ]
+        },
+        {
+          "p": [
+            "İşbu KVKK Aydınlatma Metni, RND Yazılım ve E-Ticaret Anonim Şirketi ",
+            {
+              "text": "(\"RND\")",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " tarafından işletilen [",
+            {
+              "text": "www.vans.com.tr",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            "] alan adlı internet sitesi ile mobil uygulamanın (birlikte ",
+            {
+              "text": "“Platform”",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            ") işletilmesi sırasında Platform üyeleri/ziyaretçileri/kullanıcıları (birlikte ",
+            {
+              "text": "“İlgili Kişi”",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            ") tarafından VF ile paylaşılan ya da VF’nin, İlgili Kişi’nin Platform’u kullanımı sırasında topladığı kişisel verilerin hangi amaçlarla ve yöntemlerle işlendiğini, hukuki sebeplerini ve Veri Koruma Mevzuatı’ndaki haklarınızı açıklamayı amaçlar."
+          ]
+        },
+        {
+          "h4": "HANGİ KİŞİSEL VERİLERİNİZİ İŞLİYORUZ?",
+          "id": "kvkk-veriler"
+        },
+        {
+          "table": {
+            "head": [
+              "Verileriniz Hangi Amaçlarla İşleniyor?",
+              "Verileriniz İşlenirken Hangi Hukuki Sebeplere Dayanılıyor?",
+              "İşlenen Kişisel Veriler"
+            ],
+            "rows": [
+              [
+                [
+                  "Siz kullanıcılarımıza daha iyi hizmet verebilmek;",
+                  "Sipariş süreçlerinizi yürütmek, tamamlamak ve sizinle ilgili iletişimi sağlamak;",
+                  "İade ve değişim gibi satış sonrası işlemleri yerine getirebilmek;",
+                  "Alışveriş tercihlerinizi daha iyi anlamak, trend analizleri ve istatistiksel analizler yapmak."
+                ],
+                [
+                  "Üyeliğinizin oluşturulması ve üyelik sözleşmesi uyarınca yükümlülüklerimizin yerine getirilmesi ile satış ve satış sonrası destek süreçlerinde “bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması kaydıyla sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması”,",
+                  "Üyelik kapsamındaki pazarlama, segmentasyon ve analiz çalışmalarında “veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması”,",
+                  "Üyelik ve Platform kullanımına ilişkin şüpheli işlemlerin tespiti ve önlenmesi, işlem güvenliğinin sağlanması, operasyonel süreçler (stratejik planlama, analiz ve iş geliştirme çalışmaları) ve müşteri ilişkileri süreçlerinde “veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması”,",
+                  "Hukuki uyuşmazlık, soruşturma ve diğer adli/resmi süreçlerde “hakların tesisi, kullanılması veya korunması için veri işlemenin ve aktarmanın zorunlu olması”"
+                ],
+                [
+                  "İletişim: E-posta adresi, telefon numarası",
+                  "Müşteri İşlem: Vergi kimlik numarası, fatura ve teslimat adresi",
+                  "Pazarlama: Kişisel ilgi alanlarınız, çerezler ve çerez kayıtları, sosyal medya aracılığıyla paylaşmayı tercih ettiğiniz veriler"
+                ]
+              ],
+              [
+                [
+                  "Platform’un güvenliğini güçlendirmek;",
+                  "İşlem güvenliğini sağlamak ve kimlik doğrulama süreçlerini yürütmek ve",
+                  "5651 Sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun, 6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun, 5237 Sayılı Türk Ceza Kanunu ve KVKK ile ilgili kanunların ikincil mevzuatı dahil olmak üzere mevzuattan kaynaklanan yasal yükümlülüklerimizi yerine getirmek."
+                ],
+                [
+                  "Üyelik ve Platform kullanımına ilişkin şüpheli işlemlerin tespiti ve önlenmesi, işlem güvenliğinin sağlanması, operasyonel süreçler ve müşteri ilişkileri süreçlerinde “veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması”",
+                  "Mevzuattan kaynaklanan yükümlülüklerimizde “hukuki yükümlülüğün yerine getirilmesi” ve “kanunlarda açıkça öngörülmesi”",
+                  "Hukuki uyuşmazlık, soruşturma ve diğer adli/resmi süreçlerde “hakların tesisi, kullanılması veya korunması için veri işlemenin ve aktarmanın zorunlu olması”"
+                ],
+                [
+                  "İşlem Güvenliği: İnternet sitesi tercihleri, internet sitesine erişim ve kullanım için kullanılan cihaz bilgisi, internet sitesi giriş-çıkış bilgileri"
+                ]
+              ],
+              [
+                [
+                  "Sizlere ürünler, hizmetler, kampanyalar ve promosyonlarla ilgili bilgi vermek;"
+                ],
+                [
+                  "Ticari iletişim faaliyetlerinde \"açık rıza\""
+                ],
+                [
+                  "İletişim: E-posta adresi, telefon numarası"
+                ]
+              ],
+              [
+                [
+                  "Ürününüzün yeniden stoğa girdiğine ilişkin bilgi almayı talep etmeniz halinde ürün stoğa geldiğinde talep ettiğiniz bilgiyi sağlamak;"
+                ],
+                [
+                  "“veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması”,"
+                ],
+                [
+                  "İletişim: e-posta adresi",
+                  "Müşteri işlem: talep edilen ürün bilgisi"
+                ]
+              ],
+              [
+                [
+                  "Veri sorumlusu operasyonlarının güvenliğini sağlamak."
+                ],
+                [
+                  "Mağazalarda güvenlik kameralarıyla kayıt yapılması süreçlerinde “veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması”, “hakların tesisi, kullanılması veya korunması için veri işlemenin ve aktarmanın zorunlu olması” ve “hukuki yükümlülüğün yerine getirilmesi”"
+                ],
+                [
+                  "Fiziksel Mekan Güvenliği: Kapalı devre güvenlik kamera sistemi (CCTV) ile kaydedilmiş görüntü kayıtları"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "Platform üzerinden topladığımız kişisel verilerinizi; belirli aralıklarla gönderilen dönemsel kampanya çalışmaları, müşteri profillerine yönelik özel promosyonlar ve istenmeyen e-postaların engellenmesine yönelik sınıflandırma çalışmaları için, ilgili hukuki düzenlemelere uygun şekilde kullanıyoruz. Ürün bedelini kredi kartıyla ödemeniz halinde kart numaranız, son kullanma tarihi, CVV2 kodu ve benzeri bilgiler bankalarla paylaşılabilir. Sipariş sırasında kullanılan kredi kartı ve/veya banka kartı bilgileri sistemlerimizde hiçbir şekilde saklanmaz."
+          ]
+        },
+        {
+          "h3": "KİŞİSEL VERİLERİNİZİ NASIL TOPLUYORUZ?",
+          "id": "kvkk-toplama"
+        },
+        {
+          "p": [
+            "Kişisel verilerinizi,"
+          ]
+        },
+        {
+          "lines": [
+            "Ortak müşteri yönetimi ve kasa sistemi kullandığımız bayiler dahil olmak üzere mağazalar, iş ortakları veya tedarikçiler üzerinden; mağazalardaki güvenlik kameraları ve cihazlar aracılığıyla,",
+            "Mağazalarda satış danışmanlarına sözlü olarak bildirdiğiniz bilgilerin sistemlerimize kaydedilmesiyle,",
+            "Platform üzerinden yaptığınız alışverişlerde veya Platform’a üye olurken verdiğiniz bilgilerin sistemlerimize kaydedilmesi ve bu kanallar üzerinden işlem yapmanızla,",
+            "Platform üzerindeki her türlü alışveriş, tahsilat, teslimat, işlem, anket doldurma ve kayıt işlemlerinin sistemlerimize kaydedilmesiyle,",
+            "İletişim kanalları ve mağazalarımız üzerinden iletişime geçildiğinde bize ilettiğiniz talep ve şikayetlerin kaydedilmesi gibi otomatik yöntemlerle veya",
+            "Mağazalarda üyelik formu doldurmanız halinde ve resmi kurum, kuruluş ve adli/idari makamlardan gelen sizinle ilgili bilgi/belgelerin kaydedilmesi, iade/inceleme süreçlerinize ilişkin kayıtların evraka geçirilmesi gibi otomatik olmayan yöntemlerle topluyoruz."
+          ]
+        },
+        {
+          "h3": "KİŞİSEL VERİLERİNİZİ KİMLERE VE HANGİ AMAÇLA AKTARMAKTAYIZ?",
+          "id": "kvkk-aktarim"
+        },
+        {
+          "p": [
+            "Kişisel verileriniz yalnızca bu KVKK Aydınlatma Metni’nde belirtilen amaçlar doğrultusunda ve KVKK’nın 8. ve 9. maddelerine uygun olarak aktarılır. Bu kapsamda, veri sorumlusunun meşru menfaati için veri işlemenin zorunlu olması ve sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması kaydıyla sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması dahil ilgili hukuki sebeplere dayanıyoruz. Kanun ve ikincil mevzuat uyarınca, Türkiye dışına aktarım halinde yeterli korumanın bulunması için gerekli adımları atıyoruz. Bu adımlar özellikle Kişisel Verileri Koruma Kurumu’nun belirlediği yurt dışı aktarım standart sözleşme maddelerinin imzalanmasını, yeterli korumayı sağlayan hükümler içeren yazılı bir taahhütnameye dayalı aktarımı veya arızi aktarım halinde Kanun’un 9/6 hükmündeki hukuki sebeplere dayalı aktarımı içerebilir. Bu kapsamda;"
+          ]
+        },
+        {
+          "lines": [
+            "Üyeliğiniz, sipariş veya alışverişlerinizle ilgili ürünleri size ulaştırmak, lojistik ve satış sonrası destek hizmetleri vermek, talep ve şikayetlerinizi çözmek ve gerektiğinde sizinle iletişime geçmek, bilişim teknolojileri, pazarlama/reklam/analiz faaliyetleri ya da uzmanlık gerektiren danışmanlık hizmetleri almak amaçlarıyla; yurt içi ve yurt dışındaki iştiraklere, iş ortaklarına, tedarikçi ve hizmet sağlayıcılara (elektronik ileti aracı hizmet sağlayıcıları, çağrı merkezi, ürün tadilatı yapan terziler, cihazlar aracılığıyla kişisel veri toplayanlar, pazarlama/reklam/analiz hizmeti sağlayıcıları, veri tabanı ve sunucu hizmeti sağlayıcıları, altyapı bakım ve destek hizmeti sağlayıcıları, hukuki ve mali danışmanlar, e-fatura/e-arşiv fatura hizmeti sağlayıcıları, bağımsız denetim hizmeti sağlayıcıları, gönderi/kargo/kurye, arşivleme ve depo hizmeti verenler gibi), bu firmaların faaliyetleri kapsamında kullanılması kaydıyla aktarıyoruz.",
+            "Yetkili ve görevli özel veya kamu kurum ve kuruluşları ile adli makamlara karşı bilgi ve belge verme yükümlülüklerimizi yerine getirmek ve dava ve cevap hakları gibi yasal haklarımızı kullanmak amacıyla istenen bilgileri bu kurum, kuruluş ve makamlara aktarıyoruz.",
+            "Şüpheli işlemlerin takibi, tespiti ve hukuka aykırı işlemlerin önlenmesi amacıyla, gerekli durumlarda danışmanlık aldığımız tedarikçilerimize ve ilgili ödeme kuruluşlarına aktarıyoruz.",
+            "Platformdaki ziyaret trafiğinin artırılmasına yönelik faaliyetler kapsamında tedarikçilerimize aktarıyoruz.",
+            "Ödemenizi kredi/banka kartıyla yapmanız halinde kart bilgilerinizi, VF tarafından kaydedilmeksizin ilgili banka, elektronik ödeme kuruluşu vb. hizmet sağlayan üçüncü kişilere aktarıyoruz.",
+            "İş süreçlerinin yürütülmesi amacıyla ortak müşteri yönetimi ve kasa sistemi kullandığımız bayilere aktarıyoruz."
+          ]
+        },
+        {
+          "h3": "HAKLARIMI NASIL KULLANABİLİRİM?",
+          "id": "kvkk-haklar"
+        },
+        {
+          "p": [
+            "Kişisel verilerinize ilişkin olarak KVKK’nın 11. maddesinde sayılan haklara sahipsiniz. Bu maddedeki taleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ’e uygun şekilde yazılı olarak ya da kayıtlı elektronik posta (KEP) adresi, güvenli elektronik imza, mobil imza veya VF’ye daha önce bildirdiğiniz ve sistemimizde kayıtlı e-posta adresinizi kullanarak aşağıdaki adreslere her zaman iletebilirsiniz."
+          ]
+        },
+        {
+          "kv": [
+            [
+              "Veri Sorumlusu:",
+              "VF Ege Giyim Sanayi ve Ticaret Ltd. Şti."
+            ],
+            [
+              "Mersis numarası:",
+              "0925050222100020"
+            ],
+            [
+              "E-posta:",
+              "kvk_vfege@vfc.com"
+            ],
+            [
+              "KEP Adresi:",
+              "vfegegiyim@hs02.kep.tr"
+            ],
+            [
+              "Adres:",
+              "Akdeniz Mahallesi, Halit Ziya Bulvarı No: 1, The Mercer Kat:6 Daire: 35, 35210 Konak / İzmir"
+            ]
+          ]
+        }
+      ]
+    },
+    "mesafeli-satis-sozlesmesi": {
+      "title": "Uzak Mesafeli Satış Sözleşmesi",
+      "blocks": [
+        {
+          "h3": "TARAFLAR"
+        },
+        {
+          "h4u": "SATICI BİLGİLERİ"
+        },
+        {
+          "kv": [
+            [
+              "Unvanı:",
+              "RND Yazılım ve E-Ticaret Anonim Şirketi (SATICI)"
+            ],
+            [
+              "Adresi:",
+              "4. Levent, Eski Büyükdere Caddesi Yunus Emre Sok. Topçu İş Merkezi, No:1 Kat:5 D:14/B Adres No: 3286316439 Kağıthane, İstanbul D:14, 34416 Kâğıthane/İstanbul"
+            ],
+            [
+              "Telefon Numarası:",
+              "+90 850 333 63 87"
+            ],
+            [
+              "Faks Numarası:",
+              "+90 212 324 73 44"
+            ],
+            [
+              "MERSİS No:",
+              "0735-1333-7920-0001"
+            ],
+            [
+              "Vergi Dairesi / No:",
+              "Maslak Vergi Dairesi / 7351333792"
+            ],
+            [
+              "E-Posta Adresi:",
+              "online@vans.com"
+            ],
+            [
+              "ALICI’nın İade Halinde Malı Satıcıya Göndereceği Kargo Şirketi:",
+              "DHL eCommerce"
+            ],
+            [
+              "ALICI’nın İade Halinde Malı Satıcıya Göndereceği Adres:",
+              "Çelik&Özer İş Merkezi Hamidiye Mah. Girne Cad. No: 47 Zemin Kat No: 9 Kağıthane/İstanbul"
+            ]
+          ]
+        },
+        {
+          "h3": "ALICI BİLGİLERİ"
+        },
+        {
+          "kv": [
+            [
+              "Adı Soyadı / Unvanı :",
+              "[.] (\"ALICI\")"
+            ],
+            [
+              "Adresi :",
+              "[.]"
+            ],
+            [
+              "Telefon :",
+              "[.]"
+            ],
+            [
+              "E-posta :",
+              "[.]"
+            ]
+          ]
+        },
+        {
+          "h3": "SÖZLEŞME’NİN KONUSU VE KAPSAMI"
+        },
+        {
+          "lines": [
+            [
+              "İşbu Mesafeli Satış Sözleşmesi (",
+              {
+                "text": "\"Sözleşme\"",
+                "to": null,
+                "target": null,
+                "bold": true
+              },
+              ") 6502 Sayılı Tüketicinin Korunması Hakkında Kanun (",
+              {
+                "text": "\"Kanun\"",
+                "to": null,
+                "target": null,
+                "bold": true
+              },
+              ") ve 29188 sayılı Mesafeli Sözleşmeler Yönetmeliği’ne uygun olarak düzenlenmiştir. Taraflar, bu Sözleşme kapsamında Kanun’dan ve Mesafeli Sözleşmeler Yönetmeliği’nden doğan yükümlülük ve sorumlulukları bildiklerini ve anladıklarını kabul ve beyan eder."
+            ],
+            [
+              "Sözleşme’nin konusu; ALICI’nın www.vans.com.tr alan adlı internet sitesinden (",
+              {
+                "text": "\"İnternet Sitesi\"",
+                "to": null,
+                "target": null,
+                "bold": true
+              },
+              ") mal veya hizmet (",
+              {
+                "text": "\"Ürünler\"",
+                "to": null,
+                "target": null,
+                "bold": true
+              },
+              ") satın almak için elektronik olarak verdiği siparişe ilişkin olarak, Sözleşme’de nitelikleri belirtilen mal veya hizmetin satışı ve teslimi konusunda Kanun ve Mesafeli Sözleşmeler Yönetmeliği hükümleri gereğince tarafların hak ve yükümlülüklerinin belirlenmesidir."
+            ],
+            "ALICI bu Sözleşme’yi İnternet Sitesi üzerinden onayladıktan sonra, sipariş verdiği Ürün(ler)’in bedeli ve masrafları seçtiği ödeme yöntemiyle tahsil edilir."
+          ]
+        },
+        {
+          "h3": "SÖZLEŞME KONUSU ÜRÜN VE FİYAT"
+        },
+        {
+          "p": [
+            "İlan edilen fiyatlar ve vaatler güncellenene ve değiştirilene kadar geçerlidir. Süreli olarak ilan edilen fiyatlar belirtilen süre sonuna kadar geçerlidir. Ürünlere ilişkin fiyat, ödeme ve teslimat bilgileri aşağıdaki gibidir. Ürünlere ilişkin önceden hesaplanamayan her türlü vergi, resim, harç gibi ek ücretler de ALICI tarafından ödenir."
+          ]
+        },
+        {
+          "table": {
+            "narrow": true,
+            "head": [
+              "Ürün Kodu Ve Adı",
+              "Adet",
+              "Birim Fiyatı",
+              "Birim İndirimi"
+            ],
+            "rows": [
+              [
+                "[.]",
+                "[.]",
+                "[.]",
+                "[.]"
+              ]
+            ],
+            "footer": [
+              "Toplam Satış Tutarı: [.]",
+              "KDV Dahil Toplam Tutar: [.]",
+              "Kargo: [.]",
+              "Kargo hariç toplam ürün bedeli: [.]",
+              "Kargo ücreti: [.]",
+              "Kargo dahil toplam bedeli: [.]",
+              "Ödeme şekli ve planı: [.]",
+              "Alınan vade farkı: [.]",
+              "Vade farkı hesabında kullanılan faiz oranı: [.]",
+              "Kupon: [.]",
+              "Puan: [.]",
+              "Vade Farkı: [.]"
+            ]
+          }
+        },
+        {
+          "h3": "TESLİMAT MASRAFLARI VE İFA"
+        },
+        {
+          "kv": [
+            [
+              "Teslimat Adresi:",
+              "[.]"
+            ],
+            [
+              "Teslim Edilecek Kişi(ler):",
+              "[.]"
+            ]
+          ]
+        },
+        {
+          "lines": [
+            "Ürünlerin sevkiyatına, stokta olması halinde ALICI’nın siparişini takiben 7 (yedi) iş günü içinde başlanır.",
+            "SATICI, Sözleşme konusu mal veya hizmeti tüketici mevzuatına uygun olarak, sağlam, eksiksiz, siparişte belirtilen niteliklere uygun ve varsa kullanım kılavuzlarıyla ALICI’ya teslim eder.",
+            "Ürün, ALICI’nın sipariş formunda ve bu Sözleşme’de belirttiği adrese ve belirtilen yetkili kişi/kişilere teslim edilir. Adreste teslim alacak kimsenin bulunmaması halinde kargo firmasıyla iletişime geçerek Ürün’ün sevkiyatını takip etmek ALICI’nın sorumluluğundadır. Ürün ALICI’dan başka bir kişi/kuruluşa teslim edilecekse, teslim edilecek kişi/kuruluşun adreste bulunmaması veya teslimatı kabul etmemesinden SATICI sorumlu tutulamaz. Bu hallerde ALICI’nın Ürün’ü geç teslim almasından doğan her türlü zarar ile Ürün’ün kargo şirketinde beklemesi ve/veya SATICI’ya iade edilmesinden doğan giderler ALICI’ya aittir.",
+            "Teslimatı yapacak kargo firmasının ALICI’nın bulunduğu yerde şubesi yoksa ALICI, Ürün’ü SATICI’nın bildireceği en yakın şubeden teslim almalıdır. İade için öngörülen anlaşmalı kargo şirketinin tüketicinin bulunduğu yerde şubesi yoksa SATICI, ek masraf talep etmeden iade edilmek istenen Ürün’ün tüketiciden alınmasını sağlar. Bu konularda ALICI’ya e-posta, SMS veya telefonla gerekli bilgilendirme yapılır.",
+            "Aksine bir hüküm yoksa Ürün’ün teslimat masrafları ALICI’ya aittir. SATICI, İnternet Sitesi’nde ilgili siparişe özel olarak teslimat ücretini kendisinin karşılayacağını beyan etmişse teslimat masrafları SATICI’ya aittir.",
+            "Malın teslimatı, SATICI’nın stoğunun müsait olması halinde ve ödeme gerçekleştikten sonra taahhüt edilen sürede yapılır. SATICI, sipariş konusu Ürün edimini yerine getirmenin imkânsızlaştığı haller ve tüketicinin isteği veya kişisel ihtiyaçları doğrultusunda hazırlanan Ürünler’e ilişkin sözleşmeler saklı kalmak kaydıyla, Ürün’ü mal veya hizmetin sipariş edilmesinden itibaren 30 (otuz) gün içinde teslim eder.",
+            "Ürün’ün olağanüstü durumlar (hava muhalefeti, yoğun trafik, deprem, sel, yangın gibi) nedeniyle 30 (otuz) günlük süre içinde teslim edilememesi halinde SATICI, ALICI’yı bilgilendirir. Bu durumda ALICI siparişini iptal edebilir, benzer bir ürün sipariş edebilir veya olağanüstü durum sona erene kadar bekleyebilir.",
+            "Herhangi bir nedenle mal veya hizmetin bedeli ALICI tarafından ödenmez veya yapılan ödeme banka kayıtlarında iptal edilirse SATICI, mal veya hizmeti teslim yükümlülüğünden kurtulmuş sayılır.",
+            "Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkânsızlaştığı hallerde SATICI, bu durumu öğrendiği tarihten itibaren 3 (üç) gün içinde ALICI’yı bilgilendirir ve varsa teslimat masrafları dahil tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç 14 (on dört) gün içinde iade eder.",
+            "ALICI, Ürün’ü teslim aldığı anda kontrol etmek ve kargodan kaynaklanan bir sorun gördüğünde Ürün’ü kabul etmeyip kargo firması yetkilisine tutanak tutturmakla sorumludur. Aksi halde SATICI sorumluluk kabul etmez.",
+            "SATICI tarafından aksi yazılı olarak öngörülmemişse ALICI, Ürün’ü teslim almadan önce bedelini tamamen ödemiş olmalıdır. Peşin satışlarda teslimattan önce Ürün bedeli SATICI’ya tamamen ödenmezse, taksitli satışlarda vadesi gelen taksit ödenmezse SATICI, Sözleşme’yi tek taraflı olarak iptal edebilir ve Ürün’ü teslim etmeyebilir.",
+            "Herhangi bir nedenle ALICI’nın yaptığı ödeme banka kayıtlarında iptal edilirse SATICI, Ürün’ün teslimi yükümlülüğünden kurtulmuş sayılır. Ürün’ün tesliminden sonra ALICI’ya ait kredi kartının ALICI’nın kusurundan kaynaklanmayan bir şekilde yetkisiz kişilerce haksız veya hukuka aykırı olarak kullanılması nedeniyle ilgili banka veya finans kuruluşunun mal veya hizmet bedelini SATICI’ya ödememesi halinde ALICI, kendisine teslim edilmiş olması kaydıyla malı veya hizmeti 3 (üç) gün içinde SATICI’ya iade etmekle yükümlüdür. Bu halde teslimat giderleri ALICI’ya aittir."
+          ]
+        },
+        {
+          "h3": "ALICI’NIN BEYAN VE TAAHHÜTLERİ"
+        },
+        {
+          "lines": [
+            "ALICI, İnternet Sitesi’nde yer alan Sözleşme konusu Ürünler’in temel nitelikleri, satış fiyatı ve ödeme şekli ile teslimat ve kargo bedeline ilişkin olarak SATICI tarafından yüklenen Ön Bilgilendirme Formu’nu okuyup bilgi sahibi olduğunu ve elektronik ortamda gerekli teyidi verdiğini beyan eder.",
+            "ALICI, tüketici olarak talep ve şikayetlerini yukarıdaki SATICI iletişim bilgileri ve/veya online@vans.com adresi üzerinden iletebilir.",
+            "ALICI, bu Sözleşme’yi ve Ön Bilgilendirme Formu’nu elektronik ortamda teyit etmekle, mesafeli sözleşmelerin kurulmasından önce SATICI tarafından ALICI’ya verilmesi gereken adres, siparişi verilen mal veya hizmetin temel özellikleri, vergiler dahil fiyatı, ödeme ve teslimat ile teslimat fiyatı bilgilerini de doğru ve eksiksiz olarak edindiğini teyit etmiş olur.",
+            "ALICI’nın tüzel kişi olması halinde ALICI, ticari ya da mesleki amaçlarla satın aldığı Ürünler için cayma hakkı başta olmak üzere Kanun kapsamındaki haklardan yararlanamaz. Ayrıca ALICI’nın tüzel kişi olduğu hallerde vergi mevzuatı gereği, ALICI tarafından kanunen iade faturası kesilmesi gereken hallerin yanı sıra Ürün’le birlikte iade edilecek faturanın iadeyle ilgili bölümü doldurulup imzalanır. Tüzel kişiler adına düzenlenen sipariş iadeleri, iade faturası kesilmediği takdirde kabul edilmez.",
+            "Bu Sözleşme ve Ön Bilgilendirme Formu, ALICI tarafından İnternet Sitesi’nde onaylanarak kurulduktan sonra ALICI’ya e-posta ile gönderilir. ALICI, Sözleşme’ye ve Ön Bilgilendirme Formu’na buradan erişebileceğini anlar ve kabul eder. Söz konusu metinler SATICI tarafından en az 10 (on) yıl süreyle saklanır.",
+            "ALICI’nın kredi kartıyla yaptığı işlemlerde temerrüde düşmesi halinde kart sahibi, bankasıyla yaptığı kredi kartı sözleşmesi çerçevesinde faiz öder ve bankaya karşı sorumlu olur. Bu durumda ilgili banka hukuki yollara başvurabilir; doğacak masrafları ve vekâlet ücretini ALICI’dan talep edebilir. Her koşulda ALICI’nın borcundan dolayı temerrüde düşmesi halinde ALICI, borcun gecikmeli ifasından dolayı SATICI’nın uğradığı zarar ve ziyandan sorumlu olur."
+          ]
+        },
+        {
+          "h3": "CAYMA HAKKI"
+        },
+        {
+          "lines": [
+            "ALICI, Ürün’ü teslim aldığı tarihten itibaren 14 (on dört) gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin bu Sözleşme’den cayma hakkına sahiptir. ALICI, malın teslimine kadar olan süre içinde de cayma hakkını kullanabilir.",
+            "ALICI, cayma hakkı kapsamında ürünleri iade ederken e-fatura çıktısındaki iade nedenlerinden \"cayma hakkı sebebiyle ürünleri iade ettiğini\" içeren nedeni işaretler, ıslak imzayla imzalar ve ürünleri iade depo adresine gönderilmek üzere kargoya verir.",
+            "ALICI, cayma hakkını kullanmak için (i) İnternet Sitesi’ne üye ise Üyelik > Hesabım > Siparişlerim bölümünden siparişini bulup iade etmek istediği ürünü ve iade nedenini seçerek ürünleri, siparişle gelen e-fatura çıktısını imzalayarak iade adresine gönderebilir, (ii) 0850 333 63 94 numaralı telefondan müşteri hizmetlerine ulaşarak verilen yönlendirmeleri izleyebilir veya (iii) 5.2. maddedeki adımları izleyebilir. ALICI, tercih ettiği yönteme göre cayma hakkını kullandığı tarihten itibaren 14 (on dört) gün içinde malı geri göndermelidir. Ürün; faturası, malın kutusu, ambalajı, varsa standart aksesuarları ve Ürün’le birlikte hediye edilen diğer ürünlerle birlikte eksiksiz ve hasarsız olarak iade edilmelidir. ALICI, cayma süresi içinde malı işleyişine, teknik özelliklerine ve kullanım talimatlarına uygun şekilde kullandığında oluşan değişiklik ve bozulmalardan sorumlu değildir. Buna göre cayma tarihine kadar Ürün’ün kullanım talimatlarına, teknik özelliklerine ve işleyişine uygun kullanılmaması nedeniyle değişiklik veya bozulma olursa ALICI cayma hakkını kaybedebilir; SATICI’nın takdirine bağlı olarak iade edilecek Ürün bedelinden değişiklik/bozulma kadar indirim yapılabilir.",
+            "ALICI’nın iade edeceği Ürün’ü, Ön Bilgilendirme Formu’nda belirtilen SATICI’nın anlaşmalı kargo şirketiyle göndermesi halinde iade masrafı SATICI tarafından ödenir. ALICI’nın iade edeceği malı anlaşmalı kargo şirketi dışında bir kargo şirketiyle göndermesi halinde iade masrafından ve malın kargo sürecinde uğrayacağı hasardan ALICI sorumludur.",
+            "ALICI’nın cayma hakkını kullanması halinde, (i) iade edilecek Ürün SATICI’nın anlaşmalı kargo şirketiyle gönderilmişse kargoya teslim edildiği tarihten itibaren, (ii) Ürün farklı bir kargo şirketiyle gönderilmişse SATICI’ya ulaştığı tarihten itibaren ve (iii) malın tesliminden önce cayma hakkı kullanılmışsa cayma bildiriminin SATICI’ya ulaştığı tarihten itibaren 14 (on dört) gün içinde SATICI, varsa Ürün’ün teslim masrafları dahil ALICI’nın ilgili Ürün’e ilişkin yaptığı tüm ödemeleri, satın alırken kullandığı ödeme aracına uygun şekilde ve tüketiciye herhangi bir masraf veya yükümlülük getirmeden tek seferde iade eder. Kredi kartıyla yapılan işlemlerde Ürün bedelinin bankaya iadesi SATICI tarafından yapıldıktan sonra ALICI hesaplarına yansıması tamamen bankayla ilgili bir süreç olduğundan ALICI, olası gecikmeler için SATICI’nın müdahalesinin ve sorumluluk üstlenmesinin mümkün olmadığını kabul eder."
+          ]
+        },
+        {
+          "h3": "CAYMA HAKKININ KULLANILAMAYACAĞI HALLER"
+        },
+        {
+          "p": [
+            "Mevzuat uyarınca ALICI aşağıdaki hallerde cayma hakkına sahip değildir:"
+          ],
+          "indent": true
+        },
+        {
+          "lines": [
+            "Fiyatı finansal piyasalardaki dalgalanmalara bağlı olarak değişen ve SATICI’nın kontrolünde olmayan mal veya hizmetlere ilişkin sözleşmeler (örn. ziynet, altın ve gümüş kategorisindeki ürünler);",
+            "ALICI’nın istekleri veya açıkça kişisel ihtiyaçları doğrultusunda hazırlanan, niteliği itibarıyla geri gönderilmeye elverişli olmayan ve çabuk bozulma tehlikesi olan veya son kullanma tarihi geçme ihtimali olan malların teslimine ilişkin sözleşmeler;",
+            "Tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olan mallardan iadesi sağlık ve hijyen açısından uygun olmayanların teslimine ilişkin sözleşmeler;",
+            "Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler;",
+            "ALICI tarafından ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olması şartıyla maddi ortamda sunulan kitap, ses veya görüntü kayıtları, yazılım programları ve bilgisayar sarf malzemelerine ilişkin sözleşmeler;",
+            "Abonelik sözleşmesi kapsamında sağlananlar dışında gazete, dergi gibi süreli yayınların teslimine ilişkin sözleşmeler;",
+            "Belirli bir tarihte veya dönemde yapılması gereken konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler;",
+            "Bahis ve piyangoya ilişkin hizmetlerin ifasına ilişkin sözleşmeler;",
+            "Cayma hakkı süresi sona ermeden önce tüketicinin onayıyla ifasına başlanan hizmetlere ilişkin sözleşmeler; ve",
+            "Elektronik ortamda anında ifa edilen hizmetler ile tüketiciye anında teslim edilen gayri maddi mallara ilişkin sözleşmeler (kupon gibi).",
+            "2918 sayılı Karayolları Trafik Kanunu’na göre tescili zorunlu taşınırlar ile kayıt veya tescil zorunluluğu bulunan insansız hava araçlarına ilişkin sözleşmeler,",
+            "Canlı müzayede şeklinde açık artırma yoluyla kurulan sözleşmeler,",
+            "Tanıtma ve kullanma kılavuzunda satıcı veya yetkili servis tarafından kurulum veya montajının yapılacağı belirtilen mallardan kurulumu ya da montajı yapılanlara ilişkin sözleşmeler."
+          ],
+          "deep": true
+        },
+        {
+          "lines": [
+            "Mesafeli Sözleşmeler Yönetmeliği’nin kapsamı dışında bırakılan mal veya hizmetler (SATICI’nın düzenli teslimatlarıyla ALICI’nın meskenine teslim edilen gıda maddeleri, içecekler ya da diğer günlük tüketim maddeleri ile seyahat, konaklama, lokantacılık, eğlence sektörü gibi alanlardaki hizmetler) bakımından cayma hakkı kullanılamaz.",
+            "Ek olarak, tüzel kişi ALICILAR cayma hakkına sahip değildir.",
+            "Cayma hakkının sipariş konusu ürünlerin tamamı veya bir kısmı için kullanıldığı durumlarda (varsa ALICI’nın yararlandığı) SATICI’nın ücretsiz kargo (teslim) kampanyasındaki asgari alışveriş tutarının altına düşülmesi halinde, kampanya kapsamında tahsil edilmemiş teslim-kargo bedelinin tamamı ALICI’ya iade edilecek tutardan düşülür. ALICI’nın teslim-kargo ücreti ödediği hallerde bu ücretin tamamı ALICI’ya iade edilir."
+          ]
+        },
+        {
+          "h3": "ÖDÜL VE PROMOSYONLAR"
+        },
+        {
+          "lines": [
+            "İnternet Sitesi’ndeki alışverişlerde indirim vb. sağlayan ödül puanlarına ilişkin olarak, Sözleşme’den cayma veya Sözleşme’nin feshi ya da iptali nedeniyle ALICI’ya geri ödeme yapılması gerekirse, söz konusu ödül puanları, hediyeler ve benzerlerinin tutarı (parasal değeri) ALICI’dan geri alınır. Geri alma işlemi öncelikle ALICI’nın sistemdeki mevcut ödül puanlarından, bunun bulunmaması halinde SATICI’nın ALICI’ya iade edeceği bedelden nakden indirilerek yapılır.",
+            "ALICI’nın bu Sözleşme konusu Ürün alışverişinde ödemeyi kısmen/tamamen ödül puanları vb. ile yapmış olması ve Sözleşme uyarınca Ürün bedelinin ALICI’ya geri ödenmesinin söz konusu olması halinde, ALICI’nın İnternet Sitesi’nden satın alırken kullandığı ödül puanı ve benzerleri ALICI’ya yine puan olarak iade edilebilir.",
+            "ALICI’nın herhangi bir surette haksız ödül puanı kazandığı veya kullandığı tespit edilirse, söz konusu puanların parasal değeri SATICI tarafından ALICI’dan (kredi kartından, nakden ve sair yasal yöntemlerle) tahsil edilebilir. Bu hüküm, SATICI tarafından ALICI’ya hediye edilen malların bedeli için de geçerlidir.",
+            "SATICI’dan kazanılan veya SATICI nezdinde kullanılan ödül puanları, hediye çekleri vb. karşılığında nakdi para talepleri hiçbir durumda kabul edilmez.",
+            "Yukarıdaki hükümler, varsa ALICI’nın doğrudan SATICI’dan edindiği ödül puanı kazanım ve kullanımlarında da kıyasen uygulanır.",
+            "ALICI’nın herhangi bir SATICI kampanyasındaki asgari tutarda alışveriş yaparak indirim kazandığı, bedelsiz (hediye) ürün aldığı veya hediye çeki vb. kazandığı/kullandığı tüm hallerde; cayma hakkının kullanılması sonucu söz konusu asgari tutarın altına inilmesi, hediye çeki vb. kazanım/kullanım şartının ortadan kalkması veya genel olarak ALICI kampanya şartlarının yerine getirilememesi hallerinde, söz konusu indirim/iskontonun (varsa hediye ürün bedelinin) tamamı ALICI’ya iade edilecek tutardan düşülür. ALICI bu alışveriş sebebiyle (sanal/fiziki) hediye çeki, puan vb. kazanmışsa bunlar iptal edilir; (sanal veya fiziki) hediye çeki, puan vb. kullanmışsa bunların bedelinin tamamı yine ALICI’ya iade edilecek tutardan düşülür. ALICI’ya iade edilecek tutarın yetmediği hallerde ilgili indirim/iskonto/hediye ürün bedeli/hediye çeki/puan bedeli, ALICI’nın alışveriş sırasında kullandığı ödeme aracından (kredi kartı vb. dahil) tahsil edilir.",
+            "Bu hükümler, ayıba karşı sorumluluk halleri hariç cayma hakkının kullanıldığı hallerde uygulanır."
+          ]
+        },
+        {
+          "h3": "UYUŞMAZLIKLARIN ÇÖZÜMÜ"
+        },
+        {
+          "lines": [
+            "Bu Sözleşme’den doğabilecek uyuşmazlıklarda, Ticaret Bakanlığı’nca yasa gereği her yıl belirlenen/ilan edilen parasal sınırlar dahilinde İl ve İlçe Tüketici Hakem Heyetleri, bu sınırları aşan durumlarda Tüketici Mahkemeleri görevlidir. ALICI, bu çerçevede kendi veya dilerse SATICI’nın yerleşim yerindeki (ikametgâhındaki) Hakem Heyetleri’ne veya mevzuatta öngörülen hallerde Kanun’un 73/A maddesi uyarınca arabulucuya başvurulması şartıyla Tüketici Mahkemeleri’ne başvurabilir.",
+            "Bu Sözleşme kapsamında taraflar arasındaki her türlü yazışma, mevzuatta sayılan zorunlu haller dışında elektronik posta aracılığıyla yapılır. ALICI, bu Sözleşme’den doğabilecek ihtilaflarda SATICI’nın resmi defter ve ticari kayıtlarının, kendi veritabanında ve sunucularında tuttuğu elektronik bilgilerin ve bilgisayar kayıtlarının bağlayıcı, kesin ve münhasır delil teşkil edeceğini ve bu maddenin 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 193. maddesi anlamında delil sözleşmesi niteliğinde olduğunu kabul, beyan ve taahhüt eder."
+          ]
+        },
+        {
+          "p": [
+            "9 (dokuz) maddeden oluşan bu Sözleşme, taraflarca okunarak [.] tarihinde ALICI tarafından elektronik ortamda onaylanmak suretiyle kurulmuş ve yürürlüğe girmiştir."
+          ]
+        },
+        {
+          "p": [
+            "Güncelleme Tarihi: 7.05.2026"
+          ]
+        }
+      ]
+    },
+    "cerez-politikasi": {
+      "title": null,
+      "blocks": [
+        {
+          "h2": "ÇEREZ POLİTİKASI"
+        },
+        {
+          "p": [
+            "VF Ege Giyim Sanayi ve Ticaret Ltd. Şti. (\"VF\") olarak, kullanıcılarımızın hizmetlerimizden güvenli ve eksiksiz şekilde yararlanabilmesi için sitemizi kullanan kişilerin gizliliğini korumaya çalışıyoruz."
+          ]
+        },
+        {
+          "p": [
+            {
+              "text": "www.vans.com.tr",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " alan adlı site (“Site”) ile mobil uygulamanın (birlikte “Platform”) çeşitli fonksiyonlarını yerine getirmek, daha iyi bir alışveriş ve kullanım deneyimi sağlamak, ziyaretçilere kişisel içerik ve reklamlar göstermek, site içinde analitik faaliyetler gerçekleştirmek ve ziyaretçi kullanım alışkanlıklarını takip etmek amacıyla çerezler kullanılmaktadır. Çerezlerin başlıca amacı web sitemizdeki ve mobil uygulamamızdaki deneyiminizi iyileştirmektir. Çerezler internet sitemizin ve mobil uygulamamızın daha etkili ve güvenli olmasına yardım eder; sitemizi ziyaretçi hareket ve tercihlerine göre geliştirmemize, ziyaretçilerin aradıklarını daha kolay bulmasına, sonraki ziyaretlerde bunları hatırlamaya, tercihleri saptayıp uygun ürünleri öne çıkarmaya ve benzeri konularda yardımcı olur."
+          ]
+        },
+        {
+          "p": [
+            "VF, bu Çerez Politikası’nı KVKK Aydınlatma Metni’ne ek olarak, Site’de hangi çerezlerin kullanıldığını ve kullanıcıların bu konudaki tercihlerini nasıl yönetebileceğini açıklamak amacıyla hazırlamıştır."
+          ]
+        },
+        {
+          "h2": "ÇEREZ (“COOKİE”) NEDİR?"
+        },
+        {
+          "p": [
+            "Çerezler, ziyaret ettiğiniz internet siteleri tarafından tarayıcılar aracılığıyla cihazınıza veya ağ sunucusuna depolanan küçük metin dosyalarıdır. Çerezler, ziyaret ettiğiniz web sitesiyle ilişkili sunucular tarafından oluşturulur. Böylece ziyaretçi aynı siteyi tekrar ziyaret ettiğinde sunucu bunu anlayabilir."
+          ]
+        },
+        {
+          "p": [
+            "Çerezler, ziyaretçilere ilişkin isim, cinsiyet veya adres gibi kişisel verileri içermez; yalnızca internet ortamındaki ziyaret geçmişinize dair bilgi içerir. Çerezler, Platform’a erişmek için kullandığınız tarayıcıya ve tarayıcının çalıştığı cihaza özeldir; istenildiğinde kullanıcı tarafından silinebilir veya erişime kapatılabilir."
+          ]
+        },
+        {
+          "h2": "HANGİ ÇEREZLER KULLANILMAKTADIR?"
+        },
+        {
+          "p": [
+            "Çerezler sahipleri, kullanım ömürleri ve kullanım amaçları açısından sınıflandırılabilir. Çerezi yerleştiren tarafa göre (i) birinci taraf çerezler ve (ii) üçüncü taraf çerezler olarak ayrılabilir. Birinci taraf çerezler VF tarafından oluşturulurken, üçüncü taraf çerezleri VF ile iş birliği yapan farklı firmalar yönetir."
+          ]
+        },
+        {
+          "p": [
+            "Aktif olduğu süreye göre (i) oturum çerezleri ve (ii) kalıcı çerezler kullanılmaktadır. Oturum çerezleri ziyaretçinin Platform’dan ayrılmasıyla silinirken, kalıcı çerezler kullanım alanına bağlı olarak çeşitli sürelerle ziyaretçilerin cihazlarında kalabilir. Kalıcı çerezler özellikle Platform’la ilgili ayarlarınız ve kişiselleştirme tercihleriniz için kullanılır."
+          ]
+        },
+        {
+          "p": [
+            "Kullanım amaçlarına göre Platform’da (i) teknik çerezler, (ii) doğrulama çerezleri, (iii) hedefleme/reklam çerezleri, (iv) kişiselleştirme çerezleri ve (v) analitik çerezler kullanılmaktadır."
+          ]
+        },
+        {
+          "h2": "ÇEREZLERİN KULLANIM AMACI VE HUKUKİ SEBEBİ NEDİR?"
+        },
+        {
+          "p": [
+            "Kesinlikle gerekli çerezler, veri sorumlusunun meşru menfaati kapsamında ve bir sözleşmenin kurulması ve ifası amacıyla kullanılmaktadır. Bunun dışındaki çerezler için kişisel verilerinizi işlerken açık rızanıza dayanırız. Çerez yönetim paneli üzerinden internet sitemizde kullanılan çerez çeşitlerini görebilir ve kesinlikle gerekli çerezler dışındaki tüm çerezler için tercihlerinizi dilediğiniz zaman değiştirebilirsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Platform’da çerezler aşağıdaki amaçlarla kullanılmaktadır:"
+          ]
+        },
+        {
+          "h4": "Platform’un çalışması için gerekli temel fonksiyonları gerçekleştirmek."
+        },
+        {
+          "p": [
+            "Örneğin, ziyaretçilerin sepetindeki ürünlerin ziyaret süresince kaybolmaması, oturum açan üyelerin Platform’da farklı sayfaları gezerken tekrar şifre girmelerine gerek kalmaması ve Platform’daki oturum işlemlerinin yönetilmesi."
+          ]
+        },
+        {
+          "h4": "Platform’u analiz etmek ve Platform’un performansını artırmak."
+        },
+        {
+          "p": [
+            "Örneğin, Platform’un üzerinde çalıştığı farklı sunucuların entegrasyonu, Platform’u ziyaret edenlerin sayısının tespiti ve buna göre performans ayarlarının yapılması ya da ziyaretçilerin aradıklarını bulmalarının kolaylaştırılması."
+          ]
+        },
+        {
+          "h4": "Platform’un işlevselliğini artırmak ve kullanım kolaylığı sağlamak."
+        },
+        {
+          "p": [
+            "Örneğin, Platform üzerinden üçüncü taraf sosyal medya mecralarında paylaşım yapmak, Platform’u ziyaret eden kişinin bir sonraki ziyaretinde kullanıcı adı bilgisinin ya da arama sorgularının hatırlanması."
+          ]
+        },
+        {
+          "h4": "Kişiselleştirme, hedefleme ve reklamcılık faaliyeti gerçekleştirmek."
+        },
+        {
+          "p": [
+            "Örneğin, ziyaretçilerin görüntüledikleri sayfa ve ürünler üzerinden ilgi alanlarıyla bağlantılı reklam gösterilmesi."
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Kullanılan Çerez",
+              "Şirket Adı",
+              "Kullanım Amacı",
+              "Süre ( Gün)",
+              "Kategori"
+            ],
+            "rows": [
+              [
+                "ASP.NET_SessionId",
+                "Microsoft’s ASP.NET / 3.taraf",
+                "Microsoft’s ASP.NET uygulaması tarafından, kullanıcının web sitesi gezintisi sırasındaki kullanıcı verilerini tutmak amacıyla kullanılan çerezdir.",
+                "Oturum",
+                "Zorunlu"
+              ],
+              [
+                "_gcl_au",
+                "Google Etiket Yöneticisi / 3.taraf",
+                "Google Etiket Yöneticisi hizmetlerini kullanan web sitelerinin reklam verimliliğini denemek için kullanılan çerezdir.",
+                "3 ay",
+                "Performans ve Analitik"
+              ],
+              [
+                "test_cookie",
+                "doubleclick.net / 3.taraf",
+                "doubleclick.net tarafından ayarlanır ve kullanıcının tarayıcısının çerezleri destekleyip desteklemediğini belirlemek için kullanılır.",
+                "15 dakika",
+                "Hedefleme Çerezleri"
+              ],
+              [
+                "OptanonConsent",
+                "OneTrust / 3.taraf",
+                "OneTrust, bu tanımlama bilgisini sitenin tanımlama bilgisi kategorileriyle ilgili ayrıntıları depolamak ve ziyaretçilerin her kategorinin kullanımına izin verip vermediğini kontrol etmek için ayarlar.",
+                "1 yıl",
+                "Zorunlu"
+              ],
+              [
+                "CLID",
+                "Microsoft Clarity / 3.taraf",
+                "Clarity’nin, kullanıcıyı Clarity kullanan herhangi bir sitede ilk kez gördüğü kişi olarak tanımlar.",
+                "1 yıl",
+                "Diğer"
+              ],
+              [
+                "_ga",
+                "Google Analytics / 3.taraf",
+                "Google Analytics tarafından yüklenen _ga çerezi, ziyaretçi, oturum ve kampanya verilerini hesaplar ve sitenin analiz raporu için site kullanımını takip eder. Çerez bilgileri anonim olarak saklar ve benzersiz ziyaretçileri tanımak için rastgele oluşturulmuş bir numara atar.",
+                "2 yıl",
+                "Performans ve Analitik"
+              ],
+              [
+                "_gid",
+                "Google Analytics / 3.taraf",
+                "Google Analytics tarafından yüklenen _gid çerezi, ziyaretçilerin web sitesini nasıl kullandıklarına ilişkin bilgileri depolarken web sitesinin performansına ilişkin bir analiz raporu da oluşturur. Toplanan verilerden bazıları ziyaretçi sayısını, kaynaklarını ve anonim olarak ziyaret ettikleri sayfaları içerir.",
+                "1 gün",
+                "Performans ve Analitik"
+              ],
+              [
+                "_gat_UA-182996680-1",
+                "Google Analytics / 3.taraf",
+                "Bu çerez, Google tarafından yüksek trafik hacimli web sitelerinde kaydedilen veri miktarını sınırlamak için kullanılır.",
+                "1 dakika",
+                "Performans ve Analitik"
+              ],
+              [
+                "_ga_CPY9PEJ4S4",
+                "Google Analytics / 3.taraf",
+                "Bu çerezler web sitemiz için izleme verilerini saklar: oturumlar, sayfada geçirilen süre, hemen çıkma oranı vb. ile ziyaret edilen sayfalara yönlendiren kanallar.",
+                "2 yıl",
+                "Performans ve Analitik"
+              ],
+              [
+                "_clck",
+                "Microsoft Clarity / 3.taraf",
+                "Microsoft Clarity, pazarlama/takip amacıyla ilgili çerezi kullanmaktadır.",
+                "1 yıl",
+                "Performans ve Analitik"
+              ],
+              [
+                "_fbp",
+                "Facebook / 3.taraf",
+                "Bu çerez, web sitesi ziyaret edildikten sonra Facebook’ta veya Facebook reklamcılığının desteklediği bir dijital platformda reklam görüntülemek üzere Facebook tarafından ayarlanır.",
+                "3 ay",
+                "Hedefleme Çerezleri"
+              ],
+              [
+                "SRM_B",
+                "Microsoft Advertising / 3.taraf",
+                "Microsoft Advertising tarafından ziyaretçiler için benzersiz bir kimlik olarak kullanılır.",
+                "1 yıl 24 gün",
+                "Hedefleme Çerezleri"
+              ],
+              [
+                "SM",
+                "Microsoft / 3.taraf",
+                "Aynı reklam ağını kullanan web sitelerinde tekrar ziyaretler sırasında kullanıcının cihazını tanımlayan benzersiz bir kimlik kaydeder. Kimlik, hedeflenen reklamlara izin vermek için kullanılır.",
+                "Oturum",
+                "Performans ve Analitik"
+              ],
+              [
+                "MUID",
+                "Microsoft / 3.taraf",
+                "Microsoft tarafından benzersiz bir kullanıcı kimliği olarak yaygın şekilde kullanılır. Tanımlama bilgisi, kimliği birçok Microsoft etki alanında senkronize ederek kullanıcı izlemeyi etkinleştirir.",
+                "1 yıl 24 gün",
+                "Performans ve Analitik"
+              ],
+              [
+                "ANONCHK",
+                "Bing / 3.taraf",
+                "Bing tarafından ayarlanan ANONCHK tanımlama bilgisi, bir kullanıcının oturum kimliğini depolamak ve Bing arama motorundaki reklamlardan gelen tıklamaları doğrulamak için kullanılır. Çerez raporlama ve kişiselleştirmeye de yardımcı olur.",
+                "10 dakika",
+                "Performans ve Analitik"
+              ],
+              [
+                "_clsk",
+                "Microsoft Clarity / 3.taraf",
+                "Bir kullanıcının birden fazla sayfa görüntülemesini tek bir Clarity oturum kaydına bağlar.",
+                "1 gün",
+                "Performans ve Analitik"
+              ],
+              [
+                "s",
+                "Insider / 3.taraf",
+                "Insider, bu tanımlama bilgisini sayfada kişiselleştirilmiş ürün önerileri gösterecek şekilde ayarlar.",
+                "Oturum",
+                "Hedefleme Çerezleri"
+              ],
+              [
+                "cdv",
+                "Insider / 3.taraf",
+                "Insider, bu tanımlama bilgisini sayfada kişiselleştirilmiş ürün önerileri gösterecek şekilde ayarlar.",
+                "1 yıl",
+                "Fonksiyonel"
+              ],
+              [
+                "scarab.visitor",
+                "Insider / 3.taraf",
+                "Insider, oturumlar aracılığıyla ziyaretçiyi tanımlayacak ziyaretçi kimliğini saklamak için bu çerezi ayarlar.",
+                "1 yıl",
+                "Performans ve Analitik"
+              ],
+              [
+                "__RequestVerificationToken",
+                "www.vans.com.tr / 1.taraf",
+                "ASP.NET MVC teknolojileriyle oluşturulan web uygulamalarının ayarladığı, sahteciliğe karşı bir tanımlama bilgisidir. Siteler Arası İstek Sahtekârlığı olarak bilinen, bir web sitesine izinsiz içerik gönderilmesini durdurmak için tasarlanmıştır. Kullanıcı hakkında hiçbir bilgi tutmaz ve tarayıcı kapatıldığında silinir.",
+                "Oturum",
+                "Zorunlu"
+              ],
+              [
+                ".ASPXAUTH",
+                "www.vans.com.tr / 1.taraf",
+                "Microsoft’un .NET teknoloji platformunu kullanan siteler tarafından kullanılır. Bir sitenin güvenli alanlarına erişim sağlamak için oturum açmış kullanıcıyı tanımlamakta yaygın olarak kullanılır.",
+                "Sürekli",
+                "Zorunlu"
+              ],
+              [
+                "OptanonAlertBoxClosed",
+                "cdn.cookielaw.org / 3.taraf",
+                "OneTrust’ın tanımlama bilgisi yasası uyum çözümünün belirli sürümlerini kullanan web siteleri tarafından ayarlanır. Ziyaretçiler tanımlama bilgisi bildirimini gördükten sonra ve bazı durumlarda yalnızca bildirimi kapattıklarında ayarlanır; web sitesinin mesajı bir kullanıcıya birden fazla göstermemesini sağlar. Çerezin bir yıllık ömrü vardır ve hiçbir kişisel bilgi içermez.",
+                "Sürekli",
+                "Zorunlu"
+              ],
+              [
+                ".RndForms",
+                "www.vans.com.tr / 1.taraf",
+                "Web sitesinde kullanılan formları doldurmak amacıyla kullanılan çerezlerdir.",
+                "Sürekli",
+                "Zorunlu"
+              ],
+              [
+                "scarab.visitor",
+                "Insider / 3.taraf",
+                "Insider, bu tanımlama bilgisini sayfada kişiselleştirilmiş ürün önerileri gösterecek şekilde ayarlar.",
+                "1 yıl",
+                "Fonksiyonel"
+              ],
+              [
+                "xp",
+                "Insider / 3.taraf",
+                "Insider, bu tanımlama bilgisini sayfada kişiselleştirilmiş ürün önerileri gösterecek şekilde ayarlar.",
+                "1 yıl",
+                "Fonksiyonel"
+              ],
+              [
+                "IDE",
+                "doubleclick.net / 3.taraf",
+                "doubleclick.net tarafından ayarlanır ve kullanıcının tarayıcısının çerezleri destekleyip desteklemediğini belirlemek için kullanılır.",
+                "Sürekli",
+                "Hedefleme Çerezleri"
+              ]
+            ],
+            "centered": true
+          }
+        },
+        {
+          "h2": "KİŞİSEL VERİLERİNİZİ KİMLERE VE HANGİ AMAÇLA AKTARMAKTAYIZ?"
+        },
+        {
+          "p": [
+            "Kişisel verileriniz, çerezlerin kullanılması amacıyla yukarıda adları geçen çerez sağlayıcılarla paylaşılmaktadır."
+          ]
+        },
+        {
+          "h2": "ÇEREZ TERCİHLERİNİZİ NASIL YÖNETEBİLİRSİNİZ?"
+        },
+        {
+          "p": [
+            "VF, kullanıcıların kendi kişisel verileri üzerindeki tercihlerini kullanabilmesini son derece önemser. Ziyaretçiler, Platform’u görüntüledikleri tarayıcının ayarlarını değiştirerek çerezlere ilişkin tercihlerini kişiselleştirebilir. Kullanılan tarayıcı bu imkânı sunuyorsa, tarayıcı ayarları üzerinden çerez tercihlerini değiştirmek mümkündür. Böylece tarayıcının sunduğu imkânlara göre farklılık gösterebilmekle birlikte ziyaretçiler çerezlerin kullanılmasını engelleyebilir, çerez kullanılmadan önce uyarı almayı tercih edebilir veya yalnızca bazı çerezleri devre dışı bırakabilir ya da silebilir. Çerez tercihlerinin, Platform’a erişilen her cihazda ayrı ayrı yapılması gerekebilir. ",
+            {
+              "text": "Çerez ayarları",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " sekmesini kullanarak sitemizle ilgili çerez tercihlerinizi düzenleyip kaydedebilir, daha sonra istediğiniz zaman yeniden düzenleyebilirsiniz. Çerez tercihlerinizi Çerez İzin Aracı dışında tarayıcınızı kullanarak da belirleyebilirsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Platform’a erişirken tüm veya bazı çerezlerin kapatılması kullanım konforunun düşmesine ve/veya Platform’un bazı fonksiyonlarının çalışmamasına neden olabilir; ancak hiçbir durumda bir çerezi kapatmanız Platform’a erişmenize engel olmaz. Yaygın kullanılan tarayıcılarda çerez tercihlerinin nasıl yönetilebileceği aşağıdadır:"
+          ]
+        },
+        {
+          "kv": [
+            [
+              "Google Chrome:",
+              "Tarayıcının adres çubuğundaki kilit simgesine tıklayarak Çerezler (Cookies) seçeneğinden kişiselleştirme yapabilirsiniz."
+            ],
+            [
+              "Internet Explorer:",
+              "Araçlar bölümünden Güvenlik sekmesine tıklayarak çerezleri yönetebilirsiniz."
+            ],
+            [
+              "Firefox:",
+              "Sağ üst köşedeki menü simgesine tıklayıp Seçenekler altındaki Gizlilik düğmesiyle çerezleri yönetebilirsiniz."
+            ],
+            [
+              "Edge Explorer:",
+              "Tarayıcının adres çubuğundaki kilit simgesine tıklayarak Çerezler (Cookies) seçeneğinden kişiselleştirme yapabilirsiniz."
+            ]
+          ],
+          "plain": true
+        },
+        {
+          "p": [
+            "Seçenekler sürümlere göre değişebilir; en güncel bilgi için tarayıcınızın geliştiricisinden destek alın. Mobil cihazlarda çerezleri yönetmek için cihazın ayarlar menüsünü kullanabilirsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Çerez tercihlerinizi buraya tıklayarak güncelleyebilirsiniz."
+          ]
+        },
+        {
+          "h2": "HANGİ HAKLARA SAHİPSİNİZ?"
+        },
+        {
+          "p": [
+            "Kişisel verilerinize ilişkin olarak Kişisel Verilerin Korunması Kanunu’nun 11. maddesi uyarınca aşağıdaki haklarınız bulunmaktadır:"
+          ]
+        },
+        {
+          "bullets": [
+            "Kişisel verilerinizin işlenip işlenmediğini öğrenme,",
+            "Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme,",
+            "Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,",
+            "Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme,",
+            "Kişisel verilerin eksik veya yanlış işlenmiş olması halinde bunların düzeltilmesini isteme,",
+            "Kişisel verilerin işlenmesini gerektiren sebeplerin ortadan kalkması halinde kişisel verilerin silinmesini veya yok edilmesini isteme,",
+            "Silme ve düzeltme işlemlerinin, kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,",
+            "İşlenen verilerin münhasıran otomatik sistemlerle analiz edilmesi sonucunda aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve",
+            "Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme."
+          ]
+        },
+        {
+          "p": [
+            "VF, söz konusu talepleri otuz gün içinde sonuçlandırır. VF’nin, talebin niteliğine ve kapsamına bağlı olarak ilgili kişilerden ücret talep etme hakkı saklıdır."
+          ]
+        },
+        {
+          "h2": "HAKLARIMI NASIL KULLANABİLİRİM?"
+        },
+        {
+          "p": [
+            "Kişisel verilerinize ilişkin olarak KVKK’nın 11. maddesi kapsamındaki taleplerinizi; Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ’e uygun şekilde yazılı olarak ya da kayıtlı elektronik posta (KEP) adresi, güvenli elektronik imza, mobil imza veya VF’ye daha önce bildirdiğiniz ve sistemimizde kayıtlı e-posta adresinizi kullanarak aşağıdaki adreslere her zaman iletebilirsiniz."
+          ]
+        },
+        {
+          "p": [
+            "Veri Sorumlusu: VF Ege Giyim Sanayi ve Ticaret Ltd Şti"
+          ]
+        },
+        {
+          "p": [
+            "E-posta: kvk_vfege@vfc.com"
+          ]
+        },
+        {
+          "p": [
+            "Kep Adresi: vfegegiyim@hs02.kep.tr"
+          ]
+        },
+        {
+          "p": [
+            "Adres: Akdeniz Mahallesi, Halit Ziya Bulvarı No: 1, The Mercer Kat:6 Daire: 35, 35210 Konak / İzmir"
+          ]
+        },
+        {
+          "h2": "RIZA VE KVKK AYDINLATMA METNİ’NDEKİ DEĞİŞİKLİKLER"
+        },
+        {
+          "p": [
+            "VF, KVKK Aydınlatma Metni ile kullanıcılarına çerez kullanımının kapsamı ve amaçları hakkında ayrıntılı açıklama sunmayı ve çerez tercihleri konusunda kullanıcılarını bilgilendirmeyi hedeflemiştir. Kullanıcıların çerez tercihlerini değiştirme imkânı her zaman saklıdır."
+          ]
+        },
+        {
+          "p": [
+            "VF, Politika hükümlerini dilediği zaman değiştirebilir. Güncel Politika, Platform’da yayımlandığı tarihte yürürlük kazanır."
+          ]
+        },
+        {
+          "p": [
+            "01.04.2026"
+          ]
+        }
+      ]
+    },
+    "on-bilgilendirme-formu": {
+      "title": "ÖN BİLGİLENDİRME FORMU",
+      "plainTitle": true,
+      "blocks": [
+        {
+          "h3": "TARAFLAR"
+        },
+        {
+          "h4u": "SATICI BİLGİLERİ"
+        },
+        {
+          "kv": [
+            [
+              "Unvan:",
+              "RND YAZILIM VE E-TİCARET ANONİM ŞİRKETİ"
+            ],
+            [
+              "Adres:",
+              "4. Levent, Eski Büyükdere Caddesi Yunus Emre Sok. Topçu İş Merkezi, No:1 Kat:5 D:14/B Adres No : 3286316439 Kağıthane, İstanbul"
+            ],
+            [
+              "Telefon:",
+              "+90 0850 333 63 94"
+            ],
+            [
+              "Faks:",
+              "+90 212 324 73 44"
+            ],
+            [
+              "Eposta :",
+              "online@vans.com"
+            ],
+            [
+              "MERSİS No:",
+              "0735-1333-7920-0001"
+            ],
+            [
+              "Vergi Dairesi / No:",
+              "Maslak Vergi Dairesi / 7351333792"
+            ],
+            [
+              "E-Posta Adresi:",
+              "online@vans.com"
+            ],
+            [
+              "Alıcı’nın İade Halinde Malı Satıcı’ya Göndereceği Kargo Şirketi:",
+              "DHL eCommerce"
+            ],
+            [
+              "Alıcı’nın İade Halinde Malı Satıcı’ya Göndereceği Adres:",
+              "Çelik&Özer İş Merkezi Hamidiye Mah. Girne Cad. No: 49 Zemin Kat No: 9 Kağıthane/İstanbul"
+            ]
+          ]
+        },
+        {
+          "h4u": "ALICI BİLGİLERİ"
+        },
+        {
+          "kv": [
+            [
+              "Adı Soyadı / Unvanı:",
+              "[.] (\"ALICI\")"
+            ],
+            [
+              "Teslimat Adresi:",
+              "[.]"
+            ],
+            [
+              "Telefon:",
+              "[.]"
+            ],
+            [
+              "Eposta:",
+              "[.]"
+            ]
+          ]
+        },
+        {
+          "h3": "KONU"
+        },
+        {
+          "lines": [
+            "İşbu Ön Bilgilendirme Formu’nun (\"Form\") konusu, ALICI’nın www.vans.com.tr alan adlı internet sitesi (\"İnternet Sitesi\") üzerinden satılan ve aşağıda nitelikleri ve satış fiyatı belirtilen mal ve hizmetlerin (\"Ürünler\") satışı ve teslimiyle ilgili olarak 6502 sayılı Tüketicinin Korunması Hakkında Kanun (\"TKHK\") ve Mesafeli Sözleşmeler Yönetmeliği hükümleri gereğince bilgilendirilmesidir.",
+            [
+              "Bu Form ve Mesafeli Satış Sözleşmesi Satıcı tarafından kayıt altına alınır; ALICI dilediği zaman “",
+              {
+                "text": "Hesabım",
+                "to": "/giris",
+                "target": null,
+                "bold": false
+              },
+              "” sayfasından metinlere ulaşabilir."
+            ]
+          ]
+        },
+        {
+          "h3": "SATIŞA KONU ÜRÜN VE FİYATI"
+        },
+        {
+          "p": [
+            "Ürünlere ilişkin fiyat, ödeme ve teslimat bilgileri aşağıdaki gibidir. Ürünlere ilişkin önceden hesaplanamayan her türlü vergi, resim, harç gibi ek ücretler de ALICI tarafından ödenir."
+          ]
+        },
+        {
+          "table": {
+            "narrow": true,
+            "head": [
+              "Ürün Kodu Ve Adı",
+              "Adet",
+              "Birim Fiyatı",
+              "Birim İndirimi"
+            ],
+            "rows": [
+              [
+                "[.]",
+                "[.]",
+                "[.]",
+                "[.]"
+              ]
+            ],
+            "footer": [
+              "Toplam Satış Tutarı: [.]",
+              "KDV Dahil Toplam Tutar: [.]",
+              "Kargo: [.]",
+              "Kargo hariç toplam ürün bedeli: [.]",
+              "Kargo ücreti: [.]",
+              "Kargo dahil toplam bedeli: [.]",
+              "Ödeme şekli ve planı: [.]",
+              "Alınan vade farkı: [.]",
+              "Vade farkı hesabında kullanılan faiz oranı: [.]",
+              "Kupon: [.]",
+              "Puan: [.]",
+              "Vade Farkı: [.]"
+            ]
+          }
+        },
+        {
+          "h3": "TESLİMAT MASRAFLARI VE İFA"
+        },
+        {
+          "kv": [
+            [
+              "Teslimat Adresi:",
+              "[.]"
+            ],
+            [
+              "Teslim Edilecek Kişi(ler):",
+              "[.]"
+            ]
+          ]
+        },
+        {
+          "lines": [
+            "Ürünlerin sevkiyatına, stokta olması halinde ALICI’nın siparişini takiben 7 (yedi) iş günü içinde başlanır.",
+            "Ürün, ALICI’nın sipariş formunda ve bu Form’da belirttiği adrese ve belirtilen yetkili kişi/kişilere teslim edilir. Adreste teslim alacak kimsenin bulunmaması halinde kargo firmasıyla iletişime geçerek Ürün’ün sevkiyatını takip etmek ALICI’nın sorumluluğundadır. Ürün ALICI’dan başka bir kişi/kuruluşa teslim edilecekse, teslim edilecek kişi/kuruluşun adreste bulunmaması veya teslimatı kabul etmemesinden SATICI sorumlu tutulamaz. Bu hallerde ALICI’nın Ürün’ü geç teslim almasından doğan her türlü zarar ile Ürün’ün kargo şirketinde beklemesi ve/veya SATICI’ya iade edilmesinden doğan giderler ALICI’ya aittir.",
+            "Teslimatı yapacak kargo firmasının ALICI’nın bulunduğu yerde şubesi yoksa ALICI, Ürün’ü SATICI’nın bildireceği en yakın şubeden teslim almalıdır. İade için öngörülen anlaşmalı kargo şirketinin tüketicinin bulunduğu yerde şubesi yoksa SATICI, ek masraf talep etmeden iade edilmek istenen Ürün’ün tüketiciden alınmasını sağlar. Bu konularda ALICI’ya e-posta, SMS veya telefonla gerekli bilgilendirme yapılır.",
+            "Aksine bir hüküm yoksa Ürün’ün teslimat masrafları ALICI’ya aittir. SATICI, İnternet Sitesi’nde ilgili siparişe özel olarak teslimat ücretini kendisinin karşılayacağını beyan etmişse teslimat masrafları SATICI’ya aittir.",
+            "Malın teslimatı, SATICI’nın stoğunun müsait olması halinde ve ödeme gerçekleştikten sonra taahhüt edilen sürede yapılır. SATICI, sipariş konusu Ürün edimini yerine getirmenin imkânsızlaştığı haller ve tüketicinin isteği veya kişisel ihtiyaçları doğrultusunda hazırlanan Ürünler’e ilişkin sözleşmeler saklı kalmak kaydıyla, Ürün’ü mal veya hizmetin sipariş edilmesinden itibaren 30 (otuz) gün içinde teslim eder.",
+            "Ürün’ün olağanüstü durumlar (hava muhalefeti, yoğun trafik, deprem, sel, yangın gibi) nedeniyle 30 (otuz) günlük süre içinde teslim edilememesi halinde SATICI, ALICI’yı bilgilendirir. Bu durumda ALICI siparişini iptal edebilir, benzer bir ürün sipariş edebilir veya olağanüstü durum sona erene kadar bekleyebilir.",
+            "Herhangi bir nedenle mal veya hizmetin bedeli ALICI tarafından ödenmez veya yapılan ödeme banka kayıtlarında iptal edilirse SATICI, mal veya hizmeti teslim yükümlülüğünden kurtulmuş sayılır.",
+            "Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkânsızlaştığı hallerde SATICI, bu durumu öğrendiği tarihten itibaren 3 (üç) gün içinde ALICI’yı bilgilendirir ve varsa teslimat masrafları dahil tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç 14 (on dört) gün içinde iade eder.",
+            "ALICI, Ürün’ü teslim aldığı anda kontrol etmek ve kargodan kaynaklanan bir sorun gördüğünde Ürün’ü kabul etmeyip kargo firması yetkilisine tutanak tutturmakla sorumludur. Aksi halde SATICI sorumluluk kabul etmez.",
+            "SATICI tarafından aksi yazılı olarak öngörülmemişse ALICI, Ürün’ü teslim almadan önce bedelini tamamen ödemiş olmalıdır. Peşin satışlarda teslimattan önce Ürün bedeli SATICI’ya tamamen ödenmezse, taksitli satışlarda vadesi gelen taksit ödenmezse SATICI, Sözleşme’yi tek taraflı olarak iptal edebilir ve Ürün’ü teslim etmeyebilir.",
+            "Herhangi bir nedenle ALICI’nın yaptığı ödeme banka kayıtlarında iptal edilirse SATICI, Ürün’ün teslimi yükümlülüğünden kurtulmuş sayılır. Ürün’ün tesliminden sonra ALICI’ya ait kredi kartının ALICI’nın kusurundan kaynaklanmayan bir şekilde yetkisiz kişilerce haksız veya hukuka aykırı olarak kullanılması nedeniyle ilgili banka veya finans kuruluşunun mal veya hizmet bedelini SATICI’ya ödememesi halinde ALICI, kendisine teslim edilmiş olması kaydıyla malı veya hizmeti 3 (üç) gün içinde SATICI’ya iade etmekle yükümlüdür. Bu halde teslimat giderleri ALICI’ya aittir."
+          ]
+        },
+        {
+          "h3": "CAYMA HAKKI"
+        },
+        {
+          "lines": [
+            "ALICI, Ürün’ü teslim aldığı tarihten itibaren 14 (on dört) gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin bu Sözleşme’den cayma hakkına sahiptir. ALICI, malın teslimine kadar olan süre içinde de cayma hakkını kullanabilir.",
+            "ALICI, cayma hakkı kapsamında ürünleri iade ederken e-fatura çıktısındaki iade nedenlerinden \"cayma hakkı sebebiyle ürünleri iade ettiğini\" içeren nedeni işaretler, ıslak imzayla imzalar ve ürünleri iade depo adresine gönderilmek üzere kargoya verir.",
+            "ALICI, cayma hakkını kullanmak için (i) İnternet Sitesi’ne üye ise Üyelik > Hesabım > Siparişlerim bölümünden siparişini bulup iade etmek istediği ürünü ve iade nedenini seçerek ürünleri, siparişle gelen e-fatura çıktısını imzalayarak iade adresine gönderebilir, (ii) 0850 333 63 94 numaralı telefondan müşteri hizmetlerine ulaşarak verilen yönlendirmeleri izleyebilir veya (iii) 5.2. maddedeki adımları izleyebilir. ALICI, tercih ettiği yönteme göre cayma hakkını kullandığı tarihten itibaren 14 (on dört) gün içinde malı geri göndermelidir. Ürün; faturası, malın kutusu, ambalajı, varsa standart aksesuarları ve Ürün’le birlikte hediye edilen diğer ürünlerle birlikte eksiksiz ve hasarsız olarak iade edilmelidir. ALICI, cayma süresi içinde malı işleyişine, teknik özelliklerine ve kullanım talimatlarına uygun şekilde kullandığında oluşan değişiklik ve bozulmalardan sorumlu değildir. Buna göre cayma tarihine kadar Ürün’ün kullanım talimatlarına, teknik özelliklerine ve işleyişine uygun kullanılmaması nedeniyle değişiklik veya bozulma olursa ALICI cayma hakkını kaybedebilir; SATICI’nın takdirine bağlı olarak iade edilecek Ürün bedelinden değişiklik/bozulma kadar indirim yapılabilir.",
+            "ALICI’nın iade edeceği Ürün’ü Ön Bilgilendirme Formu’nda belirtilen SATICI’nın anlaşmalı kargo şirketiyle gönderdiği sürece iade kargo bedeli SATICI’ya aittir. ALICI’nın iade edeceği malı anlaşmalı kargo şirketi dışında bir kargo şirketiyle göndermesi halinde, iade kargo bedelinden ve malın kargo sürecinde uğrayacağı hasardan SATICI sorumlu değildir.",
+            "ALICI’nın cayma hakkını kullanması halinde, (i) iade edilecek Ürün SATICI’nın anlaşmalı kargo şirketiyle gönderilmişse kargoya teslim edildiği tarihten itibaren, (ii) Ürün farklı bir kargo şirketiyle gönderilmişse SATICI’ya ulaştığı tarihten itibaren ve (iii) malın tesliminden önce cayma hakkı kullanılmışsa cayma bildiriminin SATICI’ya ulaştığı tarihten itibaren 14 (on dört) gün içinde SATICI, varsa Ürün’ün teslim masrafları dahil ALICI’nın ilgili Ürün’e ilişkin yaptığı tüm ödemeleri, satın alırken kullandığı ödeme aracına uygun şekilde ve tüketiciye herhangi bir masraf veya yükümlülük getirmeden tek seferde iade eder. Kredi kartıyla yapılan işlemlerde Ürün bedelinin bankaya iadesi SATICI tarafından yapıldıktan sonra ALICI hesaplarına yansıması tamamen bankayla ilgili bir süreç olduğundan ALICI, olası gecikmeler için SATICI’nın müdahalesinin ve sorumluluk üstlenmesinin mümkün olmadığını kabul eder."
+          ]
+        },
+        {
+          "h3": "CAYMA HAKKININ KULLANILAMAYACAĞI HALLER"
+        },
+        {
+          "p": [
+            "Mevzuat uyarınca ALICI aşağıdaki hallerde cayma hakkına sahip değildir:"
+          ],
+          "indent": true
+        },
+        {
+          "lines": [
+            "Fiyatı finansal piyasalardaki dalgalanmalara bağlı olarak değişen ve SATICI’nın kontrolünde olmayan mal veya hizmetlere ilişkin sözleşmeler (örn. ziynet, altın ve gümüş kategorisindeki ürünler);",
+            "ALICI’nın istekleri veya açıkça kişisel ihtiyaçları doğrultusunda hazırlanan, niteliği itibarıyla geri gönderilmeye elverişli olmayan ve çabuk bozulma tehlikesi olan veya son kullanma tarihi geçme ihtimali olan malların teslimine ilişkin sözleşmeler;",
+            "Tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olan mallardan iadesi sağlık ve hijyen açısından uygun olmayanların teslimine ilişkin sözleşmeler;",
+            "Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler;",
+            "ALICI tarafından ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olması şartıyla maddi ortamda sunulan kitap, ses veya görüntü kayıtları, yazılım programları ve bilgisayar sarf malzemelerine ilişkin sözleşmeler;",
+            "Abonelik sözleşmesi kapsamında sağlananlar dışında gazete, dergi gibi süreli yayınların teslimine ilişkin sözleşmeler;",
+            "Belirli bir tarihte veya dönemde yapılması gereken konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler;",
+            "Bahis ve piyangoya ilişkin hizmetlerin ifasına ilişkin sözleşmeler;",
+            "Cayma hakkı süresi sona ermeden önce tüketicinin onayıyla ifasına başlanan hizmetlere ilişkin sözleşmeler; ve",
+            "Elektronik ortamda anında ifa edilen hizmetler ile tüketiciye anında teslim edilen gayri maddi mallara ilişkin sözleşmeler (kupon gibi).",
+            "2918 sayılı Karayolları Trafik Kanunu’na göre tescili zorunlu taşınırlar ile kayıt veya tescil zorunluluğu bulunan insansız hava araçlarına ilişkin sözleşmeler,",
+            "Canlı müzayede şeklinde açık artırma yoluyla kurulan sözleşmeler,",
+            "Tanıtma ve kullanma kılavuzunda satıcı veya yetkili servis tarafından kurulum veya montajının yapılacağı belirtilen mallardan kurulumu ya da montajı yapılanlara ilişkin sözleşmeler."
+          ],
+          "deep": true
+        },
+        {
+          "lines": [
+            "Mesafeli Sözleşmeler Yönetmeliği’nin kapsamı dışında bırakılan mal veya hizmetler (SATICI’nın düzenli teslimatlarıyla ALICI’nın meskenine teslim edilen gıda maddeleri, içecekler ya da diğer günlük tüketim maddeleri ile seyahat, konaklama, lokantacılık, eğlence sektörü gibi alanlardaki hizmetler) bakımından cayma hakkı kullanılamaz.",
+            "Ek olarak, tüzel kişi ALICILAR cayma hakkına sahip değildir.",
+            "Cayma hakkının sipariş konusu ürünlerin tamamı veya bir kısmı için kullanıldığı durumlarda (varsa ALICI’nın yararlandığı) SATICI’nın ücretsiz kargo (teslim) kampanyasındaki asgari alışveriş tutarının altına düşülmesi halinde, kampanya kapsamında tahsil edilmemiş teslim-kargo bedelinin tamamı ALICI’ya iade edilecek tutardan düşülür. ALICI’nın teslim-kargo ücreti ödediği hallerde bu ücretin tamamı ALICI’ya iade edilir."
+          ]
+        },
+        {
+          "h3": "GENEL HÜKÜMLER"
+        },
+        {
+          "lines": [
+            "ALICI, bu Form’da satışa konu Ürün’ün temel nitelikleri, satış fiyatı ve ödeme şekli ile teslimat ve kargo bedeline ilişkin olarak SATICI tarafından sağlanan ön bilgileri okuyup bilgi sahibi olduğunu ve elektronik ortamda gerekli teyidi verdiğini beyan eder.",
+            "ALICI, bu Formu elektronik ortamda teyit etmekle, mesafeli sözleşmelerin kurulmasından önce SATICI tarafından ALICI’ya verilmesi gereken adres, siparişi verilen mal veya hizmete ait temel özellikler, vergiler dahil fiyat, ödeme ve teslimat ile teslimat fiyatı bilgilerini de doğru ve eksiksiz olarak edindiğini teyit etmiş olur.",
+            "Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkânsızlaştığı hallerde SATICI, bu durumu öğrendiği tarihten itibaren 3 (üç) gün içinde ALICI’yı bilgilendirir ve varsa teslimat masrafları dahil tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç 14 (on dört) gün içinde iade eder.",
+            "Herhangi bir nedenle mal veya hizmetin bedeli ALICI tarafından ödenmez veya yapılan ödeme banka kayıtlarında iptal edilirse SATICI, mal veya hizmeti teslim yükümlülüğünden kurtulmuş sayılır.",
+            "Herhangi bir nedenle ALICI’nın yaptığı ödeme banka kayıtlarında iptal edilirse SATICI, Ürün’ün teslimi yükümlülüğünden kurtulmuş sayılır. Ürün’ün tesliminden sonra ALICI’ya ait kredi kartının ALICI’nın kusurundan kaynaklanmayan bir şekilde yetkisiz kişilerce haksız veya hukuka aykırı olarak kullanılması nedeniyle ilgili banka veya finans kuruluşunun mal veya hizmet bedelini SATICI’ya ödememesi halinde ALICI, kendisine teslim edilmiş olması kaydıyla malı veya hizmeti 3 (üç) gün içinde SATICI’ya iade etmekle yükümlüdür. Bu halde teslimat giderleri ALICI’ya aittir."
+          ]
+        },
+        {
+          "h3": "UYUŞMAZLIKLARIN ÇÖZÜMÜ"
+        },
+        {
+          "lines": [
+            "ALICI, şikâyet ve itirazlarına ilişkin olarak [...] kanallarından SATICI’ya ulaşabilir.",
+            "ALICI ayrıca şikâyet ve itirazlarına ilişkin olarak, Ticaret Bakanlığı’nca yasa gereği her yıl belirlenen/ilan edilen parasal sınırlar dahilinde İl ve İlçe Tüketici Hakem Heyetleri’ne, bu sınırları aşan durumlarda Tüketici Mahkemeleri’ne başvurabilir. ALICI, bu çerçevede kendi veya dilerse SATICI’nın yerleşim yerindeki (ikametgâhındaki) Hakem Heyetleri’ne veya mevzuatta öngörülen hallerde Kanun’un 73/A maddesi uyarınca arabulucuya başvurulması şartıyla Tüketici Mahkemeleri’ne başvurabilir."
+          ]
+        },
+        {
+          "p": [
+            "İşbu Form’da belirtilen ön bilgileri [.] tarihinde edindiğimi teyit ederim."
+          ]
+        },
+        {
+          "p": [
+            "Güncelleme Tarihi : 7.05.2026"
+          ]
+        }
+      ]
+    },
+    "uyelik-sozlesmesi": {
+      "title": "Üyelik Sözleşmesi",
+      "compact": true,
+      "blocks": [
+        {
+          "h5": "1. TARAFLAR"
+        },
+        {
+          "p": [
+            "1.1. İşbu Üyelik Sözleşmesi (\"Üyelik Sözleşmesi\"), www.vans.com.tr alan adlı internet sitesinin (\"İnternet Sitesi\") sahibi ve işletmecisi olan, merkezi Akdeniz Mahallesi, Halit Ziya Bulvarı No:1, The Mercer Kat: 6 Daire: 35, 35210 Konak/İzmir adresinde bulunan VF Ege Giyim Sanayi ve Ticaret Ltd. Şti. (\"VF\") ile İnternet Sitesi’ne üye olmak isteyen internet kullanıcısı (\"Üye\") arasında üyelik şartlarını belirlemek için kurulmuştur."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "1.2. VF ve Üye, bu Üyelik Sözleşmesi’nde ayrı ayrı \"Taraf\", birlikte \"Taraflar\" olarak anılır."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "2. AMAÇ VE KAPSAM"
+        },
+        {
+          "p": [
+            "2.1. Bu Sözleşme’nin konusu, Üye’nin İnternet Sitesi’nden yararlanma ve kullanma şartlarının belirlenmesidir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "2.2. VF, www.vans.com.tr alan adlı çevrimiçi elektronik ticaret platformunu işletir ve Websitesi’ndeki ürün veya hizmetlerin satıcısıdır."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "2.3. Bu Sözleşme uyarınca Üye, RND tarafından yönetilen İnternet Sitesi’ne üye olmak, İnternet Sitesi’nde sunulan hizmetlerden (\"Hizmetler\") yararlanmak ve bu platformda satılan ürün ve/veya hizmetleri satın almak istemektedir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "2.4. Bu Üyelik Sözleşmesi’nin amacı, İnternet Sitesi üzerinde VF tarafından sunulan Hizmetler’den Üyeler’in yararlanma koşullarını ve buna göre Taraflar’ın hak ve yükümlülüklerini belirlemektir. Üye, bu Üyelik Sözleşmesi’ni kabul etmekle Websitesi’nde yer alan ve alacak olan VF Hizmetleri’ne, kullanıma, içeriklere, uygulamalara, Üyeler’e ve kullanıcılara yönelik her türlü beyanı da kabul etmiş olduğunu kabul, beyan ve taahhüt eder."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "3. TARAFLAR’IN HAK VE YÜKÜMLÜLÜKLERİ"
+        },
+        {
+          "h5": "3.1. Üyelik Statüsü"
+        },
+        {
+          "p": [
+            "3.1.1. Üyelik statüsünün kazanılması için Üye olmak isteyen kullanıcının, İnternet Sitesi’ndeki bu Üyelik Sözleşmesi’ni onaylayarak istenen bilgileri doğru ve güncel şekilde doldurması gerekir. Üye olmak isteyen kullanıcının 18 (on sekiz) yaşını doldurmuş olması aranır."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.1.2. Onaylama işleminin tamamlanması ve Üye’ye bildirilmesiyle Üyelik statüsü başlar; böylece Üye, bu Üyelik Sözleşmesi’nde ve İnternet Sitesi’nin ilgili yerlerinde belirtilen hak ve yükümlülüklere tabi olur."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.1.3. Üye, İnternet Sitesi’ne üye olurken verdiği kişisel ve diğer bilgilerin gerçeğe uygun olduğunu ve VF’nin bu bilgilerin gerçeğe aykırılığı nedeniyle uğrayacağı tüm zararları aynen ve nakden tazmin edeceğini beyan ve taahhüt eder."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.1.4. Üyelik hak ve yükümlülüklerinin kime ait olduğu konusunda ihtilaf olması ve bu kişilerin VF’den talepte bulunması halinde VF, ilgili Üyelik hesabı kullanılarak herhangi bir Hizmet için RND’ye ödeme yapan en son kişinin Üyelik hesabının sahibi olduğunu kabul ederek işlem yapar."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.1.5. Üye’nin Hesabım Sayfası’na erişmek ve İnternet Sitesi üzerinden işlem yapmak için ihtiyaç duyduğu kullanıcı adı ve şifre Üye tarafından oluşturulur; bu bilgilerin güvenliği ve gizliliği tamamen Üye’nin sorumluluğundadır. Üye, kendi kullanıcı adı ve şifresiyle yapılan işlemlerin kendisi tarafından yapılmış sayılacağını, bu işlemlerden doğan sorumluluğun peşinen kendisine ait olduğunu, bu şekilde yapılan iş ve işlemleri kendisinin yapmadığı yönünde herhangi bir def’i ve/veya itiraz ileri süremeyeceğini ve/veya bu def’i veya itiraza dayanarak yükümlülüklerini yerine getirmekten kaçınmayacağını kabul, beyan ve taahhüt eder."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "3.2. İnternet Sitesi’nin Kullanım Koşulları"
+        },
+        {
+          "p": [
+            "3.2.1. Üye, İnternet Sitesi’nde görüntülediği ilanlarla ilgili herhangi bir hukuki işlem veya satın alma süreci başlatmak isterse, İnternet Sitesi’nde yer alanlar dahil tüm yasal yükümlülükleri ve prosedürleri yerine getirmek zorunda olduğunu ve bunlarla ilgili VF’nin herhangi bir bilgi ve sorumluluğunun bulunmadığını kabul ve beyan eder."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.2.2. Üye, İnternet Sitesi’ni kullanırken tüm yasal mevzuat hükümlerine uymayı ve bunları ihlal etmemeyi kabul ve taahhüt eder. Üye, İnternet Sitesi’ni hiçbir şekilde kamu düzenini bozucu, genel ahlaka aykırı, başkalarını rahatsız ve taciz edici şekilde, başkalarının fikri ve telif haklarına tecavüz edecek şekilde ve yasalara aykırı herhangi bir amaç için kullanamaz. Aksi halde oluşacak tüm hukuki ve cezai yükümlülüklerden tamamen ve münhasıran Üye sorumludur."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.2.3. Üye, İnternet Sitesi’ni aşağıdaki haller başta olmak üzere hukuka ve ahlaka aykırı şekilde kullanmayacaktır:"
+          ],
+          "numbered": true
+        },
+        {
+          "lines": [
+            "İnternet Sitesi’nin herhangi bir kişi adına veri tabanı, kayıt veya rehber oluşturmak, kontrol etmek, güncellemek veya değiştirmek amacıyla kullanılması;",
+            "İnternet Sitesi’nin bütününün veya bir bölümünün bozma, değiştirme veya tersine mühendislik yapma amacıyla kullanılması;",
+            "Yanlış bilgiler veya başka bir kişinin bilgileri kullanılarak işlem yapılması; yanlış veya yanıltıcı ikametgâh adresi, e-posta adresi, iletişim, ödeme veya hesap bilgileri dahil yanlış veya yanıltıcı kişisel verilerle gerçek olmayan Üyelik hesapları oluşturulması ve bu hesapların Üyelik Sözleşmesi’ne veya yürürlükteki mevzuata aykırı kullanılması, başka bir Üye’nin hesabının izinsiz kullanılması, başka birinin yerine geçilerek ya da yanlış bir isimle işlemlere taraf olunması veya katılınması;",
+            "Yorum ve puanlama sistemlerinin, İnternet Sitesi’ndeki yorumları İnternet Sitesi dışında yayımlamak gibi İnternet Sitesi dışı amaçlarla ve kullanım amaçları dışında kullanılması;",
+            "Virüs veya İnternet Sitesi’ne, veri tabanına ya da İnternet Sitesi’ndeki herhangi bir içeriğe zarar verici başka bir teknolojinin yayılması;",
+            "Üyeler hakkında e-posta adresleri dahil herhangi bir bilginin ilgili kişilerin izni olmaksızın toplanması veya 6698 sayılı Kişisel Verilerin Korunması Hakkında Kanun uyarınca ihlal teşkil edecek diğer uygulamalarda bulunulması;",
+            "İnternet Sitesi’nin belirlediği iletişim ve teknik sistemler üzerinde makul olmayan veya orantısız derecede büyük yükler oluşturacak ya da teknik işleyişe zarar verecek faaliyetlerde bulunulması; VF’nin önceden yazılı izni alınmadan İnternet Sitesi üzerinde otomatik program, robot, web crawler, örümcek, veri madenciliği (data mining) ve veri taraması (data crawling) gibi \"screen scraping\" yazılımları veya sistemleri kullanılması ve bu şekilde İnternet Sitesi’ndeki herhangi bir içeriğin tamamının veya bir kısmının izinsiz kopyalanarak yayımlanması veya kullanılması;",
+            "Üçüncü kişilerin bilgilerine ve yazılımlarına izinsiz olarak ulaşılması."
+          ],
+          "flat": true
+        },
+        {
+          "p": [
+            "3.2.4. Üye, İnternet Sitesi’nde yaptığı işlemleri İnternet Sitesi’ne teknik olarak hiçbir surette zarar vermeyecek şekilde yürütmekle yükümlüdür. Üye, İnternet Sitesi’ne sağlayacağı tüm bilgi, içerik ve materyalin sisteme zarar verecek her türlü program, virüs, yazılım, lisanssız ürün, truva atı vb. içermemesi için gerekli koruyucu yazılımları ve lisanslı ürünleri kullanmak dahil her türlü tedbiri aldığını kabul ve taahhüt eder. Üye ayrıca Hesap Sayfası’na robot veya otomatik giriş yöntemleriyle girmeyeceğini kabul eder."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "3.2.5. İnternet Sitesi’nde Üyeler tarafından beyan edilen, yazılan fikir ve düşünceler ile kullanılan ifadeler münhasıran Üyeler’in kendi kişisel fikir ve yorumlarıdır ve bunların sonuçlarından yalnızca Üye sorumludur. Bu görüş ve düşüncelerin VF ile hiçbir ilgisi ve bağlantısı yoktur. VF’nin, Üye’nin beyan edeceği fikir ve görüşler nedeniyle üçüncü kişi veya kurumların uğrayabileceği zararlardan ya da üçüncü kişi veya kurumların beyan edeceği fikir ve görüşler nedeniyle Üye’nin uğrayabileceği zararlardan dolayı herhangi bir sorumluluğu bulunmamaktadır."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "4. SÖZLEŞME’NİN FESHİ"
+        },
+        {
+          "p": [
+            "4.1. Taraflar’dan herhangi biri, bu Sözleşme’yi tek taraflı olarak ve tazminat ödemeksizin her zaman feshedebilir. Böyle bir fesih halinde Taraflar fesih tarihine kadar doğmuş hak ve borçları karşılıklı olarak tamamen ifa eder. Üye, Hesabım Sayfası’ndaki \"Üyelik İptali\" düğmesine basarak Üyelik statüsünü her zaman sonlandırabilir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "4.2. VF, Üye’nin bu Sözleşme’nin herhangi bir maddesini ihlal ettiğini tespit etmesi veya buna ilişkin makul bir şüphe duyması halinde üyeliği askıya alma, sonlandırma, dava ve takip haklarına sahiptir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "4.3. Bu Sözleşme’deki maddelerden bir ya da birkaçını ihlal eden Üye, bu nedenle doğabilecek tüm zararlardan sorumlu olacağını ve VF’yi bu nedenle ortaya çıkabilecek tüm zarar, dava, talep ve iddialardan ari tutacağını ve bunlara karşı tazmin edeceğini kabul ve taahhüt eder."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "4.4. İnternet Sitesi’nin veya İnternet Sitesi’ndeki içeriğin bu Üyelik Sözleşmesi’nde belirlenen kullanım şartlarına veya yürürlükteki mevzuata aykırı kullanılması hukuka aykırıdır; VF’nin ilgili talep, dava ve takip hakları saklıdır."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "5. GİZLİLİK VE KİŞİSEL VERİLERİN KORUNMASI"
+        },
+        {
+          "p": [
+            "5.1. VF, Üye’nin İnternet Sitesi’nde sunulan hizmetlerden yararlanmak için sağladığı kişisel verilerin 6698 sayılı Kişisel Verilerin Korunması Kanunu dahil her türlü mevzuata uygun şekilde işlenmesine, güvenliğinin sağlanmasına ve korunmasına önem verir. VF, bu kapsamda Üye’nin sağladığı kişisel verileri İnternet Sitesi’ndeki ",
+            {
+              "text": "KVKK Aydınlatma Metni",
+              "to": "/sozlesmeler/kvkk-aydinlatma-metni",
+              "target": null,
+              "bold": false
+            },
+            " ve ",
+            {
+              "text": "Çerez (Cookie) Politikası",
+              "to": "/sozlesmeler/cerez-politikasi",
+              "target": null,
+              "bold": false
+            },
+            "’na uygun olarak toplayabilir, kullanabilir, aktarabilir ve diğer şekillerde işleyebilir. Üye, kişisel verilerinin kullanılmasıyla ilgili koşullar ve haklarıyla ilgili daha fazla bilgi için İnternet Sitesi’ndeki KVKK Aydınlatma Metni’ni her zaman inceleyebileceğini ve online@trvans.com adresine e-posta göndererek ya da 0850 200 43 91 numarasını arayarak haklarını kullanabileceğini anlar."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "5.2. Üye tarafından İnternet Sitesi’nde üyelik oluşturmak veya İnternet Sitesi’nden yararlanmak amacıyla paylaşılan kişisel veriler; Sözleşme ile belirlenen yükümlülüklerin ifası, İnternet Sitesi’nin işletilmesi için gereken uygulamaların yürütülmesi, Üye veya ziyaretçiye çeşitli avantajların sağlanması, ödeme işlemlerinin ve sipariş teslimatlarının yapılması, müşteri hizmetleri ve şikâyet takibi işlemlerinin yürütülmesi ve Üye’ye özel reklam, satış, pazarlama, anket ve benzeri amaçlı her türlü elektronik iletişim, profilleme ve istatistiksel çalışmalar yapılması amacıyla VF ya da iş ortakları tarafından Gizlilik ve Kişisel Verilerin Korunması Politikası’na ve Çerez (Cookie) Politikası’na uygun olarak toplanır, saklanır ve işlenir. Ayrıca bu kişisel veriler akdi ilişkilerimize istinaden üçüncü kişilerle; Üye’ye özel avantajların sunulabilmesi, satış, pazarlama ve benzeri faaliyetlerin yapılabilmesi için 6698 sayılı Kişisel Verilerin Korunması Kanunu’ndaki ve ilgili diğer mevzuattan doğan yükümlülüklerin yerine getirilmesi şartıyla Üye ile iletişime geçilmesi amacıyla VF ve iştirakleriyle paylaşılır."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "5.3. VF ayrıca yürürlükteki mevzuat uyarınca yetkili makamların talebi halinde, Üye’nin kendisinde bulunan bilgilerini 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca gerekli olduğu takdirde Üye’yi önceden bilgilendirerek ve her durumda veri aktarım kurallarına tabi olarak bu makamlarla paylaşabilir."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "6. FİKRİ MÜLKİYET HAKLARI"
+        },
+        {
+          "p": [
+            "6.1. www.vans.com.tr / Vans markası ve logosu, İnternet Sitesi’nin mobil uygulamasının ve İnternet Sitesi’nin tasarımı, yazılımı, alan adı ve bunlara ilişkin olarak VF tarafından oluşturulan her türlü marka, tasarım, logo, ticari takdim şekli, slogan ve diğer tüm içeriğin her türlü fikri mülkiyet hakkı VF’nin mülkiyetindedir. Üye, VF’nin veya bağlı şirketlerinin mülkiyetindeki fikri mülkiyet haklarını VF’nin izni olmaksızın kullanamaz, paylaşamaz, dağıtamaz, sergileyemez, çoğaltamaz veya bunlardan türemiş çalışmalar yapamaz. Üye, İnternet Sitesi’nin bütününü ya da bir kısmını başka bir ortamda VF’nin izni olmaksızın kullanamaz. Üye’nin üçüncü kişilerin veya VF’nin fikri mülkiyet haklarını ihlal edecek şekilde davranması halinde Üye, VF’nin ve/veya söz konusu üçüncü kişinin tüm doğrudan ve dolaylı zararları ile masraflarını tazmin etmekle yükümlüdür."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "7. MÜCBİR SEBEP"
+        },
+        {
+          "p": [
+            "7.1. Ayaklanma, ambargo, devlet müdahalesi, isyan, işgal, savaş, seferberlik, grev, lokavt, iş eylemleri veya boykotlar dahil işçi-işveren anlaşmazlıkları, siber saldırı, iletişim sorunları, altyapı ve internet arızaları, sisteme ilişkin iyileştirme veya yenileştirme çalışmaları ve bu sebeple oluşabilecek arızalar, elektrik kesintisi, yangın, patlama, fırtına, sel, deprem, göç, salgın veya diğer bir doğal felaket ya da VF’nin veya RND’nin kontrolü dışında gerçekleşen, kusurundan kaynaklanmayan ve makul olarak öngörülemeyecek diğer olaylar (\"Mücbir Sebep\") VF’nin bu Üyelik Sözleşmesi’nden doğan yükümlülüklerini ifa etmesini engeller veya geciktirirse VF, Mücbir Sebep nedeniyle engellenen veya geciken yükümlülüklerinden dolayı sorumlu tutulamaz ve bu durum Üyelik Sözleşmesi’nin ihlali sayılmaz."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "8. SÖZLEŞME DEĞİŞİKLİKLERİ"
+        },
+        {
+          "p": [
+            "8.1. VF, tamamen kendi takdirine bağlı olarak, bu Üyelik Sözleşmesi’ni ve İnternet Sitesi’ndeki Gizlilik Politikası ve Çerez Politikası dahil her türlü politikayı, hüküm ve şartı uygun göreceği herhangi bir zamanda, yürürlükteki mevzuata aykırı olmamak kaydıyla İnternet Sitesi’nde ilan ederek tek taraflı olarak değiştirebilir. Üyelik Sözleşmesi’nin değişen hükümleri İnternet Sitesi’nde ilan edildikleri tarihte geçerlilik kazanır; geri kalan hükümler aynen yürürlükte kalarak hüküm ve sonuçlarını doğurmaya devam eder. Bu Üyelik Sözleşmesi Üye tarafından tek taraflı olarak değiştirilemez."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "8.2. VF, İnternet Sitesi’nin içeriğini, tasarımını ve yazılımını dilediği zaman değiştirme, kullanıcılara sağlanan herhangi bir hizmeti değiştirme, durdurma ya da sonlandırma ve dilediği zaman ve hukukun izin verdiği ölçüde İnternet Sitesi’nde kayıtlı kullanıcı bilgi ve verilerini silme hakkına sahiptir."
+          ],
+          "numbered": true
+        },
+        {
+          "h5": "9. MUHTELİF HÜKÜMLER"
+        },
+        {
+          "p": [
+            "9.1. Delil sözleşmesi. Üye, bu Üyelik Sözleşmesi’nden doğabilecek ihtilaflarda VF’nin resmi defter ve ticari kayıtları ile VF’nin veri tabanında ve sunucularında tutulan e-arşiv kayıtlarının, elektronik bilgilerin ve bilgisayar kayıtlarının bağlayıcı, kesin ve münhasır delil teşkil edeceğini ve bu maddenin 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 193. maddesi anlamında delil sözleşmesi niteliğinde olduğunu kabul eder."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "9.2. Uygulanacak Hukuk ve Uyuşmazlıkların Çözümü. Bu Üyelik Sözleşmesi münhasıran Türkiye Cumhuriyeti kanunlarına tabidir. Bu Üyelik Sözleşmesi’nden kaynaklanan veya bununla bağlantılı her türlü ihtilaf İstanbul Merkez (Çağlayan) Mahkemeleri ve İcra Müdürlükleri’nin münhasır yargı yetkisindedir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "9.3. Bildirim. VF, Üye ile, Üye’nin kayıt olurken bildirdiği e-posta adresi üzerinden veya telefon numarasına SMS göndererek iletişim kurar. Üye, e-posta adresini ve telefon numarasını güncel tutmakla yükümlüdür."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "9.4. Üyelik Sözleşmesi’nin Bütünlüğü ve Bölünebilirliği. Bu Üyelik Sözleşmesi, konuya ilişkin olarak Taraflar arasındaki anlaşmanın tamamını oluşturur. Üyelik Sözleşmesi’nin herhangi bir hükmünün yetkili bir mahkeme, tahkim heyeti veya idari makam tarafından tümüyle veya kısmen geçersiz veya uygulanamaz olduğuna ya da makul olmadığına karar verilmesi halinde, bu geçersizlik, uygulanamazlık veya makul olmama ölçüsünde Üyelik Sözleşmesi bölünebilir kabul edilir ve diğer hükümler tümüyle yürürlükte kalır."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "9.5. Üyelik Sözleşmesi’nin Devri. Üye, VF’nin önceden yazılı onayını almadan bu Üyelik Sözleşmesi’ndeki haklarını veya yükümlülüklerini tümüyle veya kısmen devredemez."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            "9.6. Tadil ve Feragat. Taraflar’dan birinin Üyelik Sözleşmesi’nde kendisine verilen herhangi bir hakkı kullanmaması ya da icra etmemesi, o haktan feragat ettiği anlamına gelmez ve o hakkın daha sonra kullanılmasını ya da icra edilmesini engellemez."
+          ],
+          "numbered": true
+        },
+        {
+          "hr": true
+        },
+        {
+          "p": [
+            "9 (dokuz) maddeden oluşan bu Üyelik Sözleşmesi, Üye tarafından her bir hükmü okunarak ve bütünüyle anlaşılarak elektronik ortamda onaylanmak suretiyle yürürlüğe girmiştir."
+          ],
+          "numbered": true
+        },
+        {
+          "p": [
+            {
+              "text": "Güncelleme Tarihi:",
+              "to": null,
+              "target": null,
+              "bold": true
+            },
+            " 01.04.2026"
+          ],
+          "numbered": true
+        }
+      ]
+    }
+  }
+}

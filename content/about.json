@@ -1,0 +1,367 @@
+{
+  "title": "Vans Hakkında: Off The Wall Hikâyesi",
+  "tagline": "OFF THE WALL - SINCE 1966. THE STORY OF VANS",
+  "timeline": [
+    {
+      "year": 1966,
+      "blocks": [
+        {
+          "image": "vans-logo-2.webp",
+          "wide": true
+        },
+        {
+          "images": [
+            "1966-1.webp",
+            "1966-2.webp"
+          ]
+        },
+        {
+          "text": "Paul ve Jim Van Doren kardeşler, ortakları Gordon Lee ve Serge Delia ile 16 Mart'ta Kaliforniya Anaheim'da The Van Doren Rubber Company'yi kurdu."
+        },
+        {
+          "text": "Bugün Authentic olarak bilinen ilk Vans modeli, #44 Deck ayakkabısı doğdu."
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "label": "Erken 1970'ler",
+      "blocks": [
+        {
+          "text": "Sağlam yapısını ve yapışkan tabanını seven Güney Kaliforniyalı kaykaycılar, bu yeni ayakkabıyı kaykay kültürüyle buluşturdu."
+        }
+      ]
+    },
+    {
+      "year": 1976,
+      "blocks": [
+        {
+          "text": "Bugün Era olarak bilinen Vans #95; dolgulu yakası ve farklı renk seçenekleriyle Tony Alva ve Stacy Peralta tarafından tasarlandı ve kaykaycıların tercihi oldu."
+        },
+        {
+          "image": "1976-1.webp"
+        },
+        {
+          "text": "Vans \"Off The Wall\" logosu ilk kez kullanıldı."
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "blocks": [
+        {
+          "text": "Vans #36 Old Skool, bugün çok tanınan Sidestripe çizgisiyle birlikte ilk kez görücüye çıktı. Dayanıklılık için deri paneller kullanan ilk Vans kaykay ayakkabısıydı; Paul Van Doren'in rastgele bir çiziminden doğan \"jazz stripe\" zamanla markanın imzası oldu."
+        },
+        {
+          "text": "Vans #98 piyasaya çıktı; kaykaycılar ve BMX sürücüleri sayesinde Güney Kaliforniya'da moda olan Classic Slip-On, nesiller boyu sevilen bir ikona dönüştü."
+        }
+      ]
+    },
+    {
+      "year": 1978,
+      "blocks": [
+        {
+          "text": "Sk8-Hi \"Style 38\" adıyla tanıtıldı ve Sidestripe bu yeni silüette de yer aldı. Bileği koruyan yüksek yapısıyla kaykay işlevselliğini ileri taşıdı ve parkta yeni bir stil yarattı."
+        },
+        {
+          "image": "1978-1.avif"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "blocks": [
+        {
+          "image": "1982-1.avif"
+        },
+        {
+          "text": "Vans'ın en ikonik ürünü Classic Slip-On, bir gençlik filmiyle dünyaya tanıtıldı. Kaliforniya gençlik kültürü ve sörfçülerin katkısıyla büyük bir akıma dönüştü; checkerboard deseni bir gecede ikon oldu."
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "blocks": [
+        {
+          "text": "Vans iflas koruma başvurusu yaptı: modeller iyi satılsa da çok geniş ürün yelpazesi şirketin kaynaklarını tüketmişti."
+        },
+        {
+          "text": "Paul Van Doren başkan olarak geri döndü ve yeniden yapılanma planı onaylandı; ayakkabı kalitesi dışında her alanda tasarrufa gidildi."
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "blocks": [
+        {
+          "text": "İlk imza kaykay ayakkabısı Vans Steve Caballero çıktı. Ondan doğan Half Cab, kaykay tarihinin en etkili ayakkabılarından biri oldu."
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "blocks": [
+        {
+          "text": "Vans, Warped Tour'u ilk kez ana sahneye taşıdı.",
+          "center": true
+        },
+        {
+          "image": "1995-1.webp"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "blocks": [
+        {
+          "text": "Vans, Triple Crown of Skateboarding organizasyonunun sponsoru oldu."
+        },
+        {
+          "text": "Vans ve Supreme, iki markanın adını taşıyan Old Skool koleksiyonuyla uzun soluklu bir ortaklığa başladı."
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "blocks": [
+        {
+          "text": "Orange County'deki bir alışveriş merkezinde, türünün ilk örneği olan yaklaşık 4.200 m²'lik kapalı/açık Vans Skatepark açıldı."
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "blocks": [
+        {
+          "text": "Vans, Stacy Peralta'nın kaykayın ilk yıllarını anlatan belgeseli \"Dogtown and Z-Boys\"a katkı verdi. Film, Sundance Film Festivali'nde Seyirci Ödülü ve En İyi Yönetmen Ödülü aldı."
+        },
+        {
+          "image": "2001-1.avif"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "blocks": [
+        {
+          "text": "Vans kaykay ekibinin ilk uluslararası turu Pleased to Meet You, Avrupa'da yedi ülkeyi ve ardından Amerika'da 30 şehri dolaştı."
+        },
+        {
+          "text": "Moda dünyasının tanınmış isimlerini klasik Vans modelleriyle buluşturan Vault by Vans koleksiyonu tanıtıldı."
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "blocks": [
+        {
+          "text": "Kullanıcıların yüzlerce renk ve desenle kendi Classic Slip-On modellerini tasarlayabildiği Vans Customs tanıtıldı; ekimde Old Skool da seçeneklere eklendi."
+        },
+        {
+          "image": "2004-1.webp"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "blocks": [
+        {
+          "text": "Orange'daki Vans Skatepark'ta düzenlenen Pro-Tec Pool Party'de Rune Glifberg, Chris Miller ve Cara-Beth Burnside kazandı; etkinlik efsanevi Combi Bowl'un tekrarı niteliğindeydi ve büyük bir kalabalığı bir araya getirdi."
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "blocks": [
+        {
+          "image": "2006-1.webp",
+          "text": "Efsanevi kaykaycı Christian Hosoi Vans takımına katıldı; kaykaycılar bunu sınırlı sayıdaki Hosoi Rising Sun Sk8-Hi ile kutladı."
+        },
+        {
+          "text": "Vans, kadın ve erkekler için kapsamlı bir giyim koleksiyonu hazırladı; Anthony Van Engelen, Vans Apparel'ın ilk takım üyesi oldu."
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "blocks": [
+        {
+          "image": "2007-1.webp"
+        },
+        {
+          "text": "Kaws, Futura, Geoff McFetridge, Neckface ve daha birçok sanatçının çalışmalarını içeren Vans x The Simpsons serisi çıktı."
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "blocks": [
+        {
+          "text": "Vans'ın Kaliforniya kültürünün ikonu olmasına katkı veren sporcuların, sanatçıların ve müzisyenlerin hikâyelerini anlatan \"Vans: Off The Wall\" kitabı yayımlandı."
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "blocks": [
+        {
+          "text": "Vans, Public Enemy konseri ve Tony Alva, Steve Caballero ile Omar Hassan'ın kaykay gösterisiyle New York'ta House of Vans Brooklyn'i açtı."
+        },
+        {
+          "image": "2010-1.webp"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "blocks": [
+        {
+          "text": "Vans'ın ilk sörf filmi \"Get-N Classic, Vol. 1\" yayımlandı; seri sonraki ciltlerle Vans Sörf Takımı'nın dünya çapındaki yolculuklarını anlatmaya devam etti."
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "blocks": [
+        {
+          "text": "Vans ilk vulkanize cupsole tabanı tanıttı: WAFFLECUP™, cupsole'un desteğini ve dayanıklılığını vulkanize tabanın kaykay hissi ve tutuşuyla birleştirdi."
+        },
+        {
+          "image": "2012-1.webp"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "blocks": [
+        {
+          "image": "2013-1.webp",
+          "text": "Vans x Metallica işbirliği yapıldı."
+        },
+        {
+          "text": "2013 sonbahar koleksiyonu için Disney ile işbirliği yapıldı; Mickey Mouse, Winnie the Pooh ve Donald Duck klasik Vans modellerinde yer aldı."
+        },
+        {
+          "text": "Profesyonel kaykaycı Chima Ferguson ile Vans, altı yıldaki ilk imza modeli Chima Pro koleksiyonunu tasarladı."
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "blocks": [
+        {
+          "text": "Iouri 'iPod' Podladtchikov, Soçi Olimpiyatları'nda Vans snowboard takımıyla birlikte altın madalya kazandı."
+        },
+        {
+          "text": "The Beatles Yellow Submarine by Vans koleksiyonu için Beatles ile işbirliği yapıldı. Mayısta Vans Pool Party'nin 10. yılı kutlandı ve ilk kez Legends kategorisi düzenlendi."
+        },
+        {
+          "image": "2014-2.webp"
+        },
+        {
+          "text": "Efsanevi kaykaycı Geoff Rowley, markanın giyim programına katıldı."
+        },
+        {
+          "images": [
+            "2014-3.webp",
+            "2014-4.webp"
+          ]
+        },
+        {
+          "image": "2014-5.webp",
+          "text": "Orijinal Star Wars üçlemesinden görsellerin yer aldığı, Classics ve Vault by Vans modellerini kapsayan bir kapsül koleksiyon hazırlandı."
+        },
+        {
+          "image": "2014-1.webp",
+          "text": "Ağustosta Londra Waterloo İstasyonu'nun altında, 3.000 m²'lik sanat, müzik ve kaykay alanı House of Vans London açıldı."
+        },
+        {
+          "text": "Vans, Footwear News'un 2014 Başarı Ödülleri'nde \"Yılın Markası\" seçildi."
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "blocks": [
+        {
+          "text": "Mayıs 2015'te Vans'ın ilk kaykay filmi \"PROPELLER: A Vans Skateboarding Video\" yayımlandı; Vans Pro Skate Takımı'nın uluslararası bilinirliğini artırdı."
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "blocks": [
+        {
+          "text": "16 Mart 2016'da başlayan The Story of Vans kampanyası \"Off The Wall\" mirasının 50. yılını kutladı; dünyanın dört bir yanında yeni House of Vans etkinlikleri düzenlendi."
+        },
+        {
+          "image": "vans-park-series.webp"
+        },
+        {
+          "text": "Kaykayın ilk erkek ve kadın park dünya şampiyonası serisinin parçası olan Vans Park Serisi başladı."
+        },
+        {
+          "text": "Haziranda markanın ilk uzun metrajlı BMX filminin galası Texas Austin'de yapıldı."
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "blocks": [
+        {
+          "text": "Lizzie Armanto profesyonel oldu ve Mayıs 2017'de Thrasher Magazine kapağına çıkarak yirmi yılı aşkın sürede bu kapağa çıkan ilk kadın oldu."
+        },
+        {
+          "text": "Profesyonel sörfçü Pat Gudauskas ile birlikte geliştirilen UltraRange serisi tanıtıldı."
+        },
+        {
+          "text": "Dünyanın tek BMX park yarışma serisi Vans BMX Pro Cup başladı; sezon Sidney'de açıldı, final Huntington Beach'te US Open of Surfing'de yapıldı."
+        },
+        {
+          "text": "Eylülde Vans x Karl Lagerfeld kapsül koleksiyonu duyuruldu."
+        },
+        {
+          "text": "Steve Caballero'nun imza modelinden doğan Half Cab'in 25. yılı kutlandı."
+        }
+      ]
+    }
+  ],
+  "railYears": [
+    {
+      "year": 1966,
+      "top": 2
+    },
+    {
+      "year": 1976,
+      "top": 7
+    },
+    {
+      "year": 1982,
+      "top": 13.5
+    },
+    {
+      "year": 1995,
+      "top": 20
+    },
+    {
+      "year": 2001,
+      "top": 26.5
+    },
+    {
+      "year": 2006,
+      "top": 34.5
+    },
+    {
+      "year": 2010,
+      "top": 41
+    },
+    {
+      "year": 2016,
+      "top": 52
+    },
+    {
+      "year": 2017,
+      "top": 55.5
+    }
+  ]
+}

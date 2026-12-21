@@ -1,0 +1,2853 @@
+{
+  "home": "iletisim",
+  "nav": [
+    {
+      "slug": "iletisim",
+      "label": "Bizimle iletişime geçin"
+    },
+    {
+      "slug": "kampanya",
+      "label": "Kampanya"
+    },
+    {
+      "slug": "beden-tablosu",
+      "label": "Beden Tablosu",
+      "children": [
+        {
+          "slug": "erkek-beden-tablosu",
+          "label": "Erkek Beden Tablosu"
+        },
+        {
+          "slug": "kadin-beden-tablosu",
+          "label": "Kadın Beden Tablosu"
+        },
+        {
+          "slug": "cocuk-beden-tablosu",
+          "label": "Çocuk Beden Tablosu"
+        }
+      ]
+    },
+    {
+      "slug": "sss",
+      "label": "SSS",
+      "children": [
+        {
+          "slug": "uyelik-izinler",
+          "label": "Üyelik & İzinler"
+        },
+        {
+          "slug": "siparisler",
+          "label": "Siparişler"
+        },
+        {
+          "slug": "odeme",
+          "label": "Ödeme"
+        },
+        {
+          "slug": "teslimat-kargo",
+          "label": "Teslimat & Kargo"
+        },
+        {
+          "slug": "iade-politikasi",
+          "label": "İade Politikası"
+        },
+        {
+          "slug": "sss-iletisim",
+          "label": "İletişim"
+        },
+        {
+          "slug": "hediye-cekleri",
+          "label": "Hediye Çekleri"
+        }
+      ]
+    },
+    {
+      "slug": "islem-rehberi",
+      "label": "İşlem Rehberi"
+    }
+  ],
+  "sizeCharts": {
+    "erkek-beden-tablosu": {
+      "title": "Erkek Beden Tablosu",
+      "sections": [
+        {
+          "title": "Erkek: Ayakkabı",
+          "tables": [
+            {
+              "title": "Unisex Ayakkabılar",
+              "columns": [
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "2,5",
+                  "34,5",
+                  "3,5",
+                  "21,5"
+                ],
+                [
+                  "3",
+                  "35",
+                  "4",
+                  "22"
+                ],
+                [
+                  "3,5",
+                  "36",
+                  "4,5",
+                  "22,5"
+                ],
+                [
+                  "4",
+                  "36,5",
+                  "5",
+                  "23"
+                ],
+                [
+                  "4,5",
+                  "37",
+                  "5,5",
+                  "23,5"
+                ],
+                [
+                  "5",
+                  "38",
+                  "6",
+                  "24"
+                ],
+                [
+                  "5,5",
+                  "38,5",
+                  "6,5",
+                  "24,5"
+                ],
+                [
+                  "6",
+                  "39",
+                  "7",
+                  "25"
+                ],
+                [
+                  "6,5",
+                  "40",
+                  "7,5",
+                  "25,5"
+                ],
+                [
+                  "7",
+                  "40,5",
+                  "8",
+                  "26"
+                ],
+                [
+                  "7,5",
+                  "41",
+                  "8,5",
+                  "26,5"
+                ],
+                [
+                  "8",
+                  "42",
+                  "9",
+                  "27"
+                ],
+                [
+                  "8,5",
+                  "42,5",
+                  "9,5",
+                  "27,5"
+                ],
+                [
+                  "9",
+                  "43",
+                  "10",
+                  "28"
+                ],
+                [
+                  "9,5",
+                  "44",
+                  "10,5",
+                  "28,5"
+                ],
+                [
+                  "10",
+                  "44,5",
+                  "11",
+                  "29"
+                ],
+                [
+                  "10,5",
+                  "45",
+                  "11,5",
+                  "29,5"
+                ],
+                [
+                  "11",
+                  "46",
+                  "12",
+                  "30"
+                ],
+                [
+                  "12",
+                  "47",
+                  "13",
+                  "31"
+                ],
+                [
+                  "13",
+                  "48",
+                  "14",
+                  "32"
+                ],
+                [
+                  "14",
+                  "49",
+                  "15",
+                  "33"
+                ],
+                [
+                  "15",
+                  "50",
+                  "16",
+                  "34"
+                ]
+              ],
+              "note": "Beden ölçüleri yaklaşık değerlerdir. Tam uyum için ayakkabılar giyilip denenmelidir."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Hangi beden ayakkabı veya tekstil alacağımı nasıl bilebilirim?",
+              "a": "Ölçüler modele ve markaya göre farklılık gösterebildiği için, özellikle online alışverişte doğru bedeni bulmak zor olabilir. Erkek, kadın ve çocuk için ayrı hazırlanan ayakkabı, tekstil ve aksesuar beden tablolarımız doğru bedeni seçmenize yardımcı olur."
+            },
+            {
+              "q": "Online aldığım ürünün bedeni olmadı. İade edebilir miyim?",
+              "a": "Evet. Ürünü teslim aldıktan sonraki 14 gün içinde; hasar görmemiş, yıkanmamış, değiştirilmemiş ve aşınmamış olması şartıyla iade edebilirsiniz. Ayrıntılar için iade politikamıza göz atabilirsiniz."
+            }
+          ]
+        },
+        {
+          "title": "Erkek: Üst Giyim",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Erkek: Alt Giyim",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Erkek: Aksesuar",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Erkek: Sweatshirt",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Erkek: Çorap",
+          "tables": [
+            {
+              "title": "Çorap",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US ERKEK"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "UZUNLUK",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "3,5–6",
+                  "2,5–5",
+                  "34,5–38",
+                  "21,5–24"
+                ],
+                [
+                  "M",
+                  "6,5–9",
+                  "5,5–8",
+                  "38,5–42",
+                  "24,5–27"
+                ],
+                [
+                  "L",
+                  "9,5–13",
+                  "8,5–12",
+                  "42,5–47",
+                  "27,5–31"
+                ],
+                [
+                  "XL",
+                  "14–17",
+                  "13–16",
+                  "48–51",
+                  "32–35"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "kadin-beden-tablosu": {
+      "title": "Kadın Beden Tablosu",
+      "sections": [
+        {
+          "title": "Kadın: Ayakkabı",
+          "tables": [
+            {
+              "title": "Unisex Ayakkabılar",
+              "columns": [
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "2,5",
+                  "34,5",
+                  "3,5",
+                  "21,5"
+                ],
+                [
+                  "3",
+                  "35",
+                  "4",
+                  "22"
+                ],
+                [
+                  "3,5",
+                  "36",
+                  "4,5",
+                  "22,5"
+                ],
+                [
+                  "4",
+                  "36,5",
+                  "5",
+                  "23"
+                ],
+                [
+                  "4,5",
+                  "37",
+                  "5,5",
+                  "23,5"
+                ],
+                [
+                  "5",
+                  "38",
+                  "6",
+                  "24"
+                ],
+                [
+                  "5,5",
+                  "38,5",
+                  "6,5",
+                  "24,5"
+                ],
+                [
+                  "6",
+                  "39",
+                  "7",
+                  "25"
+                ],
+                [
+                  "6,5",
+                  "40",
+                  "7,5",
+                  "25,5"
+                ],
+                [
+                  "7",
+                  "40,5",
+                  "8",
+                  "26"
+                ],
+                [
+                  "7,5",
+                  "41",
+                  "8,5",
+                  "26,5"
+                ],
+                [
+                  "8",
+                  "42",
+                  "9",
+                  "27"
+                ],
+                [
+                  "8,5",
+                  "42,5",
+                  "9,5",
+                  "27,5"
+                ],
+                [
+                  "9",
+                  "43",
+                  "10",
+                  "28"
+                ],
+                [
+                  "9,5",
+                  "44",
+                  "10,5",
+                  "28,5"
+                ],
+                [
+                  "10",
+                  "44,5",
+                  "11",
+                  "29"
+                ],
+                [
+                  "10,5",
+                  "45",
+                  "11,5",
+                  "29,5"
+                ],
+                [
+                  "11",
+                  "46",
+                  "12",
+                  "30"
+                ],
+                [
+                  "12",
+                  "47",
+                  "13",
+                  "31"
+                ],
+                [
+                  "13",
+                  "48",
+                  "14",
+                  "32"
+                ],
+                [
+                  "14",
+                  "49",
+                  "15",
+                  "33"
+                ],
+                [
+                  "15",
+                  "50",
+                  "16",
+                  "34"
+                ]
+              ],
+              "note": "Beden ölçüleri yaklaşık değerlerdir. Tam uyum için ayakkabılar giyilip denenmelidir."
+            }
+          ],
+          "faq": [
+            {
+              "q": "Hangi beden ayakkabı veya tekstil alacağımı nasıl bilebilirim?",
+              "a": "Ölçüler modele ve markaya göre farklılık gösterebildiği için, özellikle online alışverişte doğru bedeni bulmak zor olabilir. Erkek, kadın ve çocuk için ayrı hazırlanan ayakkabı, tekstil ve aksesuar beden tablolarımız doğru bedeni seçmenize yardımcı olur."
+            },
+            {
+              "q": "Online aldığım ürünün bedeni olmadı. İade edebilir miyim?",
+              "a": "Evet. Ürünü teslim aldıktan sonraki 14 gün içinde; hasar görmemiş, yıkanmamış, değiştirilmemiş ve aşınmamış olması şartıyla iade edebilirsiniz. Ayrıntılar için iade politikamıza göz atabilirsiniz."
+            }
+          ]
+        },
+        {
+          "title": "Kadın: Üst Giyim",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kadın: Alt Giyim",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kadın: Aksesuar",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kadın: Sweatshirtler",
+          "tables": [
+            {
+              "columns": [
+                {
+                  "label": "Uluslararası Beden Ölçüleri"
+                },
+                {
+                  "label": "Türkiye Beden Ölçüleri"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇALAR",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XS",
+                  "34",
+                  "80",
+                  "60",
+                  "86"
+                ],
+                [
+                  "S",
+                  "36",
+                  "84",
+                  "64",
+                  "90"
+                ],
+                [
+                  "M",
+                  "38",
+                  "88",
+                  "68",
+                  "94"
+                ],
+                [
+                  "L",
+                  "40",
+                  "92",
+                  "72",
+                  "98"
+                ],
+                [
+                  "XL",
+                  "42",
+                  "96",
+                  "76",
+                  "102"
+                ],
+                [
+                  "XXL",
+                  "48",
+                  "100",
+                  "80",
+                  "106"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kadın: Çorap",
+          "tables": [
+            {
+              "title": "Çorap",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US KADIN"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "UZUNLUK",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "5–7,5",
+                  "2,5–5",
+                  "34,5–38",
+                  "21,5–24"
+                ],
+                [
+                  "M",
+                  "8–10,5",
+                  "5,5–8",
+                  "38,5–42",
+                  "24,5–27"
+                ],
+                [
+                  "L",
+                  "11–14,5",
+                  "8,5–12",
+                  "42,5–47",
+                  "27,5–31"
+                ],
+                [
+                  "XL",
+                  "15,5–18,5",
+                  "13–16",
+                  "48–51",
+                  "32–35"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cocuk-beden-tablosu": {
+      "title": "Çocuk Beden Tablosu",
+      "sections": [
+        {
+          "title": "Çocuk: Ayakkabı",
+          "tables": [
+            {
+              "title": "Bebek (0-9 Ay)",
+              "columns": [
+                {
+                  "label": "Yaş"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "0-6 hafta",
+                  "1C",
+                  "0,5",
+                  "16",
+                  "8,5"
+                ],
+                [
+                  "6-12 hafta",
+                  "2C",
+                  "1,5",
+                  "17",
+                  "9"
+                ],
+                [
+                  "3-6 ay",
+                  "3C",
+                  "2,5",
+                  "18",
+                  "10"
+                ],
+                [
+                  "6-9 ay",
+                  "4C",
+                  "3,5",
+                  "19",
+                  "10,5"
+                ]
+              ]
+            },
+            {
+              "title": "Küçük Çocuk (Toddler)",
+              "columns": [
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "2C",
+                  "1,5",
+                  "17",
+                  "9"
+                ],
+                [
+                  "2,5C",
+                  "2",
+                  "17,5",
+                  "9,5"
+                ],
+                [
+                  "3C",
+                  "2,5",
+                  "18",
+                  "10"
+                ],
+                [
+                  "3,5C",
+                  "3",
+                  "18,5",
+                  "10,5"
+                ],
+                [
+                  "4C",
+                  "3,5",
+                  "19",
+                  "10,5"
+                ],
+                [
+                  "4,5C",
+                  "4",
+                  "20",
+                  "11"
+                ],
+                [
+                  "5C",
+                  "4,5",
+                  "21",
+                  "11,5"
+                ],
+                [
+                  "5,5C",
+                  "5",
+                  "21,5",
+                  "12"
+                ],
+                [
+                  "6C",
+                  "5,5",
+                  "22",
+                  "12"
+                ],
+                [
+                  "6,5C",
+                  "6",
+                  "22,5",
+                  "12,5"
+                ],
+                [
+                  "7C",
+                  "6,5",
+                  "23,5",
+                  "13"
+                ],
+                [
+                  "7,5C",
+                  "7",
+                  "24",
+                  "13,5"
+                ],
+                [
+                  "8C",
+                  "7,5",
+                  "24,5",
+                  "14"
+                ],
+                [
+                  "8,5C",
+                  "8",
+                  "25",
+                  "14,5"
+                ],
+                [
+                  "9C",
+                  "8,5",
+                  "25,5",
+                  "15"
+                ],
+                [
+                  "9,5C",
+                  "9",
+                  "26",
+                  "15,5"
+                ],
+                [
+                  "10C",
+                  "9,5",
+                  "26,5",
+                  "16"
+                ]
+              ]
+            },
+            {
+              "title": "Çocuk",
+              "columns": [
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "10,5C",
+                  "10",
+                  "27",
+                  "16,5"
+                ],
+                [
+                  "11C",
+                  "10,5",
+                  "27,5",
+                  "16,5"
+                ],
+                [
+                  "11,5C",
+                  "11",
+                  "28",
+                  "17"
+                ],
+                [
+                  "12C",
+                  "11,5",
+                  "29",
+                  "17,5"
+                ],
+                [
+                  "12,5C",
+                  "12",
+                  "30",
+                  "18"
+                ],
+                [
+                  "13C",
+                  "12,5",
+                  "30,5",
+                  "18,5"
+                ],
+                [
+                  "13,5C",
+                  "13",
+                  "31",
+                  "18,5"
+                ],
+                [
+                  "1Y",
+                  "13,5",
+                  "31,5",
+                  "19"
+                ],
+                [
+                  "1,5Y",
+                  "1",
+                  "32",
+                  "19,5"
+                ],
+                [
+                  "2Y",
+                  "1,5",
+                  "32,5",
+                  "20"
+                ],
+                [
+                  "2,5Y",
+                  "2",
+                  "33",
+                  "20,5"
+                ],
+                [
+                  "3Y",
+                  "2,5",
+                  "34",
+                  "21"
+                ]
+              ]
+            },
+            {
+              "title": "Genç",
+              "columns": [
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "AYAK ÖLÇÜSÜ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "3,5",
+                  "2,5",
+                  "34,5",
+                  "21,5"
+                ],
+                [
+                  "4",
+                  "3",
+                  "35",
+                  "22"
+                ],
+                [
+                  "4,5",
+                  "3,5",
+                  "36",
+                  "22,5"
+                ],
+                [
+                  "5",
+                  "4",
+                  "36,5",
+                  "23"
+                ],
+                [
+                  "5,5",
+                  "4,5",
+                  "37",
+                  "23,5"
+                ],
+                [
+                  "6",
+                  "5",
+                  "38",
+                  "24"
+                ],
+                [
+                  "–",
+                  "5,5",
+                  "38,5",
+                  "24,5"
+                ],
+                [
+                  "–",
+                  "6",
+                  "39",
+                  "25"
+                ]
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "q": "Hangi beden ayakkabı veya tekstil alacağımı nasıl bilebilirim?",
+              "a": "Ölçüler modele ve markaya göre farklılık gösterebildiği için, özellikle online alışverişte doğru bedeni bulmak zor olabilir. Erkek, kadın ve çocuk için ayrı hazırlanan ayakkabı, tekstil ve aksesuar beden tablolarımız doğru bedeni seçmenize yardımcı olur."
+            },
+            {
+              "q": "Online aldığım ürünün bedeni olmadı. İade edebilir miyim?",
+              "a": "Evet. Ürünü teslim aldıktan sonraki 14 gün içinde; hasar görmemiş, yıkanmamış, değiştirilmemiş ve aşınmamış olması şartıyla iade edebilirsiniz. Ayrıntılar için iade politikamıza göz atabilirsiniz."
+            }
+          ]
+        },
+        {
+          "title": "Çocuk: Üst Giyim",
+          "tables": [
+            {
+              "title": "Erkek Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "8",
+                  "66–69",
+                  "132–136",
+                  "27–31"
+                ],
+                [
+                  "M",
+                  "10/12",
+                  "69–75",
+                  "136–152",
+                  "32–45"
+                ],
+                [
+                  "L",
+                  "14/16",
+                  "75–83",
+                  "152–165",
+                  "46–57"
+                ],
+                [
+                  "XL",
+                  "18/20",
+                  "83–89",
+                  "165–175",
+                  "57–66"
+                ]
+              ]
+            },
+            {
+              "title": "Kız Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "7/8",
+                  "66–71",
+                  "128–137",
+                  "24–31"
+                ],
+                [
+                  "M",
+                  "10/12",
+                  "71–79",
+                  "137–151",
+                  "32–43"
+                ],
+                [
+                  "L",
+                  "14",
+                  "79–83",
+                  "151–157",
+                  "45–50"
+                ],
+                [
+                  "XL",
+                  "16",
+                  "83–85",
+                  "157–159",
+                  "49–55"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Çocuk: Alt Giyim",
+          "tables": [
+            {
+              "title": "Erkek Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇA",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "8",
+                  "61–64",
+                  "70–71",
+                  "132–136",
+                  "27–31"
+                ],
+                [
+                  "M",
+                  "10/12",
+                  "64–69",
+                  "71–79",
+                  "136–152",
+                  "32–45"
+                ],
+                [
+                  "L",
+                  "14/16",
+                  "69–76",
+                  "79–86",
+                  "152–165",
+                  "46–57"
+                ],
+                [
+                  "XL",
+                  "18/20",
+                  "76–83",
+                  "86–93",
+                  "165–175",
+                  "57–66"
+                ]
+              ]
+            },
+            {
+              "title": "Kız Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇA",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "S",
+                  "7/8",
+                  "60–62",
+                  "70–75",
+                  "128–137",
+                  "24–31"
+                ],
+                [
+                  "M",
+                  "10/12",
+                  "62–69",
+                  "75–84",
+                  "137–151",
+                  "32–43"
+                ],
+                [
+                  "L",
+                  "14",
+                  "69–74",
+                  "84–89",
+                  "151–157",
+                  "45–50"
+                ],
+                [
+                  "XL",
+                  "16",
+                  "74–76",
+                  "89–91",
+                  "157–159",
+                  "49–55"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Çocuk: Küçük Çocuk Giyim (2-7 Yaş)",
+          "tables": [
+            {
+              "title": "Erkek Çocuk (2-7 Yaş)",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇA",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "2/T",
+                  "52–53",
+                  "53–55",
+                  "53–56",
+                  "89–97",
+                  "12–13"
+                ],
+                [
+                  "3/T",
+                  "53–56",
+                  "55–56",
+                  "56–58",
+                  "97–104",
+                  "13–14,5"
+                ],
+                [
+                  "4/S",
+                  "56–58",
+                  "56–57",
+                  "58–61",
+                  "104–112",
+                  "14,5–17"
+                ],
+                [
+                  "5/M",
+                  "58–61",
+                  "57–58",
+                  "61–64",
+                  "112–118",
+                  "17–19"
+                ],
+                [
+                  "6/L",
+                  "61–65",
+                  "58–60",
+                  "64–67",
+                  "118–126",
+                  "19–22"
+                ],
+                [
+                  "7/XL",
+                  "65–66",
+                  "60–61",
+                  "67–70",
+                  "126–132",
+                  "23,5–26,5"
+                ]
+              ]
+            },
+            {
+              "title": "Kız Çocuk (2-7 Yaş)",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "GÖĞÜS",
+                  "cm": true
+                },
+                {
+                  "label": "BEL",
+                  "cm": true
+                },
+                {
+                  "label": "KALÇA",
+                  "cm": true
+                },
+                {
+                  "label": "BOY",
+                  "cm": true
+                },
+                {
+                  "label": "KİLO (kg)"
+                }
+              ],
+              "rows": [
+                [
+                  "2/T",
+                  "52–53",
+                  "53–55",
+                  "53–56",
+                  "89–97",
+                  "12–13"
+                ],
+                [
+                  "3/T",
+                  "53–56",
+                  "55–56",
+                  "56–58",
+                  "97–104",
+                  "13–14,5"
+                ],
+                [
+                  "4/S",
+                  "56–58",
+                  "56–57",
+                  "58–61",
+                  "104–112",
+                  "14,5–17"
+                ],
+                [
+                  "5/M",
+                  "58–61",
+                  "57–58",
+                  "61–64",
+                  "112–118",
+                  "17–19"
+                ],
+                [
+                  "6/L",
+                  "61–63",
+                  "58–60",
+                  "64–65",
+                  "118–123",
+                  "19–22"
+                ],
+                [
+                  "6X/XL",
+                  "63–66",
+                  "60–61",
+                  "65–70",
+                  "123–128",
+                  "21–24"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Çocuk: Aksesuar",
+          "tables": [
+            {
+              "title": "Şapka",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "BAŞ ÇEVRESİ",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "Tek Beden (OS)",
+                  "54–57"
+                ]
+              ]
+            },
+            {
+              "title": "Kemer",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "UZUNLUK",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "S/M",
+                  "61"
+                ],
+                [
+                  "L/XL",
+                  "71"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Çocuk: Çorap",
+          "tables": [
+            {
+              "title": "Bebek ve Küçük Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "UZUNLUK",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "0-12 ay",
+                  "1C–3,5C",
+                  "0,5–3,5",
+                  "16–19",
+                  "8,5–10,5"
+                ],
+                [
+                  "12-24 ay",
+                  "4C–7C",
+                  "3,5–6,5",
+                  "19–23,5",
+                  "10,5–13"
+                ],
+                [
+                  "2-4 yaş",
+                  "7,5C–10C",
+                  "7–9,5",
+                  "24–26,5",
+                  "13,5–16"
+                ]
+              ]
+            },
+            {
+              "title": "Çocuk",
+              "columns": [
+                {
+                  "label": "Beden"
+                },
+                {
+                  "label": "US"
+                },
+                {
+                  "label": "UK"
+                },
+                {
+                  "label": "EU"
+                },
+                {
+                  "label": "UZUNLUK",
+                  "cm": true
+                }
+              ],
+              "rows": [
+                [
+                  "XXS",
+                  "10,5C–13C",
+                  "10–12,5",
+                  "27–30,5",
+                  "16,5–18,5"
+                ],
+                [
+                  "XS",
+                  "13,5C–3Y",
+                  "13–2,5",
+                  "31–34",
+                  "18,5–21"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "campaigns": [
+    {
+      "title": "Güncel Kampanyalar",
+      "items": [
+        {
+          "title": "6000 TL’ye 2000 TL, 9000 TL’ye 3500 TL İndirim",
+          "lines": [
+            "Kampanya 23.11.2026 - 30.11.2026 tarihleri arasında geçerlidir.",
+            "Kampanya kapsamında 6000 TL’ye 2000 TL, 9000 TL’ye 3500 TL indirim uygulanır.",
+            "Kampanyanın uygulanabilmesi için sepet adımında KASIM kupon kodu girilmelidir.",
+            "Kupon kodunu girebilmek için üye girişi yapılmalıdır.",
+            "Bir alışverişte yalnızca bir kupon kodundan yararlanılabilir.",
+            "Kampanya kapsamında yapılmış alışverişlerin kısmi iadesinde kampanya koşulları karşılanamaz hale geldiği durumlarda iade tutarı kampanyasız tutar üzerinden gerçekleşir.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "Kasım İndirimi",
+          "lines": [
+            "Kampanya 11.11.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
+            "Kampanya kapsamında seçili modellerde %30 indirim uygulanır.",
+            [
+              "Seçili modellere ",
+              {
+                "text": "Outlet",
+                "to": "/koleksiyon/outlet",
+                "target": null,
+                "bold": false
+              },
+              " sayfasından ulaşılabilir."
+            ],
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "YENİ ÜYELERE ÖZEL %15 İNDİRİM",
+          "lines": [
+            [
+              "Kampanya ",
+              {
+                "text": "vans.com.tr",
+                "to": "/",
+                "target": null,
+                "bold": false
+              },
+              "’deki ilk alışverişinde geçerlidir."
+            ],
+            "Kupon kodunun iletilebilmesi için üye olurken e-posta ile iletişim izninin verilmiş olması gereklidir.",
+            "Kupon kodu sana ulaştığı tarihten itibaren 15 gün boyunca geçerlidir.",
+            "Kupon kodunu kullanabilmek için “Sepet” adımında kupon kodu alanına sana iletilen kodu girmen gerekmektedir.",
+            "Bu kodu indirimsiz tüm ürünlerde, 4000 TL ve üzeri siparişlerinde kullanabilirsin.",
+            "Kampanya indirimsiz ürünlerde geçerlidir.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "Öğrencilere Özel %20 İndirim",
+          "lines": [
+            [
+              "Kampanya yalnızca ",
+              {
+                "text": "vans.com.tr",
+                "to": "/",
+                "target": null,
+                "bold": false
+              },
+              "’de geçerlidir."
+            ],
+            "Kampanyadan yararlanabilmek için edu.tr uzantılı bir mail adresi ile üye girişi yapılmış olmalıdır.",
+            "İndirim sepet adımında otomatik olarak uygulanacaktır.",
+            "Kampanya kapsamında indirimsiz ürünlerde %20 indirim uygulanır.",
+            "1 sene içerisinde kampanyadan en fazla 3 siparişte yararlanılabilir.",
+            "Kampanya dahilinde tek seferde en fazla 10.000 TL’lik alışveriş yapılabilir.",
+            "Kampanya yalnızca indirimsiz ürünlerde geçerlidir.",
+            "Bu kampanya farklı indirim ve kampanyalarla birleştirilemez.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "Seçili Kredi Kartlarına Vade Farksız 6 Taksit!",
+          "lines": [
+            "Kampanya kapsamında Axess, Bonus ve World kredi kartlarına vade farksız 6 taksit uygulanacaktır.",
+            "Kampanyadan yararlanmak için minimum sepet tutarı 7.500 TL’dir.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Geçmiş Kampanyalar",
+      "items": [
+        {
+          "title": "23 Nisan Kampanyası",
+          "lines": [
+            [
+              "Kampanya ",
+              {
+                "text": "vans.com.tr",
+                "to": "/",
+                "target": null,
+                "bold": false
+              },
+              "’de geçerlidir."
+            ],
+            "Kampanya 20.04.2026 saat 10.00 ile 24.04.2026 saat 15.00 arasında geçerlidir.",
+            "Kampanya kapsamında seçili ürünlerde sepette %23 indirim uygulanır.",
+            [
+              "Kampanya çocuk ve çanta koleksiyonlarında geçerlidir. Ürünlere ",
+              {
+                "text": "Çocuk",
+                "to": "/koleksiyon/cocuk",
+                "target": null,
+                "bold": false
+              },
+              " sayfasından ulaşılabilir."
+            ],
+            "Farklı kampanyalar ile birleştirilemez.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "5.000 TL Alışverişe 1.500 TL Sepette İndirim Kampanyası",
+          "lines": [
+            [
+              "Kampanya yalnızca ",
+              {
+                "text": "vans.com.tr",
+                "to": "/",
+                "target": null,
+                "bold": false
+              },
+              "’de geçerlidir."
+            ],
+            "Kampanya 16.03.2026 saat 10.00, 22.03.2026 saat 23.59 tarihleri arasında geçerlidir.",
+            "Kampanya sadece Vans Bayram Kampanyası kapsamındaki ürünlerde geçerlidir.",
+            "Kampanyanın uygulanması için sepet adımında kod alanına VANS1500 kodunun girilmesi gereklidir.",
+            "Bu kampanya farklı kampanyalar ile birleştirilemez.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        },
+        {
+          "title": "SEZON ORTASI",
+          "lines": [
+            [
+              "Kampanya yalnızca ",
+              {
+                "text": "vans.com.tr",
+                "to": "/",
+                "target": null,
+                "bold": false
+              },
+              "’de geçerlidir."
+            ],
+            "Kampanya 10.04.2026 saat 11.00 ile 14.04.2026 saat 12.00 arasında geçerlidir.",
+            "Kampanya kapsamında 2 ve üzeri ürüne sepette %25 indirim uygulanacaktır.",
+            "İndirimin uygulanabilmesi için sepette en az 2 adet ürün bulunmalıdır. Ürünler sepete eklendiğinde indirim otomatik olarak uygulanacaktır.",
+            "Kampanya tüm ürünlerde geçerlidir.",
+            "Farklı kampanyalar ile birleştirilemez.",
+            "VF Ege Giyim ve San. Tic Ltd. Şti. kampanya ve indirim sürelerinde, koşullarında ve indirim oranlarında değişiklik yapma hakkını saklı tutar."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqPages": {
+    "sss-iletisim": [
+      {
+        "q": "İLETİŞİM",
+        "a": [
+          [
+            "Bizi ücretsiz ara: ",
+            {
+              "text": "0850 333 63 87",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            },
+            " - Pazartesi - Cuma: 09:00 - 18:00 (GMT)"
+          ],
+          [
+            "Ya da Müşteri Hizmetleri ekibine e-posta göndermek için ",
+            {
+              "text": "çevrimiçi formumuzu",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            },
+            " doldurabilirsin. E-postanı aldıktan sonraki 2 iş günü içinde yanıt vermeyi amaçlıyoruz."
+          ]
+        ]
+      }
+    ],
+    "siparisler": [
+      {
+        "q": "KDV faturasını alabilir miyim?",
+        "a": [
+          "Siparişinizin KDV faturasını ayrıca almanız mümkün değildir. Ancak KDV tutarı ve oranı faturanızın üzerinde belirtilir."
+        ]
+      },
+      {
+        "q": "Faturamın örneğini alabilir miyim?",
+        "a": [
+          [
+            "Evet. Siparişiniz için düzenlenen e-faturayı, size gönderdiğimiz e-fatura bilgilendirme e-postasından ya da sitemizde Üyelik > Hesabım > Siparişlerim veya ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından sipariş detayına ulaşarak indirebilir ve yazdırabilirsiniz."
+          ],
+          "Faturalarınız her zaman sipariş detayında saklanır."
+        ]
+      },
+      {
+        "q": "Siparişimin ödemesi ne zaman alınacaktır?",
+        "a": [
+          "Sitemizden verdiğiniz siparişlerde işlem, seçtiğiniz ödeme türüne göre gerçekleştirilir. Kredi kartıyla yaptığınız işlemlerde, seçtiğiniz taksit seçeneğine göre işlem tutarı kredi kartınızdan tahsil edilir."
+        ]
+      }
+    ],
+    "odeme": [
+      {
+        "q": "Hangi ödeme seçeneklerini kullanabilirim?",
+        "a": [
+          "Sitemiz üzerinden;",
+          {
+            "list": [
+              "Kredi Kartları ile; MasterCard, Visa tipli kartlarla işlem yapılabilmektedir.",
+              "Masterpass ile kayıtlı kartlarınızla işlem gerçekleştirebilirsiniz."
+            ]
+          }
+        ]
+      }
+    ],
+    "teslimat-kargo": [
+      {
+        "q": "Sipariş verdiğim ürün ne zaman teslim edilecektir?",
+        "a": [
+          "Sitemizden saat 15:00’a kadar verdiğiniz siparişler aynı gün anlaşmalı kargo firmamıza teslim edilir.",
+          "Hızlı Teslimat seçeneğiyle saat 10:45’e kadar verdiğiniz siparişler, kurye firmasının teslimat bölgelerindeki planlamasına göre aynı gün saat 23:00’e kadar teslimat adresinize ulaştırılır. Saat 11:00’den sonra verilen siparişler ertesi gün teslim edilir. 10 desi ve üzeri paketlerde aynı gün teslimat kuralları geçerli değildir.",
+          "Kampanya ve özel indirim günlerinde verdiğiniz siparişler 1-3 iş günü içinde kargo firmasına teslim edilir.",
+          "Pazar günü verilen siparişler ertesi gün anlaşmalı kargo firmasına teslim edilir.",
+          [
+            "Siparişinizin durumunu sitemizdeki ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından izleyebilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Sipariş verdiğim ürün neden gecikti?",
+        "a": [
+          "Saat 15:00’a kadar verdiğiniz siparişler aynı gün anlaşmalı kargo firmamıza teslim edilir. Ürünlerinizi her zaman standart teslimat süresi içinde göndermeyi hedefliyoruz; ancak hava koşulları gibi elimizde olmayan nedenlerle zaman zaman gecikmeler yaşanabilir.",
+          [
+            "Kargo firması da teslimat adresine göre kendi planlamasını yapabilir. Bu durumlarda siparişinizle ilgili bilgi almak için Müşteri Hizmetleri ",
+            {
+              "text": "0850 333 63 87",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            },
+            " numarasından ekibimizle iletişime geçebilirsiniz."
+          ],
+          [
+            "Siparişinizin durumunu sitemizdeki ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından izleyebilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Siparişimi beklenen sürede teslim alamadım, ne yapabilirim?",
+        "a": [
+          [
+            "Siparişiniz standart teslimat süresi içinde ulaşmadıysa önce standart teslimat süresini kontrol edin; bazı özel ürün ya da durumlarda teslimat süresinin değişebileceği ayrıca belirtilir. Siparişinizin durumunu kargo firması üzerinden ya da sitemizdeki ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından kontrol edebilirsiniz."
+          ],
+          {
+            "heading": "Sipariş Durumu Ve Çözüm"
+          },
+          "Sipariş durumu “İptal Edildi”: Siparişiniz bazı özel durumlarda farklı nedenlerle iptal edilmiş olabilir. İptal nedenini açıklayan bir e-posta size gönderilir.",
+          "Sipariş durumu “Sipariş Alındı” olarak görünüyor ve güncellenmiyorsa: Sipariş ettiğiniz ürün stokta tükenmiş olabilir ve ürünü temin etmek için araştırma yapıyor olabiliriz. Bu durumda Vans Müşteri Hizmetleri 0850 333 63 87 numarasından ekibimizle iletişime geçebilirsiniz.",
+          "Sipariş durumu “Sipariş Sevk Edildi”, takip kodu “Dağıtımda” ya da daha ileri bir aşamadaysa: Siparişiniz ana depodan çıkmış ve kargo firmasına teslim edilmiştir. Kargo firması siparişinizi en kısa sürede size ulaştıracaktır.",
+          "Sipariş durumu “Teslim Edildi” görünüyor ama siparişinizi almadıysanız: Yaşanan karışıklık için özür dileriz. Sorunu çözebilmemiz için Vans Müşteri Hizmetleri 0850 333 63 87 numarasından ekibimizle iletişime geçebilirsiniz.",
+          "Siparişinizde sipariş etmediğiniz ürünler çıktıysa: Paketleme aşamasında bir karışıklık olmuş olabilir. Sorunu çözebilmemiz için Vans Müşteri Hizmetleri 0850 333 63 87 numarasından ekibimizle iletişime geçebilirsiniz."
+        ]
+      },
+      {
+        "q": "Siparişimin teslimat ücreti ne kadar olacaktır?",
+        "a": [
+          "Sitemizden verdiğiniz siparişlerde sabit bir teslimat ücreti ödersiniz.",
+          {
+            "list": [
+              "Standart Teslimat: 2500 TL ve üzeri siparişlerde ücretsiz kargo",
+              "Standart Kargo Ücreti: 79.90 TL",
+              "Kurye ile hızlı teslimat: 139.90 TL"
+            ]
+          }
+        ]
+      },
+      {
+        "q": "Teslimat ve fatura adreslerim farklı olabilir mi?",
+        "a": [
+          "Evet, teslimat ve fatura adresleriniz birbirinden farklı olabilir.",
+          "Sipariş sırasında “fatura adresim teslimat adresim ile aynı olsun” kutucuğundaki işareti kaldırıp yeni bir fatura adresi girmeniz yeterlidir."
+        ]
+      },
+      {
+        "q": "Kurumsal fatura alabilir miyim?",
+        "a": [
+          "Evet. Adınıza kurumsal fatura düzenleyebilmemiz için fatura adresi formundaki “Kurumsal Fatura istiyorum” seçeneğini işaretleyip gerekli bilgileri paylaşmanız gerekir. Kurumsal fatura için zorunlu bilgiler:",
+          {
+            "list": [
+              "Vergi Dairesi",
+              "Vergi Numarası",
+              "TC Kimlik numarası",
+              "Firma Adı"
+            ]
+          }
+        ]
+      },
+      {
+        "q": "Bir ürünü ayırtabilir ya da ön sipariş verebilir miyim?",
+        "a": [
+          "Sitemizde zaman zaman ön sipariş çalışmaları yapılır; ancak ön sipariş tüm ürünlerde geçerli değildir. Ön siparişe açık ürünlerin detay sayfasında özel bir bilgilendirme yer alır ve sipariş süreci “Satın Al” yerine “Ön Sipariş Ver” düğmesiyle başlar.",
+          "Sitemiz üzerinden ürün ayırtmak mümkün değildir. Siparişinizdeki ürünlerin tükenmemesi için ödemenizi tamamlamış olmanız gerekir."
+        ]
+      },
+      {
+        "q": "Siparişim ile ilgili olarak hangi bilgilendirme mesajlarını alacağım?",
+        "a": [
+          "Sitemizden verdiğiniz siparişlerde, ödemeniz kredi kartıyla yapıldıysa şu bilgilendirmeleri alırsınız:",
+          {
+            "list": [
+              "Siparişiniz Tamamlanmıştır: E-Posta + SMS",
+              "Siparişiniz Kargoya Teslim Edilmiştir: E-Posta + SMS",
+              "Siparişiniz Alınmıştır: E-Posta + SMS",
+              "Siparişiniz Ödeme Beklemektedir: E-Posta + SMS (Ödeme 2 iş günü içinde gerçekleşmez ise)",
+              "Siparişiniz Ödemesi Alınamadığı İçin İptal Edilmiştir: E-Posta + SMS (Ödeme 2 iş günü içinde gerçekleşmez ise)",
+              "Siparişinizin Ödemesi Alınmıştır: E-Posta + SMS"
+            ]
+          }
+        ]
+      },
+      {
+        "q": "Siparişim ile ilgili bilgilendirme mesajlarını almak istemiyorum ne yapabilirim?",
+        "a": [
+          "E-posta ya da SMS ile kampanya ve bilgilendirme mesajları almak istemiyorsanız, Üyelik > Hesabım > Kişisel Bilgilerim sayfasından veri izinlerinizi yönetebilirsiniz.",
+          "Siparişinizle ilgili otomatik gönderilen bilgilendirme mesajları kampanya veya pazarlama içeriği değildir; Veri İşleme ve Kullanma Politikası’na uygun olarak gönderilir."
+        ]
+      },
+      {
+        "q": "Siparişimin hazır olduğunu nasıl öğrenebilirim?",
+        "a": [
+          [
+            "Siparişiniz kargo firmasına teslime hazır olduğunda sipariş onay e-postası ve SMS’i ile bilgilendirilirsiniz. Teslimatın hangi aşamada olduğunu Üyelik > Hesabım > Siparişlerim bölümündeki sipariş detayından ya da ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından görebilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Siparişimin teslimat durumunu nasıl kontrol edebilirim?",
+        "a": [
+          [
+            "Siparişlerinizle ilgili size SMS ve e-posta ile bilgilendirme yapılır. Teslimat durumunu bu mesajlardaki yönergelerle ya da sitemizdeki ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından takip edebilirsiniz."
+          ],
+          [
+            {
+              "text": "Üye girişi",
+              "to": "/giris",
+              "target": null,
+              "bold": false
+            },
+            " yaparak Üyelik > Hesabım > Siparişlerim bölümünden sipariş geçmişinize, sipariş detaylarına, kargo takip bilgilerine ve e-arşiv faturalarınıza da ulaşabilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Teslimat kodu (OTP) nedir?",
+        "a": [
+          "Teslimat kodu (OTP), siparişinizin size güvenli şekilde teslim edilebilmesi için yalnızca size özel oluşturulan tek kullanımlık koddur."
+        ]
+      },
+      {
+        "q": "T.C. kimlik numarası ile teslimat yapılabilir mi?",
+        "a": [
+          "Hayır. T.C. kimlik numarası, imza veya ad-soyad bilgisi teslimat için geçerli değildir. Teslimatlar yalnızca OTP ile yapılır."
+        ]
+      },
+      {
+        "q": "OTP paylaşılmazsa ne olur?",
+        "a": [
+          "OTP paylaşılmazsa kargo teslim edilmez ve gönderi iade sürecine alınabilir."
+        ]
+      },
+      {
+        "q": "Birden fazla siparişim varsa nasıl teslim edilir?",
+        "a": [
+          "Her siparişiniz ayrı kargo olarak gönderilir ve her kargo için ayrı OTP oluşturulur. Tek kodla birden fazla teslimat yapılmaz."
+        ]
+      },
+      {
+        "q": "Hediye gönderimlerinde OTP’yi kim paylaşmalı?",
+        "a": [
+          "Teslimat kodunun ürünü teslim alacak kişiyle paylaşılması müşterinin sorumluluğundadır."
+        ]
+      },
+      {
+        "q": "Kapıya bırakma talimatı verirsem sorumluluk kime ait?",
+        "a": [
+          "“Kapıya bırakılabilir” veya “güvenliğe bırakılabilir” talimatı verildiğinde, teslimattan sonra oluşabilecek kayıp ve benzeri durumlardan müşteri sorumludur."
+        ]
+      },
+      {
+        "q": "Paket hasarlı gelirse ne yapmalıyım?",
+        "a": [
+          "Teslimat sırasında pakette hasar fark ederseniz paketi teslim almayın ya da kargo görevlisiyle birlikte hasar tutanağı tutun. Hasar tutanağı olmadan yapılan başvurular değerlendirilemez."
+        ]
+      }
+    ],
+    "iade-politikasi": [
+      {
+        "q": "Siparişimi iptal etmek istiyorum ne yapabilirim?",
+        "a": [
+          "Siparişinizi iptal etmek istediğiniz için üzgünüz. Siparişten vazgeçtiyseniz müşteri hizmetleri ekibimizi arayarak iptal talebinizi nedeniyle birlikte iletebilirsiniz.",
+          "İptal işlemi müşteri hizmetlerimiz tarafından hızlıca tamamlanır; para iadeniz, ödemeyi yaptığınız yönteme göre kredi kartınıza, banka hesabınıza ya da hediye çeki olarak yapılır.",
+          [
+            "Müşteri hizmetleri ekibimize ulaşmak için ",
+            {
+              "text": "iletişim sayfamızı",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            },
+            " kullanabilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Siparişimdeki bir ürünü iade etmek istiyorum ne yapabilirim?",
+        "a": [
+          "Siparişinizdeki ürünleri iade etmek istediğinizi duyduğumuza üzüldük.",
+          [
+            "Siparişinizdeki ürünleri, ",
+            {
+              "text": "Mesafeli Satış Sözleşmesi",
+              "to": "/sozlesmeler/mesafeli-satis-sozlesmesi",
+              "target": null,
+              "bold": false
+            },
+            "’nin 7. maddesindeki Cayma Hakkı uyarınca sözleşmenin imzalandığı tarihten itibaren 14 gün içinde, herhangi bir neden belirtmeden iade edebilirsiniz."
+          ],
+          "İade için 2 yöntem vardır:",
+          "1- Sitemizde Üyelik > Hesabım > Siparişlerim bölümünden ilgili siparişi bulup iade etmek istediğiniz ürünü ve iade nedeninizi seçin; ürünleri, siparişle gelen e-fatura çıktısını imzalayarak iade adresimize gönderin. Kargo paketinizin ağız kısmında ikinci bir bant bulunur; ürünleri aynı poşetle ya da benzer bir malzemeyle paketleyebilirsiniz. Ayakkabıların kutuları kargoda zarar görmesin diye onları da aynı şekilde paketleyerek kargo firmasına teslim etmenizi rica ederiz.",
+          "2- Paketinizi, iade talebinizle oluşturulan iade koduyla birlikte anlaşmalı kargo firmamıza karşı ödemeli olarak teslim edebilirsiniz. Teslim sırasında herhangi bir ücret ödemezsiniz.",
+          "İade sürecinde DHL eCommerce’e, Üyelik > Hesabım > Siparişlerim bölümünden aldığınız iade kodunu vermeniz gerekir. Kargonuzu teslim ederken ücret ödemezsiniz. Destek için Vans Müşteri Hizmetleri’ne 0850 333 63 87 numarasından ulaşabilirsiniz; kargo süreciyle ilgili ayrıntılar bu sayfadaki diğer sorularda yer alır.",
+          "Alıcı: RND Yazılım Ve E-Ticaret Limited Şirketi İade Deposu",
+          "İade Adresimiz: Emek Mahallesi Çengel Sok No:2 Sancaktepe / İstanbul"
+        ]
+      },
+      {
+        "q": "Siparişimi iade ettim ancak ücret hesabıma yansımadı ne yapmalıyım?",
+        "a": [
+          "İade edilen ürünler depomuza ulaştıktan sonra bazı kontrollerden geçer; ürünlerin yeniden stoğa alınabilmesi için bu temel kontrollerin tamamlanması gerekir.",
+          "Ürün iade kabul bilgilendirmesini aldığınızda iade süreciniz başlar. Para iadesi yaklaşık 2 iş günü içinde, ödemenin yapıldığı yönteme yapılır. Bu süre banka kaynaklı nedenlerle 3-4 iş gününü bulabilir.",
+          "Ödemenizle ilgili bir sorun olduğunu düşünüyorsanız Müşteri Hizmetleri 0850 333 63 87 numarasından ekibimizle iletişime geçebilirsiniz."
+        ]
+      },
+      {
+        "q": "Siparişimi iade ederken bir bedel ödeyecek miyim?",
+        "a": [
+          "Sipariş iadelerinizi ücretsiz yapabilirsiniz.",
+          "İadelerinizi DHL eCommerce’e karşı ödemeli olarak teslim edebilirsiniz; herhangi bir kargo ücreti ödemezsiniz."
+        ]
+      },
+      {
+        "q": "Ürünümü istediğim mağazaya iade edebilir miyim?",
+        "a": [
+          "www.vans.com.tr üzerinden satın aldığınız ürünler yalnızca internet operasyonu tarafından iade alınabilir. Mağazalarımızda bu ürünlerin iadesi kabul edilemez."
+        ]
+      },
+      {
+        "q": "Mağazadan satın aldığım bir ürünü internet sitesi üzerinden iade edebilir miyim?",
+        "a": [
+          "www.vans.com.tr üzerinden satın almadığınız ürünlerin iadesi internet operasyonu tarafından kabul edilemez. Ürünleri satın aldığınız kanalın iade yöntemine başvurmanız gerekir."
+        ]
+      },
+      {
+        "q": "İade ettiğim ürünler ne kadar süre içinde size ulaşır?",
+        "a": [
+          "İade ettiğiniz ürünlerin depomuza ulaşması, gönderimden sonra 2-5 iş günü sürer. Bu süreç maalesef bizim kontrolümüzde değildir.",
+          "İade ürünleriniz depomuza ulaştığında e-posta ve SMS ile bilgilendirilirsiniz."
+        ]
+      },
+      {
+        "q": "Ürün iadesi için koşullar nelerdir?",
+        "a": [
+          "Ürünleri yetkili bir bayiden aldıysanız önce o bayiyle iletişime geçmelisiniz; bu durumda bayinin iade koşulları geçerlidir. Ürünler belirtilen iade süresi içinde teslim edilmelidir. Online satın aldığınız ürünlerde online değişim koşulları geçerlidir.",
+          "Online satın alınan ürünler;",
+          {
+            "list": [
+              "Kullanılmamış ve giyilmemiş olmalı.",
+              "Orijinal paketinde olmalı.",
+              "Orijinal etiketler yerinde olmalı.",
+              "Aksesuarlar tam ve orijinal paketinde olmalı."
+            ]
+          }
+        ]
+      },
+      {
+        "q": "Kargo ücreti için para iadesi alacak mıyım?",
+        "a": [
+          "Siparişinizdeki ürünlerin tamamını iade ettiyseniz kargo ücreti için de para iadesi alırsınız. Siparişin yalnızca bir kısmını iade ettiyseniz kargo ücreti iade edilmez."
+        ]
+      },
+      {
+        "q": "Sipariş iade adresi nedir?",
+        "a": [
+          "Siparişinizdeki ürünleri DHL eCommerce’e karşı ödemeli olarak teslim edebilirsiniz; iade için kargo ücreti ödemezsiniz."
+        ]
+      },
+      {
+        "q": "Siparişimdeki bir ürünü değiştirmek istiyorum ne yapabilirim?",
+        "a": [
+          "Siparişinizdeki bir ürünün beden, renk ya da farklı bir ürünle değişimini istiyorsanız önce müşteri hizmetlerimizle iletişime geçin. Ekibimize hafta içi 09:00 - 18:00 saatleri arasında 0850 333 63 87 numarasından ulaşabilirsiniz.",
+          "Ekibimizin yönlendirmesiyle, değiştirmek istediğiniz ürünlerin iade koşullarına uygunluğunu kontrol edin; ürünleri fatura, iade nedeninizin açık beyanı ve imzanızla birlikte kargoya teslim edilecek şekilde paketleyin.",
+          "Ürünlerinizi Yurtiçi Kargo ile karşı ödemeli olarak iade depomuza gönderebilirsiniz.",
+          "İade Depo Adresimiz: Emek Mahallesi Çengel Sok No:2 Sancaktepe / İstanbul",
+          "Ürünler depomuza ulaştığında ekibimiz tarafından incelenir. İade kurallarına uygunsa ve almak istediğiniz yeni ürün stokta varsa değişim yapılır ve yeni ürün teslimat adresinize gönderilir.",
+          "Arada fiyat farkı oluşursa, yeni ürünün gönderilebilmesi için farkı ödemeniz beklenir. Bu sürede yeni ürünün stoğu tükenirse iade politikası uygulanır ve depomuza gönderdiğiniz ürünün bedeli size iade edilir.",
+          "Değişim süresince stoklar rezerve edilmez; bu nedenle yaşanabilecek stok yetersizliğinden firmamız sorumlu değildir."
+        ]
+      }
+    ],
+    "uyelik-izinler": [
+      {
+        "q": "Üye olmadan alışveriş yapabilir miyim?",
+        "a": [
+          "Vans resmi sitesi www.vans.com.tr üzerinden sipariş oluşturmak için üye olmanız gerekmez. Sitede misafir alışveriş seçeneği bulunur; siparişlerinizi üye girişi yapmadan misafir olarak tamamlayabilirsiniz.",
+          "Misafir olarak verdiğiniz siparişlerde, paylaştığınız e-posta adresine siparişinizin durumuyla ilgili bilgilendirme e-postaları gönderilir.",
+          [
+            "Siparişinizin durumunu sitemizdeki ",
+            {
+              "text": "Vans Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından izleyebilirsiniz."
+          ],
+          "Misafir alışverişin yanında bir üye hesabı oluşturursanız ek avantajlardan da yararlanırsınız. Bu avantajları “Üye olmanın avantajları nelerdir?” başlığında bulabilirsiniz.",
+          "Üyelik formumuzu doldurarak birkaç adımda hızlıca üye olabilir ve üyelik avantajlarından faydalanabilirsiniz.",
+          "Sitemize Facebook hesabınızla da üye olabilirsiniz.",
+          [
+            {
+              "text": "Üyelik için tıklayınız.",
+              "to": "/giris",
+              "target": null,
+              "bold": false
+            }
+          ]
+        ]
+      },
+      {
+        "q": "Üye olmanın avantajları nelerdir?",
+        "a": [
+          "Üye olursanız kampanyalar, indirimler, fırsatlar ve www.vans.com.tr ile ilgili haberlerden öncelikli olarak haberdar olursunuz.",
+          "Üyelik > Hesabım > Kişisel Bilgilerim bölümünden kişisel bilgilerinizi yönetebilir; sizi daha yakından tanıyıp size özel fırsatlar sunabilmemiz için bilgilerinizi paylaşabilirsiniz.",
+          "Üyelik > Hesabım > Siparişlerim bölümünden sipariş geçmişinize, sipariş detaylarına, kargo takip bilgilerine ve e-arşiv faturalarınıza ulaşabilirsiniz. Siparişinizi verdikten sonraki ilk 15 dakika içinde gerekçe belirtmeden iptal edebilir ve ödemenizin iadesini kısa sürede alabilirsiniz. Teslim aldığınız siparişteki ürünler için iade taleplerinizi de yine Siparişlerim bölümünden başlatabilirsiniz.",
+          "Üyelik > Hesabım > Hediye Kuponlarım bölümünden hesabınıza tanımlanan hediye çeklerini takip edebilirsiniz.",
+          "Üyelik > Hesabım > Adreslerim bölümünden siparişlerinizde kullanmak üzere adres kaydedebilir, kayıtlı adreslerinizi düzenleyebilirsiniz."
+        ]
+      },
+      {
+        "q": "Üyelik bilgilerimi hatırlamıyorum ne yapabilirim?",
+        "a": [
+          "www.vans.com.tr hesabınıza giriş yapamıyor ve üyelikte kullandığınız e-posta adresini hatırlamıyorsanız bizimle iletişime geçebilirsiniz.",
+          [
+            {
+              "text": "İletişim için tıklayınız.",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            }
+          ]
+        ]
+      },
+      {
+        "q": "Şifremi hatırlamıyorum ne yapabilirim?",
+        "a": [
+          [
+            "Şifrenizi hatırlamıyor ancak sitemizde kayıtlı e-posta adresinizi biliyorsanız ",
+            {
+              "text": "Şifre hatırlatma",
+              "to": "/sifremi-unuttum",
+              "target": null,
+              "bold": false
+            },
+            " adımından şifrenizi sıfırlayabilirsiniz."
+          ],
+          "Kayıtlı e-posta adresinizi hatırlamıyorsanız bizimle iletişime geçebilirsiniz.",
+          [
+            {
+              "text": "İletişim için tıklayınız.",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            }
+          ]
+        ]
+      },
+      {
+        "q": "Üye olmadan alışveriş yaptım sipariş bilgilerime nasıl ulaşabilirim?",
+        "a": [
+          "Sitemizde siparişlerinizi Misafir Üyelik seçeneğiyle de oluşturabilirsiniz.",
+          "Misafir olarak verdiğiniz siparişlerde, paylaştığınız e-posta adresine siparişinizin durumuyla ilgili bilgilendirme e-postaları gönderilir.",
+          [
+            "Siparişinizin durumunu sitemizdeki ",
+            {
+              "text": "Misafir Üyelik Sipariş Takip",
+              "to": "/siparis-takibi",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından izleyebilirsiniz."
+          ]
+        ]
+      },
+      {
+        "q": "Üye olmak için kullandığım e-posta adresimi daha sonra değiştirebilir miyim?",
+        "a": [
+          "Üyelikte kullandığınız e-posta adresiyle size özel bir hesap oluşturulur. Adresinizi değiştirmek istediğinizde, kullanmak istediğiniz yeni e-posta adresiyle sitemizde kayıtlı başka bir hesap bulunmamalıdır; aksi halde iki hesap birleştirilemez.",
+          [
+            "Bu konuda destek almak için ",
+            {
+              "text": "müşteri hizmetlerimizle",
+              "to": "/bilgi/iletisim",
+              "target": null,
+              "bold": false
+            },
+            " iletişime geçebilirsiniz."
+          ],
+          "Üyeliğinizi iptal etmek isterseniz Hesabım > Üyelik Bilgilerim > Üyeliğimi İptal Et sayfasından işlemi tamamlayabilirsiniz."
+        ]
+      },
+      {
+        "q": "Üye olurken verdiğim şifreyi değiştirebilir miyim?",
+        "a": [
+          "Üyelik sırasında oluşturduğunuz şifreyi dilediğiniz zaman Üyelik > Hesabım > Kişisel Bilgilerim sayfasından değiştirebilirsiniz.",
+          "Yaptığınız değişiklikler hakkında e-posta ile bilgilendirilirsiniz."
+        ]
+      },
+      {
+        "q": "Üye olurken paylaştığım bilgilerim hangi amaçla kullanılacak?",
+        "a": [
+          "Kişisel verilerinizin korunması konusundaki hassasiyetinizi paylaşıyoruz. Verilerinizi 6698 sayılı Kişisel Verilerin Korunması Kanunu’nda (“Kanun”) öngörülen usul ve esaslara, hukuka ve dürüstlük kurallarına uygun olarak saklıyoruz.",
+          "Kişisel verilerinizin saklanmasıyla ilgili ayrıntılı bilgiye aşağıdaki metinden ulaşabilirsiniz.",
+          [
+            {
+              "text": "Marka Kişisel Verilerin Korunması Kanunu / Aydınlatma Metni",
+              "to": "/sozlesmeler/kvkk-aydinlatma-metni",
+              "target": null,
+              "bold": false
+            }
+          ]
+        ]
+      },
+      {
+        "q": "Üye olurken paylaştığım bilgilerimi daha sonra değiştirebilir miyim?",
+        "a": [
+          "Üyelik sırasında paylaştığınız bilgileri dilediğiniz zaman Üyelik > Hesabım > Kişisel Bilgilerim sayfasından değiştirebilirsiniz.",
+          "Yaptığınız değişiklikler hakkında e-posta ile bilgilendirilirsiniz."
+        ]
+      },
+      {
+        "q": "Pazarlama E-Posta ve SMS bildirimleri almak istemiyorum, ne yapabilirim?",
+        "a": [
+          "Üyelik sırasında verdiğiniz izinleri dilediğiniz zaman Üyelik > Hesabım > Kişisel Bilgilerim sayfasından değiştirebilirsiniz.",
+          "Pazarlama izinleri sayesinde sizi daha iyi tanıyabilir, size özel kampanya ve duyurulardan haberdar edebiliriz. Verileriniz açık rızanız olmadan üçüncü kişi ya da kurumlarla paylaşılmaz.",
+          "Kişisel verilerinizi 6698 sayılı Kişisel Verilerin Korunması Kanunu’nda (“Kanun”) öngörülen usul ve esaslara, hukuka ve dürüstlük kurallarına uygun olarak saklıyoruz.",
+          [
+            {
+              "text": "Marka Kişisel Verilerin Korunması Kanunu / Aydınlatma Metni",
+              "to": "/sozlesmeler/kvkk-aydinlatma-metni",
+              "target": null,
+              "bold": false
+            }
+          ]
+        ]
+      },
+      {
+        "q": "Browser Push bildirimlerini nasıl yönetebilirim?",
+        "a": [
+          "Sitemiz üzerinden verdiğiniz tarayıcı bildirimi (“Push Notification”) izinlerini, kullandığınız tarayıcının Ayarlar bölümünden yönetebilirsiniz."
+        ]
+      }
+    ],
+    "hediye-cekleri": [
+      {
+        "q": "Hediye çeklerime nasıl ulaşabilirim?",
+        "a": [
+          [
+            "Sitemizde bir üyelik kaydınız varsa önce ",
+            {
+              "text": "Üye Girişi",
+              "to": "/giris",
+              "target": null,
+              "bold": false
+            },
+            " sayfasından kullanıcı bilgilerinizle giriş yapmanız gerekir."
+          ],
+          [
+            "Üyelik bilgilerinizi hatırlamıyorsanız ",
+            {
+              "text": "Şifre Hatırlatma",
+              "to": "/sifremi-unuttum",
+              "target": null,
+              "bold": false
+            },
+            " bağlantısını kullanabilirsiniz."
+          ],
+          "Hesabınıza tanımlanan hediye çeklerini Üyelik > Hesabım > Hediye Kuponlarım bölümünden takip edebilirsiniz."
+        ]
+      }
+    ]
+  },
+  "contactCards": [
+    {
+      "icon": "question",
+      "title": "Sık Sorulan Sorular",
+      "text": "Bir sorunuz mu var? Sorularınızın yanıtlarını bulmak için SSS bölümümüzü keşfedin.",
+      "slug": "sss"
+    },
+    {
+      "icon": "mail",
+      "title": "E-posta",
+      "text": "Şu anda sohbet edemiyor musunuz? Bize mesaj göndermek için buraya tıklayın, en kısa sürede size geri döneceğiz.",
+      "slug": "sss-iletisim"
+    },
+    {
+      "icon": "phone",
+      "title": "Telefon",
+      "text": "Müşteri Hizmetleri - 0850 333 63 87 Hafta içi 09:00-18:00"
+    }
+  ],
+  "guideSections": [
+    {
+      "title": "Mal ve Hizmetin Seçilmesi (Sepete Ekleme)",
+      "paras": [
+        [
+          {
+            "text": "Vans.com.tr",
+            "to": null,
+            "target": null,
+            "bold": true
+          },
+          "’de istediğiniz ürüne ulaşmak için anahtar kelimelerle arama yapabilir ya da ana kategoriden ilgili alt kategoriye ilerleyerek ürün seçeneklerine göz atabilirsiniz. Ürün sayfasındaki \"Sepete Ekle\" düğmesine basarak seçtiğiniz ürünü alışveriş sepetinize ekleyebilirsiniz."
+        ]
+      ]
+    },
+    {
+      "title": "Ödeme Bilgilerinin Girilmesi (Satın Alma)",
+      "paras": [
+        "Ödeme aşamasına geçmeden önce sipariş özeti gösterilir. Ödemeye geçmek için sepetinizde satın alacağınız ürünleri seçip \"Satın Al\" düğmesine basın. Hesabınız varsa giriş yapın ya da üye olmadan devam edin. Siparişinizin ve faturanızın gönderileceği adresi girin. Ödemenizi Vans.com.tr üzerinden kredi kartı/banka kartı ile yapabilirsiniz.",
+        "Siparişinizi tamamlamadan önce geri al düğmesiyle bir önceki sayfaya dönüp girdiğiniz bilgilerde düzeltme yapabilirsiniz. \"Siparişi Tamamla\" düğmesine basarak siparişinizi tamamlayabilirsiniz. Satın alma tamamlandığında size bir ödeme onay e-postası gönderilir."
+      ]
+    },
+    {
+      "title": "Teslimat Bilgileri",
+      "paras": [
+        [
+          "Ödeme alındıktan sonra ürün tedarik süresi içinde teslim edilir. Siparişinizi \"",
+          {
+            "text": "Hesabım",
+            "to": "/giris",
+            "target": null,
+            "bold": true
+          },
+          "\" sayfasından ya da hesabınıza giriş yapmadan \"",
+          {
+            "text": "Siparişimi Takip Et",
+            "to": "/siparis-takibi",
+            "target": null,
+            "bold": true
+          },
+          "\" sekmesinden takip edebilirsiniz. Ürününüz kargo firmasına teslim edildikten sonra kargo şirketinin internet sitesinden de siparişinizi izleyebilirsiniz."
+        ]
+      ]
+    },
+    {
+      "title": "Sözleşmelerin Saklanması",
+      "paras": [
+        "Satın aldığınız ürün ya da hizmetle ilgili aramızda çevrimiçi olarak kurulan sözleşme, sipariş onay e-postasıyla birlikte size iletilir. Bu belgeler ayrıca Vans.com.tr kayıtlarında 10 yıl süreyle saklanır."
+      ]
+    },
+    {
+      "title": "Sipariş Takibi ve İade",
+      "paras": [
+        [
+          "Siparişinizi verdikten sonraki 30 dakika içinde iptal edebilirsiniz. \"",
+          {
+            "text": "Hesabım",
+            "to": "/giris",
+            "target": null,
+            "bold": false
+          },
+          "\" sayfanızdan sipariş durumunu takip edebilir, hesabınıza giriş yapmadan da \"",
+          {
+            "text": "Siparişimi Takip Et / İade Oluştur",
+            "to": "/siparis-takibi",
+            "target": null,
+            "bold": false
+          },
+          "\" sekmesinden iade talebi oluşturabilirsiniz."
+        ]
+      ]
+    },
+    {
+      "title": "Alternatif Uyuşmazlık Çözüm Mekanizmaları",
+      "paras": [
+        [
+          "Vans.com.tr süreçleriyle ilgili bir sorunuz ya da talebiniz olursa ",
+          {
+            "text": "iletişim sayfamız",
+            "to": "/bilgi/iletisim",
+            "target": null,
+            "bold": false
+          },
+          " üzerinden bizimle iletişime geçebilirsiniz."
+        ]
+      ]
+    },
+    {
+      "title": "Gizlilik Kuralları",
+      "paras": [
+        [
+          "Aydınlatma Metnimiz, Vans.com.tr ana sayfasında footer’daki \"Destek\" başlığı altında, ",
+          {
+            "text": "KVKK Aydınlatma Metni",
+            "to": "/sozlesmeler/kvkk-aydinlatma-metni",
+            "target": null,
+            "bold": false
+          },
+          " sayfasında yer alır."
+        ]
+      ]
+    }
+  ]
+}
