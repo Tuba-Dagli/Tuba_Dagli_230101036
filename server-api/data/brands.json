@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "old-skool",
+    "name": "Old Skool",
+    "tagline": "Yan şeridiyle tanınan klasik",
+    "description": "Old Skool serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kpop-demon-hunters/04-cocuk-old-skool-v.jpg",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "sk8-hi",
+    "name": "Sk8-Hi",
+    "tagline": "Bilekli klasik",
+    "description": "Sk8-Hi serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kisa-hazir/01-sk8-hi-gore-tex-insulated-siyah-gri.avif",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "authentic",
+    "name": "Authentic",
+    "tagline": "İlk Vans modeli",
+    "description": "Authentic serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kpop-demon-hunters/01-cocuk-authentic-hi-2-0-zip.jpg",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "slip-on",
+    "name": "Slip-On",
+    "tagline": "Bağcıksız klasik",
+    "description": "Slip-On serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kpop-demon-hunters/03-cocuk-classic-slip-on-turkuaz.jpg",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "era",
+    "name": "Era",
+    "tagline": "Dolgulu yakalı kaykay klasiği",
+    "description": "Era serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/era-wafflecup/01-skate-era-mavi-kirmizi.avif",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "knu-skool",
+    "name": "Knu Skool",
+    "tagline": "Kalın dilli, dolgun silüet",
+    "description": "Knu Skool serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/vansza/03-lx-knu-skool-mule.avif",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "half-cab",
+    "name": "Half Cab",
+    "tagline": "Yarım bilekli kaykay modeli",
+    "description": "Half Cab serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kaykay/best-sellers/07-skate-half-cab-siyah-beyaz.avif",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "mte",
+    "name": "MTE",
+    "tagline": "Her mevsim, her zemin",
+    "description": "MTE serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/kisa-hazir/07-crosspath-xc-gore-tex-mte-yesil.avif",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "rowan",
+    "name": "Rowan",
+    "tagline": "Kaykay için tasarlandı",
+    "description": "Rowan serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/rowan/01-cocuk-skate-kids-rowan-siyah-beyaz.jpg",
+    "accent": "#1b1b1b"
+  },
+  {
+    "slug": "vans",
+    "name": "Vans",
+    "tagline": "Giyim, aksesuar ve diğer modeller",
+    "description": "Vans serisindeki ayakkabı, giyim ve aksesuarlar.",
+    "heroImage": "/images/cocuk-giyim-aksesuar/giyim/04-cocuk-hillgate-puffer-ceket-siyah.avif",
+    "accent": "#1b1b1b"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "kadin",
+    "name": "Kadın",
+    "parentSlug": null,
+    "gender": "kadin",
+    "description": "Kadın ayakkabı, giyim ve aksesuarları.",
+    "image": "/images/kategori-kadin-yilbasi.avif",
+    "order": 1
+  },
+  {
+    "slug": "kadin-ayakkabi",
+    "name": "Kadın Ayakkabı",
+    "parentSlug": "kadin",
+    "gender": "kadin",
+    "description": "Kadın ayakkabı ürünleri.",
+    "image": "/images/kisa-hazir/01-sk8-hi-gore-tex-insulated-siyah-gri.avif",
+    "order": 2
+  },
+  {
+    "slug": "kadin-giyim",
+    "name": "Kadın Giyim",
+    "parentSlug": "kadin",
+    "gender": "kadin",
+    "description": "Kadın giyim ürünleri.",
+    "image": "/images/vansza/04-vansza-denim-hunting-ceket.jpg",
+    "order": 3
+  },
+  {
+    "slug": "kadin-aksesuar",
+    "name": "Kadın Aksesuar",
+    "parentSlug": "kadin",
+    "gender": "kadin",
+    "description": "Kadın aksesuar ürünleri.",
+    "image": "/images/vansza/02-vansza-crew-corap.jpg",
+    "order": 4
+  },
+  {
+    "slug": "erkek",
+    "name": "Erkek",
+    "parentSlug": null,
+    "gender": "erkek",
+    "description": "Erkek ayakkabı, giyim ve aksesuarları.",
+    "image": "/images/kategori-erkek-yilbasi.avif",
+    "order": 5
+  },
+  {
+    "slug": "erkek-ayakkabi",
+    "name": "Erkek Ayakkabı",
+    "parentSlug": "erkek",
+    "gender": "erkek",
+    "description": "Erkek ayakkabı ürünleri.",
+    "image": "/images/kisa-hazir/01-sk8-hi-gore-tex-insulated-siyah-gri.avif",
+    "order": 6
+  },
+  {
+    "slug": "erkek-giyim",
+    "name": "Erkek Giyim",
+    "parentSlug": "erkek",
+    "gender": "erkek",
+    "description": "Erkek giyim ürünleri.",
+    "image": "/images/vansza/04-vansza-denim-hunting-ceket.jpg",
+    "order": 7
+  },
+  {
+    "slug": "erkek-aksesuar",
+    "name": "Erkek Aksesuar",
+    "parentSlug": "erkek",
+    "gender": "erkek",
+    "description": "Erkek aksesuar ürünleri.",
+    "image": "/images/vansza/02-vansza-crew-corap.jpg",
+    "order": 8
+  },
+  {
+    "slug": "cocuk",
+    "name": "Çocuk",
+    "parentSlug": null,
+    "gender": "cocuk",
+    "description": "Çocuk ayakkabı, giyim ve aksesuarları.",
+    "image": "/images/kategori-cocuk-yilbasi.avif",
+    "order": 9
+  },
+  {
+    "slug": "cocuk-ayakkabi",
+    "name": "Çocuk Ayakkabı",
+    "parentSlug": "cocuk",
+    "gender": "cocuk",
+    "description": "Çocuk ayakkabı ürünleri.",
+    "image": "/images/kpop-demon-hunters/01-cocuk-authentic-hi-2-0-zip.jpg",
+    "order": 10
+  },
+  {
+    "slug": "cocuk-giyim",
+    "name": "Çocuk Giyim",
+    "parentSlug": "cocuk",
+    "gender": "cocuk",
+    "description": "Çocuk giyim ürünleri.",
+    "image": "/images/cocuk-giyim-aksesuar/giyim/04-cocuk-hillgate-puffer-ceket-siyah.avif",
+    "order": 11
+  },
+  {
+    "slug": "cocuk-aksesuar",
+    "name": "Çocuk Aksesuar",
+    "parentSlug": "cocuk",
+    "gender": "cocuk",
+    "description": "Çocuk aksesuar ürünleri.",
+    "image": "/images/cocuk-giyim-aksesuar/sapka/03-cocuk-stretch-logo-tall-bere-mavi.avif",
+    "order": 12
+  }
+]
