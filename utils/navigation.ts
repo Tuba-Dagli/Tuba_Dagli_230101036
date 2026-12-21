@@ -26,8 +26,8 @@ export const SPORT_LINKS: NavLink[] = [
   { label: 'Sörf', to: '/spor/sorf' }
 ]
 
-// Menü sekmeleri ilk ödevin çekmece menüsüyle aynıdır (Öne Çıkanlar, Kadın, Erkek, Çocuk);
-// bağlantılar ilk ödevden aktarılan liste sayfalarını (/koleksiyon/…) ve spor sayfalarını açar.
+// Menü sekmeleri orijinal sitenin çekmece menüsüyle aynıdır (Öne Çıkanlar, Kadın, Erkek, Çocuk);
+// bağlantılar veri dosyalarından aktarılan liste sayfalarını (/koleksiyon/…) ve spor sayfalarını açar.
 export const MENU_TABS: MenuTab[] = [
   {
     key: 'one-cikanlar',
@@ -207,7 +207,7 @@ export const MENU_TABS: MenuTab[] = [
   }
 ]
 
-// Menünün altındaki bağlantılar (ilk ödevdeki sırayla); "Üyelik" giriş yapılmamışsa giriş sayfasını açar
+// Menünün altındaki bağlantılar; "Üyelik" giriş yapılmamışsa giriş sayfasını açar
 export const MENU_FOOTER_LINKS: NavLink[] = [
   { label: 'Üyelik', to: '/hesabim' },
   { label: 'Sipariş Takibi', to: '/siparis-takibi' },
