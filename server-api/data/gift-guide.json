@@ -1,0 +1,1269 @@
+{
+  "hero": {
+    "video": "https://cdn-vans.sm.mncdn.com/content/images/VideoHP_16-9_w1920.mp4",
+    "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/VideoHP_16-9_w1080.mp4",
+    "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/VideoHP_9-16_w1080.mp4",
+    "fallback": "/videos/hero/yilbasi-hediye-rehberi.mp4"
+  },
+  "intro": {
+    "left": {
+      "image": "/images/hediye-rehberi/intro-sol.avif",
+      "alt": "Ailemiz"
+    },
+    "right": {
+      "image": "/images/hediye-rehberi/intro-sag.avif",
+      "alt": "Hediye paketi açan aile üyesi"
+    },
+    "paragraphs": [
+      "Her şeye burnunu sokan, sınır nedir bilmeyen teyze. Telefondan başını kaldırmayan küçük kuzen. Kız kardeşinin Soundcloud’da rap yapan sevgilisi.",
+      "Ve hepsi yemeğe geliyor.",
+      "Endişelenme, onlara özel hazırladığımız hediye rehberiyle yanındayız."
+    ]
+  },
+  "meet": {
+    "image": "/images/hediye-rehberi/tanis.avif",
+    "imageMobile": "/images/hediye-rehberi/tanis.avif",
+    "alt": "Aile fotoğrafı"
+  },
+  "families": [
+    {
+      "id": "aile-1",
+      "side": "left",
+      "title": "Asi kuzen ve yerinde durmayan iki küçük kardeşi",
+      "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc50484004fcf3728f2305_0.jpeg",
+      "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc504a4004fcf3728f230d_0.jpeg",
+      "cards": [
+        {
+          "n": 1,
+          "title": "Asi kuzen",
+          "size": "tall",
+          "to": "/hediye-rehberi/asi-kuzen",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_3_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_3_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card1_mob_w1080.mp4"
+        },
+        {
+          "n": 2,
+          "title": "Enerji bombası",
+          "size": "short",
+          "to": "/hediye-rehberi/enerji-bombasi",
+          "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc504b4004fcf3728f2315_0.jpeg",
+          "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc504d4004fcf3728f2325_0.jpeg",
+          "video": null,
+          "videoTablet": null,
+          "videoMobile": null
+        },
+        {
+          "n": 3,
+          "title": "Minik diktatör",
+          "size": "tall",
+          "to": "/hediye-rehberi/minik-diktator",
+          "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc505d4004fcf3728f570e_0.png",
+          "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc50614004fcf3728f571e_0.jpeg",
+          "video": null,
+          "videoTablet": null,
+          "videoMobile": null
+        }
+      ]
+    },
+    {
+      "id": "aile-2",
+      "side": "right",
+      "title": "Şakamatik baba, havalı anne ve çocukları",
+      "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc50f34004fcf3728f5766_0.jpeg",
+      "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc50e14004fcf3728f5759_0.jpeg",
+      "cards": [
+        {
+          "n": 4,
+          "title": "Gönüllerin prensesi",
+          "size": "short",
+          "to": "/hediye-rehberi/gonullerin-prensesi",
+          "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc50624004fcf3728f5726_0.png",
+          "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc506b4004fcf3728f5736_0.png",
+          "video": null,
+          "videoTablet": null,
+          "videoMobile": null
+        },
+        {
+          "n": 5,
+          "title": "Şakamatik baba",
+          "size": "tall",
+          "to": "/hediye-rehberi/sakamatik-baba",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_4_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_4_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card5_mob_w1080.mp4"
+        },
+        {
+          "n": 6,
+          "title": "Havalı anne",
+          "size": "short",
+          "to": "/hediye-rehberi/havali-anne",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_9_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_9_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card6_mob_w1080.mp4"
+        },
+        {
+          "n": 7,
+          "title": "Haylaz maymun",
+          "size": "tall",
+          "to": "/hediye-rehberi/haylaz-maymun",
+          "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc50864004fcf3728f573e_0.png",
+          "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc508c4004fcf3728f574e_0.jpeg",
+          "video": null,
+          "videoTablet": null,
+          "videoMobile": null
+        }
+      ]
+    },
+    {
+      "id": "aile-3",
+      "side": "left",
+      "title": "Birbirinden nefret eden kardeşler",
+      "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc50f64004fcf3728f576e_0.jpeg",
+      "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc50f94004fcf3728f5776_0.jpeg",
+      "cards": [
+        {
+          "n": 8,
+          "title": "Kaykaycı çocuk",
+          "size": "short",
+          "to": "/hediye-rehberi/kaykayci-cocuk",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_10_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_10_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card8_mob_w1080.mp4"
+        },
+        {
+          "n": 9,
+          "title": "Fazla havalı kız kardeş",
+          "size": "tall",
+          "to": "/hediye-rehberi/fazla-havali-kiz-kardes",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_5_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/Sequence_03_5_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card9_mob_w1080.mp4"
+        }
+      ]
+    },
+    {
+      "id": "aile-4",
+      "side": "right",
+      "title": "Havalı kız arkadaş, toksik sevgilisi ve peşlerine takılan misafirleri",
+      "image": "https://cdn-vans.sm.mncdn.com/content/images/6afc51024004fcf3728f577e_0.jpeg",
+      "imageMobile": "https://cdn-vans.sm.mncdn.com/content/images/6afc51034004fcf3728f5786_0.jpeg",
+      "cards": [
+        {
+          "n": 10,
+          "title": "Toksik sevgili",
+          "size": "short",
+          "to": "/hediye-rehberi/toksik-erkek-arkadas",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_11_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_11_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card10_mob_w1080.mp4"
+        },
+        {
+          "n": 11,
+          "title": "Hayallerdeki kız arkadaş",
+          "size": "tall",
+          "to": "/hediye-rehberi/hayalindeki-kiz-arkadas",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_03_5_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_03_5_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card11_mob_w1080.mp4"
+        },
+        {
+          "n": 12,
+          "title": "Nereden çıktığı belirsiz misafir",
+          "size": "short",
+          "to": "/hediye-rehberi/nereden-ciktigi-belirsiz-misafir",
+          "image": null,
+          "imageMobile": null,
+          "video": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_12_w1920.mp4",
+          "videoTablet": "https://cdn-vans.sm.mncdn.com/content/images/update_Sequence_02_12_w1080.mp4",
+          "videoMobile": "https://cdn-vans.sm.mncdn.com/content/images/261106_card12_mob_w1080.mp4"
+        }
+      ]
+    }
+  ],
+  "discover": [
+    {
+      "question": "Bu sezonun en doğru hediyesini bul",
+      "answer": [
+        {
+          "text": "Hem kişiye özel hem de sıradanlıktan uzak bir hediye mi arıyorsun? Hediye rehberimizde her zevke, her bütçeye ve herkese uygun Vans ayakkabılar, kıyafetler ve aksesuarlar seni bekliyor. Alacağın kişi ister kaykaycı, ister müzik tutkunu, ister klasiklerin hayranı olsun, ona göre bir Vans mutlaka var. Her parça markanın köklü mirasını taşır ve günlük kullanıma uygundur. Böylece hem tarz sahibi hem de işlevsel bir hediye seçmiş olursun. İşe ",
+          "to": null
+        },
+        {
+          "text": "Old Skool",
+          "to": "/koleksiyon/old-skool"
+        },
+        {
+          "text": "’un klasik tasarımıyla başla.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Her tarza uygun bir hediye",
+      "answer": [
+        {
+          "text": "Kimileri ikonik bir görünümü severken kimileri ise biraz daha karakterli bir dokunuşu tercih eder. Zamansız kanvas ayakkabılardan gardıropta hemen dikkatleri üzerine çekecek eğlenceli grafik tasarımlı parçalara kadar bu rehberde ikisine de yer var. Ayakkabı her zaman özenli bir hediyedir. Kapüşonlu üstler, tişörtler ve katmanlık parçalardan oluşan giyim koleksiyonumuz da seçmesi ve giymesi kolay seçenekler sunar. Beden konusunda emin değilsen ",
+          "to": null
+        },
+        {
+          "text": "hediye kartı",
+          "to": "/bilgi/hediye-cekleri"
+        },
+        {
+          "text": " ya da aksesuarlar güvenli bir seçenek olabilir.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Bütün aile için hediyeler",
+      "answer": [
+        {
+          "text": "Vans’te evdeki herkese uygun bir hediye var. Gençler, kaykay kültüründen ilham alan ayakkabılara ve kapüşonlu üstlere ilk gördükleri anda bayılacaklar. Sevgilin ve arkadaşların için kadın ve erkek koleksiyonlarımızda her gün rahatlıkla giyilebilecek parçalar bulabilirsin. Ailenin küçük üyeleri, Vans tarzını daha küçük boyutlara taşıyan ",
+          "to": null
+        },
+        {
+          "text": "çocuk koleksiyonuna",
+          "to": "/koleksiyon/cocuk"
+        },
+        {
+          "text": " bayılacak. Yaşa, tarza ve özel güne göre seçenekleri filtreleyerek aradığın hediyeyi kolayca bulmak için bu rehberden yararlan. Tekrar tekrar giymek isteyecekleri ürünlerden birini hediye olarak seç.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Hediye rehberine şimdi göz at",
+      "answer": [
+        {
+          "text": "Doğru hediyeyi bulmaya hazır mısın? Hediye rehberimiz tarza, kişiye ve bütçeye göre alışveriş yapmayı kolaylaştırıyor. İşini garantiye almak istiyorsan klasiklerden birini, dikkat çekmeyi seven biri içinse daha iddialı bir parça seç. Hediyeni tamamlamak için yanına uyumlu bir ",
+          "to": null
+        },
+        {
+          "text": "aksesuar",
+          "to": "/koleksiyon/aksesuarlar"
+        },
+        {
+          "text": " ekle ve hediyenin severek giyileceğinden ve çok beğenileceğinden emin olarak paketle. Tüm koleksiyonu şimdi keşfet, listendeki herkese özel bir hediye bul.",
+          "to": null
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bu yılbaşında ayakkabı ve giyimde hangi hediyeler trend?",
+      "answer": [
+        {
+          "text": "2026’nın en iyi hediye fikirleri, günlük konforla ikonik sokak tarzını bir araya getiriyor. Ayakkabıda zahmetsizce tarz bir görünüm ve çok yönlü bir kullanım sunan slip-on modellerimiz ve kalın tabanlı platform ayakkabılarımız çok ilgi görüyor. Herkesin beğenisini kazanacak, trend bir hediye arıyorsan Vans’in imzası niteliğindeki Checkerboard modellerimize ve ",
+          "to": null
+        },
+        {
+          "text": "Classic Vans ayakkabılarımıza",
+          "to": "/koleksiyon/core-classics"
+        },
+        {
+          "text": " göz at. Gün boyu konfor sunan bu zamansız modeller listendeki herkes için kusursuz bir hediye seçeneği olacaktır.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Her şeyi olan birine anlamlı bir hediye nasıl seçilir?",
+      "answer": [
+        {
+          "text": "Her şeyi olan birine hediye alırken her gün kullandığı temel parçalara seviye atlatacak bir şey düşün. Bir kez kullanılıp kenara kaldırılacak ilginç bir hediye yerine çok yönlü bir çift ",
+          "to": null
+        },
+        {
+          "text": "ayakkabı",
+          "to": "/koleksiyon/core-classics"
+        },
+        {
+          "text": ", sıcacık tutan bir ",
+          "to": null
+        },
+        {
+          "text": "kapüşonlu üst",
+          "to": "/koleksiyon/erkek-hoodie-sweatshirt"
+        },
+        {
+          "text": " ya da dayanıklı bir ",
+          "to": null
+        },
+        {
+          "text": "sırt çantası",
+          "to": "/koleksiyon/erkek-canta-sirt-cantasi"
+        },
+        {
+          "text": " gibi her gün kullandığı bir ürünün üst segment bir versiyonunu tercih edebilirsin. Vans’in imza niteliğindeki tarzını uzun ömürlü yapısıyla birleştiren hem işlevsel hem de gerçekten değer görecek bir hediye.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "2000 TL altında olup lüks duran en iyi hediyeler hangileri?",
+      "answer": [
+        {
+          "text": "Kaliteli bir hediye için servet harcamana gerek yok. Bütçe dostu en iyi hediyelerden bazıları kalın dokulu pamuklu ",
+          "to": null
+        },
+        {
+          "text": "tişörtler",
+          "to": "/koleksiyon/kadin-tshirt-ust-giyim"
+        },
+        {
+          "text": ", tarz sahibi fitilli ",
+          "to": null
+        },
+        {
+          "text": "bereler",
+          "to": "/koleksiyon/kadin-sapka-bere"
+        },
+        {
+          "text": " ve dayanıklı çapraz ",
+          "to": null
+        },
+        {
+          "text": "çantalar",
+          "to": "/koleksiyon/kadin-canta-sirt-cantasi"
+        },
+        {
+          "text": " gibi günlük kullanıma yönelik ama özel hissettiren ürünlerdir ve üstelik hepsi 2000 TL altında hediyelerdir. Kıyafet ve aksesuarlarımız da ayakkabılarımızdaki detay özeni ve ikonik tarzla üretilir. Böylece yüksek fiyat etiketleri olmadan özel hissettiren yüksek kaliteli hediye seçenekleri ortaya çıkar.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Sürdürülebilir ve çevre dostu giyim hediyeleri nasıl bulunur?",
+      "answer": [
+        {
+          "text": "Çevresel ayak izini azaltmaya öncelik veren markalara yönelirsen sürdürülebilir bir hediye bulmak çok daha kolay olacaktır. Organik pamuk, geri dönüştürülmüş kumaş ya da doğal kauçuktan üretilen sürdürülebilir moda hediyelerimizi keşfet. ",
+          "to": null
+        },
+        {
+          "text": "VR3 koleksiyonumuz",
+          "to": "/surdurulebilirlik"
+        },
+        {
+          "text": ", yenilenebilir ve geri dönüştürülmüş materyaller kullanılarak klasik Vans modellerinin doğaya olan etkisini azaltıyor. Hem senin hem de hediye ettiğin kişinin gönül rahatlığıyla kullanabileceği çevre dostu bir hediye.",
+          "to": null
+        }
+      ]
+    },
+    {
+      "question": "Kıyafet gibi hediyeler mi yoksa deneyim hediyeleri mi? Artıları ve eksileri neler?",
+      "answer": [
+        {
+          "text": "Deneyimler unutulmaz anılar ortaya çıkarsa da kaliteli bir kıyafet ya da ",
+          "to": null
+        },
+        {
+          "text": "klasik bir ayakkabı",
+          "to": "/koleksiyon/core-classics"
+        },
+        {
+          "text": " daha uzun süreli bir kullanım sunar. Özenle seçilmiş bir çift ayakkabı ya da yumuşacık bir polar, daha ilk andan insanları mutlu eder ve yıl boyu giyilir. Üstelik kolay iade imkânı sayesinde hediye ettiğin kişi isterse zahmetsizce başka bir ürünle değiştirebilir.",
+          "to": null
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "slug": "asi-kuzen",
+      "n": 1,
+      "title": "Asi kuzen",
+      "text": "Yılbaşı partisine yetişmek için Mars’tan son dakika iniş yaptı. Sanat okulu mezunu, girişimci, profesyonel hayalperest. Beş yıllık planı geçtik beş günlük planı bile yok. Şu sıralar sana sonra her şeyi anlatacağı bir dönemden geçiyor. Ailenin aykırı üyesi ama bir yandan da herkesin gözdesi sanki. Aile grubunda ne konuşulduğundan hiçbir zaman haberi olmaz.",
+      "image": "/images/hediye-rehberi/asi-kuzen.avif",
+      "hotspots": [
+        {
+          "x": 46.1,
+          "y": 31.6,
+          "productId": "ku-lawson-vintage-indigo-gomlek-bleach-indigo"
+        },
+        {
+          "x": 38.2,
+          "y": 61.3,
+          "productId": "ke-authentic-chino-etek-incense"
+        },
+        {
+          "x": 40.6,
+          "y": 95.5,
+          "productId": "ko-authentic-hi-2-0-ayakkabi-black-incense"
+        }
+      ],
+      "shelfTitle": "Kadınlar için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "gs-determined-kemer-vn000qcnemp1",
+        "km-mte-aubrey-primaloft-puffer-ceket-siyah",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-dreams-spill-tisort-vn000wssfs81",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "gs-clare-baby-tisort-vn000tbsizq1",
+        "gs-salton-crew-tisort-vn000w17h901",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-cameron-tisort-vn0010epgrr1",
+        "gs-cameron-tisort-vn0010eph8h1",
+        "gs-halter-yaka-tisort-vn000xfegrv1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-lilly-printed-atlet-vn000u65h901",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-salton-sweatshirt-vn000w19h8h1",
+        "gs-lilly-atlet-vn000xf75tu1",
+        "ka-check-5-mid-rise-straight-pantolon-koyu-mavi",
+        "gs-yin-and-yang-tisort-vn00109cgrz1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "csg-milliken-varsity-ceket-kirmizi",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1",
+        "gs-stretch-logo-snapback-sapka-vn000w12lkz1",
+        "gs-bow-back-crew-corap-1-cift-vn000x41kig1",
+        "gs-van-doren-sirt-cantasi-vn000stwgrk1",
+        "ka-check-5-mid-rise-straight-pantolon-acik-mavi",
+        "ka-check-5-mid-rise-straight-pantolon-siyah",
+        "gs-core-basic-cuff-bere-vn000qb410z1",
+        "yg-off-the-wall-sirt-cantasi-pembe",
+        "gs-off-the-wall-sirt-cantasi-vn000sublkz1",
+        "ka-chore-mid-rise-straight-pantolon-mavi",
+        "ka-chore-mid-rise-straight-pantolon-bej",
+        "ka-chore-mid-rise-straight-pantolon-siyah",
+        "gs-pulver-crew-corap-1-cift-vn000x7vfs81",
+        "gs-molly-henley-tisort-vn000xfko6t1"
+      ]
+    },
+    {
+      "slug": "enerji-bombasi",
+      "n": 2,
+      "title": "Enerji bombası",
+      "text": "Minicik, inanılmaz tatlı ama bir rakunun hijyen standartlarına sahip. Yemeğini yer, mobilyalarını yalar, sonra da sevgisini göstermek için yarısı çiğnenmiş bir şeyi sana ikram eder. Verdiği şeyin ne olduğunu kimse bilmez. Ama yine de teşekkür edersin. Planlarda yoktu ama artık herkes iyi ki olmuş diyor.",
+      "image": "/images/hediye-rehberi/enerji-bombasi.avif",
+      "hotspots": [
+        {
+          "x": 23.4,
+          "y": 42.2,
+          "productId": "cga-kucuk-cocuk-double-standard-tisort-beyaz"
+        },
+        {
+          "x": 43,
+          "y": 66.8,
+          "productId": "ci-kucuk-cocuk-slip-on-v-ayakkabi-chipmunk"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "cs-kucuk-cocuk-checkerboard-slip-on-ayakkabi",
+        "cs-youth-old-skool-v-ayakkabi-siyah",
+        "co-youth-old-skool-v-ayakkabi-siyah-siyah",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-vn000d3y9al1",
+        "eo-classic-slip-on-ayakkabi-beyaz",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbka1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vw001",
+        "gs-kucuk-cocuk-mte-sk8-mid-reissue-v-ayakkabi-1-4-yas-vn000d119as1",
+        "gs-kucuk-cocuk-authentic-ayakkabi-1-4-yas-vn000eencjg1",
+        "gs-genc-authentic-elastic-lace-ayakkabi-8-14-yas-vn000vacnvy1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vnvy1",
+        "cga-erkek-cocuk-sk8-tisort-beyaz",
+        "cga-cocuk-vans-sk8-kapusonlu-ust-siyah",
+        "gs-genc-slip-on-ayakkabi-8-14-yas-vn000d35bww1",
+        "ci-kucuk-cocuk-old-skool-v-ayakkabi-silver-pale-petal",
+        "cga-cocuk-patch-curved-bill-trucker-sapka-beyaz-siyah",
+        "gs-cocuk-vrugby-tisort-vn000w5plkz1",
+        "gs-genc-classic-slip-on-platform-ayakkabi-8-14-yas-vn000ys3ba21",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22ccz1",
+        "cga-cocuk-stretch-logo-tall-bere-mavi",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyagsf1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyahn31",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyr4mg1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrgsf1",
+        "co-genc-authentic-ayakkabi-siyah",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bbla1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacblu1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacgsf1",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb24mg1",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2hn11",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2hn31",
+        "gs-kucuk-cocuk-knu-skool-elastic-lace-bolt-ayakkabi-1-4-yas-vn000yzyizq1",
+        "gs-genc-skate-old-skool-36-ayakkabi-8-14-yas-vn000zabho71",
+        "ci-kucuk-cocuk-mary-jane-ayakkabi-gold-pale-petal-pink",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000ctg0281",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyaccz1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyafrt1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cydgrg1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2t5u81",
+        "gs-genc-classic-slip-on-ayakkabi-8-14-yas-vn000d354mg1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bgsf1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9by6z1",
+        "gs-kucuk-cocuk-authentic-elastic-v-ayakkabi-1-4-yas-vn000eenbx91",
+        "gs-cocuk-off-the-wall-skatepack-sirt-cantasi-vn000pse1o31",
+        "rowan-cocuk-skate-kids-rowan-kirmizi",
+        "co-genc-authentic-hi-2-0-ayakkabi-siyah",
+        "gs-genc-authentic-hi-2-0-ayakkabi-8-14-yas-vn000v93bp61",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2gsf1"
+      ]
+    },
+    {
+      "slug": "minik-diktator",
+      "n": 3,
+      "title": "Minik diktatör",
+      "text": "Yüzü ve saçlarıyla adeta bir melek. Davranışlarıysa kurtlar mı büyütmüş dedirtiyor. Ne yapacağını kestirmek zor. 0,4 saniyede en iyi arkadaşından baş düşmanına dönüşebilir. Hediyelere boş boş bakar, belli belirsiz küçümser. Sen üzerine alınma. Telefonunu alıp kendi istediği oyunu oynamak için tutturur. Yoksa...",
+      "image": "/images/hediye-rehberi/minik-diktator.avif",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 45.5,
+          "productId": "cga-cocuk-dumpster-racoon-farmuarli-kapusonlu-ust-kirmizi"
+        },
+        {
+          "x": 45,
+          "y": 82.3,
+          "productId": "rowan-cocuk-skate-kids-rowan-kirmizi"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "cs-youth-old-skool-v-ayakkabi-siyah",
+        "co-youth-old-skool-v-ayakkabi-siyah-siyah",
+        "eo-classic-slip-on-ayakkabi-beyaz",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbka1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vw001",
+        "gs-genc-authentic-elastic-lace-ayakkabi-8-14-yas-vn000vacnvy1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vnvy1",
+        "cga-erkek-cocuk-sk8-tisort-beyaz",
+        "cga-cocuk-vans-sk8-kapusonlu-ust-siyah",
+        "gs-genc-slip-on-ayakkabi-8-14-yas-vn000d35bww1",
+        "cga-cocuk-patch-curved-bill-trucker-sapka-beyaz-siyah",
+        "gs-cocuk-vrugby-tisort-vn000w5plkz1",
+        "gs-genc-classic-slip-on-platform-ayakkabi-8-14-yas-vn000ys3ba21",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22ccz1",
+        "cga-cocuk-stretch-logo-tall-bere-mavi",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyagsf1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyahn31",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyr4mg1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrgsf1",
+        "co-genc-authentic-ayakkabi-siyah",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bbla1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacblu1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacgsf1",
+        "gs-genc-skate-old-skool-36-ayakkabi-8-14-yas-vn000zabho71",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyaccz1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyafrt1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cydgrg1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2t5u81",
+        "gs-genc-classic-slip-on-ayakkabi-8-14-yas-vn000d354mg1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bgsf1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9by6z1",
+        "gs-cocuk-off-the-wall-skatepack-sirt-cantasi-vn000pse1o31",
+        "rowan-cocuk-skate-kids-rowan-kirmizi",
+        "co-genc-authentic-hi-2-0-ayakkabi-siyah",
+        "gs-genc-authentic-hi-2-0-ayakkabi-8-14-yas-vn000v93bp61",
+        "cga-cocuk-dumpster-racoon-farmuarli-kapusonlu-ust-kirmizi",
+        "gs-cocuk-gum-sole-tisort-vn000w9hlkz1",
+        "gs-cocuk-knu-skool-bolt-ayakkabi-4-8-yas-vn000xyeizq1",
+        "gs-cocuk-old-skool-v-flower-ayakkabi-4-8-yas-vn000z6hgsb1",
+        "gs-cocuk-authentic-elastic-lace-flower-ayakkabi-4-8-yas-vn000z9kfrt1",
+        "gs-cocuk-old-skool-v-kpop-demon-hunters-ayakkabi-4-8-yas-vn000v21gld1",
+        "co-cocuk-authentic-hi-2-0-zip-ayakkabi-siyah",
+        "gs-cocuk-old-skool-grom-sirt-cantasi-vn000h56gse1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cya0fg1",
+        "gs-cocuk-core-basic-cuff-bere-vn000q1g10z1",
+        "gs-cocuk-sk8-mid-reissue-v-insulated-ayakkabi-4-8-yas-vn000v90brd1",
+        "gs-cocuk-stretch-logo-tall-cuff-bere-vn000zw1blk1",
+        "gs-cocuk-cruiser-kapusonlu-ust-vn00103yizq1"
+      ]
+    },
+    {
+      "slug": "gonullerin-prensesi",
+      "n": 4,
+      "title": "Gönüllerin prensesi",
+      "text": "Başlangıçta mesafelidir. Bir tabak kurabiye görünce aşırı sevecen birine dönüşür. O bakışların arkasında aklından neler geçtiğinden kimsenin haberi yok. Hiçbir şey olmayabilir. İntikam planları da yapıyor olabilir. Altının değişmesi gerekiyor olabilir. Her iki durumda da çok tatlı görünüyor.",
+      "image": "/images/hediye-rehberi/gonullerin-prensesi.avif",
+      "hotspots": [
+        {
+          "x": 39.7,
+          "y": 68.8,
+          "productId": "ci-kucuk-cocuk-old-skool-v-ayakkabi-silver-pale-petal"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "cs-youth-old-skool-v-ayakkabi-siyah",
+        "co-youth-old-skool-v-ayakkabi-siyah-siyah",
+        "eo-classic-slip-on-ayakkabi-beyaz",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbka1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vw001",
+        "gs-genc-authentic-elastic-lace-ayakkabi-8-14-yas-vn000vacnvy1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vnvy1",
+        "gs-genc-slip-on-ayakkabi-8-14-yas-vn000d35bww1",
+        "cga-cocuk-patch-curved-bill-trucker-sapka-beyaz-siyah",
+        "gs-genc-classic-slip-on-platform-ayakkabi-8-14-yas-vn000ys3ba21",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22ccz1",
+        "cga-cocuk-stretch-logo-tall-bere-mavi",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyagsf1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyahn31",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyr4mg1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrgsf1",
+        "co-genc-authentic-ayakkabi-siyah",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bbla1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacblu1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacgsf1",
+        "gs-genc-skate-old-skool-36-ayakkabi-8-14-yas-vn000zabho71",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyaccz1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyafrt1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cydgrg1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2t5u81",
+        "gs-genc-classic-slip-on-ayakkabi-8-14-yas-vn000d354mg1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bgsf1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9by6z1",
+        "gs-cocuk-off-the-wall-skatepack-sirt-cantasi-vn000pse1o31",
+        "rowan-cocuk-skate-kids-rowan-kirmizi",
+        "co-genc-authentic-hi-2-0-ayakkabi-siyah",
+        "gs-genc-authentic-hi-2-0-ayakkabi-8-14-yas-vn000v93bp61",
+        "gs-cocuk-knu-skool-bolt-ayakkabi-4-8-yas-vn000xyeizq1",
+        "gs-cocuk-old-skool-v-flower-ayakkabi-4-8-yas-vn000z6hgsb1",
+        "gs-cocuk-authentic-elastic-lace-flower-ayakkabi-4-8-yas-vn000z9kfrt1",
+        "gs-cocuk-old-skool-v-kpop-demon-hunters-ayakkabi-4-8-yas-vn000v21gld1",
+        "co-cocuk-authentic-hi-2-0-zip-ayakkabi-siyah",
+        "gs-cocuk-old-skool-grom-sirt-cantasi-vn000h56gse1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cya0fg1",
+        "gs-cocuk-core-basic-cuff-bere-vn000q1g10z1",
+        "gs-cocuk-sk8-mid-reissue-v-insulated-ayakkabi-4-8-yas-vn000v90brd1",
+        "gs-cocuk-stretch-logo-tall-cuff-bere-vn000zw1blk1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2thk61",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrpbq1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbh71",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbm81",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22bzw1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrcyl1"
+      ]
+    },
+    {
+      "slug": "sakamatik-baba",
+      "n": 5,
+      "title": "Şakamatik baba",
+      "text": "Şaka yapmaya bayılıyor. Oyuncu olma hayalleri kuruyor. Amatör şair. Hayatın ciddiye alınamayacak kadar kısa olduğunu düşünüyor ki bu çok da tutarlı bir düşünce şekli çünkü kendisi de nadiren ciddi biri. Her şeyi bir maceraya, bir müzikal şova ya da bir stand-up gösterisine dönüştürebilir. Çocuklar onu bir animatör sanıyor. Eşi onu hâlâ çekici buluyor. Ailenin geri kalanıysa akşam yemeklerinin sakin geçmesini istiyor.",
+      "image": "/images/hediye-rehberi/sakamatik-baba.avif",
+      "hotspots": [
+        {
+          "x": 53.5,
+          "y": 38.4,
+          "productId": "eg-nights-high-pile-ceket-siyah"
+        },
+        {
+          "x": 44.8,
+          "y": 65.8,
+          "productId": "eg-check-5-baggy-denim-sort-kahverengi"
+        }
+      ],
+      "shelfTitle": "Erkekler için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-deppster-web-kemer-dama",
+        "csa-erkek-ward-capraz-asilan-canta-dama",
+        "gs-classic-patch-curved-bill-trucker-sapka-vn00066xy281",
+        "gs-premium-shrunken-tisort-vn000tpbemv1",
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "eg-check-5-loose-denim-pantolon-siyah",
+        "gs-determined-kemer-vn000qcnemp1",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-premium-loose-fit-tisort-vn000tbpfob1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "sorf-daily-sideline-sort-mayo-siyah",
+        "eg-hillgate-puffer-ceket-haki",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-classic-drop-v-tisort-vn000kmzy281",
+        "gs-classic-drop-v-tisort-vn000kmzyb21",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "csg-rugby-stripe-tisort-sari-lacivert",
+        "eg-cut-and-paste-kapusonlu-ust-gri",
+        "eg-cut-and-paste-kapusonlu-ust-siyah",
+        "gs-cut-and-paste-tisort-vn000wuxwht1",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-pismo-tisort-vn000xfm2vz1",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-left-chest-ii-loose-tisort-vn0010ff9jc1",
+        "bmx-left-chest-ii-loose-tisort-bordo",
+        "gs-antares-tisort-vn0010fsh891",
+        "gs-antares-tisort-vn0010fspwt1",
+        "gs-call-now-tisort-vn0010g0blk1",
+        "gs-premium-loose-tisort-vn000tbph8h1",
+        "gs-premium-shrunken-tisort-vn000tpbc9f1",
+        "eg-authentic-chino-wide-leg-pantolon-haki",
+        "gs-polo-yaka-fleece-sweatshirt-vn000xhdfst1",
+        "gs-oval-logo-loose-tisort-vn0010fegrk1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-caballero-tisort-vn000xhbizq1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1"
+      ]
+    },
+    {
+      "slug": "havali-anne",
+      "n": 6,
+      "title": "Havalı anne",
+      "text": "Son derece rahat, onu strese sokmak neredeyse imkânsız. Eşinin eski kıyafetlerini ondan daha iyi taşıyor. Plansız yolculuklara her an hazır. Her şehirde bir arkadaşı var. Çocukların en sevdiği uyku öncesi masal anlatıcısı, gerçi anlattığı masalların bazılarını o an uyduruyor gibi. Girdiği ortama pozitif enerji yayar. Aile dramaları umurunda bile olmaz.",
+      "image": "/images/hediye-rehberi/havali-anne.avif",
+      "hotspots": [
+        {
+          "x": 76.2,
+          "y": 41.4,
+          "productId": "km-queens-high-pile-ceket-mossy-olive"
+        },
+        {
+          "x": 57.1,
+          "y": 56.6,
+          "productId": "ka-chore-denim-tulum-acik-mavi"
+        },
+        {
+          "x": 12.4,
+          "y": 91.5,
+          "productId": "sorf-mule-platform-light-ayakkabi-krem"
+        }
+      ],
+      "shelfTitle": "Kadınlar için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "gs-determined-kemer-vn000qcnemp1",
+        "km-mte-aubrey-primaloft-puffer-ceket-siyah",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-dreams-spill-tisort-vn000wssfs81",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "gs-clare-baby-tisort-vn000tbsizq1",
+        "gs-salton-crew-tisort-vn000w17h901",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-cameron-tisort-vn0010epgrr1",
+        "gs-cameron-tisort-vn0010eph8h1",
+        "gs-halter-yaka-tisort-vn000xfegrv1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-lilly-printed-atlet-vn000u65h901",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-salton-sweatshirt-vn000w19h8h1",
+        "gs-lilly-atlet-vn000xf75tu1",
+        "ka-check-5-mid-rise-straight-pantolon-koyu-mavi",
+        "gs-yin-and-yang-tisort-vn00109cgrz1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "csg-milliken-varsity-ceket-kirmizi",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1",
+        "gs-stretch-logo-snapback-sapka-vn000w12lkz1",
+        "gs-bow-back-crew-corap-1-cift-vn000x41kig1",
+        "gs-van-doren-sirt-cantasi-vn000stwgrk1",
+        "ka-check-5-mid-rise-straight-pantolon-acik-mavi",
+        "ka-check-5-mid-rise-straight-pantolon-siyah",
+        "gs-core-basic-cuff-bere-vn000qb410z1",
+        "yg-off-the-wall-sirt-cantasi-pembe",
+        "gs-off-the-wall-sirt-cantasi-vn000sublkz1",
+        "ka-chore-mid-rise-straight-pantolon-mavi",
+        "ka-chore-mid-rise-straight-pantolon-bej",
+        "ka-chore-mid-rise-straight-pantolon-siyah",
+        "gs-pulver-crew-corap-1-cift-vn000x7vfs81",
+        "gs-molly-henley-tisort-vn000xfko6t1"
+      ]
+    },
+    {
+      "slug": "haylaz-maymun",
+      "n": 7,
+      "title": "Haylaz maymun",
+      "text": "Üstü başı çamur içinde ve kimsenin elini sürmeye cesaret edemediği hayvanlarla çevrili bir hâlde dışarıda olmayı her şeye tercih eder. Düzgün cümle kurmayı öğrenmeden bisiklet sürmeyi öğrendi. Aile fotoğrafında kurdele takmayı ancak bir tavşan karşılığında kabul etti. Tavşanın adı bile çoktan belli.",
+      "image": "/images/hediye-rehberi/haylaz-maymun.avif",
+      "hotspots": [
+        {
+          "x": 52.7,
+          "y": 36.5,
+          "productId": "kpop-cocuk-for-the-fans-kapusonlu-ust"
+        },
+        {
+          "x": 62.6,
+          "y": 60.8,
+          "productId": "ci-kucuk-cocuk-mary-jane-ayakkabi-gold-pale-petal-pink"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "cs-kucuk-cocuk-checkerboard-slip-on-ayakkabi",
+        "cs-youth-old-skool-v-ayakkabi-siyah",
+        "co-youth-old-skool-v-ayakkabi-siyah-siyah",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-vn000d3y9al1",
+        "eo-classic-slip-on-ayakkabi-beyaz",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbka1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vw001",
+        "gs-kucuk-cocuk-mte-sk8-mid-reissue-v-ayakkabi-1-4-yas-vn000d119as1",
+        "gs-kucuk-cocuk-authentic-ayakkabi-1-4-yas-vn000eencjg1",
+        "gs-genc-authentic-elastic-lace-ayakkabi-8-14-yas-vn000vacnvy1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vnvy1",
+        "gs-genc-slip-on-ayakkabi-8-14-yas-vn000d35bww1",
+        "ci-kucuk-cocuk-old-skool-v-ayakkabi-silver-pale-petal",
+        "cga-cocuk-patch-curved-bill-trucker-sapka-beyaz-siyah",
+        "gs-genc-classic-slip-on-platform-ayakkabi-8-14-yas-vn000ys3ba21",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22ccz1",
+        "cga-cocuk-stretch-logo-tall-bere-mavi",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyagsf1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyahn31",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyr4mg1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrgsf1",
+        "co-genc-authentic-ayakkabi-siyah",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bbla1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacblu1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacgsf1",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb24mg1",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2hn11",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2hn31",
+        "gs-kucuk-cocuk-knu-skool-elastic-lace-bolt-ayakkabi-1-4-yas-vn000yzyizq1",
+        "gs-genc-skate-old-skool-36-ayakkabi-8-14-yas-vn000zabho71",
+        "ci-kucuk-cocuk-mary-jane-ayakkabi-gold-pale-petal-pink",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000ctg0281",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyaccz1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyafrt1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cydgrg1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2t5u81",
+        "gs-genc-classic-slip-on-ayakkabi-8-14-yas-vn000d354mg1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bgsf1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9by6z1",
+        "gs-kucuk-cocuk-authentic-elastic-v-ayakkabi-1-4-yas-vn000eenbx91",
+        "gs-cocuk-off-the-wall-skatepack-sirt-cantasi-vn000pse1o31",
+        "rowan-cocuk-skate-kids-rowan-kirmizi",
+        "co-genc-authentic-hi-2-0-ayakkabi-siyah",
+        "gs-genc-authentic-hi-2-0-ayakkabi-8-14-yas-vn000v93bp61",
+        "gs-kucuk-cocuk-old-skool-v-ayakkabi-1-4-yas-vn000vb2gsf1",
+        "gs-cocuk-knu-skool-bolt-ayakkabi-4-8-yas-vn000xyeizq1",
+        "gs-kucuk-cocuk-authentic-elastic-v-flower-ayakkabi-1-4-yas-vn000yscfrt1",
+        "gs-kucuk-cocuk-knu-skool-elastic-lace-bolt-ayakkabi-1-4-yas-vn000yzyba21"
+      ]
+    },
+    {
+      "slug": "kaykayci-cocuk",
+      "n": 8,
+      "title": "Kaykaycı çocuk",
+      "text": "Kaykayı neredeyse vücudunun bir parçası haline gelmiş durumda. Her kaldırımı potansiyel bir kaykay pisti olarak görüyor ve morlukları da bunun kanıtı. Her şey için \"o kadar da büyütme\" deyip sonra konuyu kendisi büyütür. Eğlencesine kickflip atar, hobi olarak ablasını sinir eder. Aile yemeğinde gözünü hediyelerden ayırmadan sessizce yeni bir kaykay tahtası dilerken onu yakalayabilirsin.",
+      "image": "/images/hediye-rehberi/kaykayci-cocuk.avif",
+      "hotspots": [
+        {
+          "x": 40.4,
+          "y": 21.1,
+          "productId": "kh-salton-kapusonlu-ust-leopar"
+        },
+        {
+          "x": 41.5,
+          "y": 61.8,
+          "productId": "cga-cocuk-blocked-box-esofman-alti-siyah"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "cs-youth-old-skool-v-ayakkabi-siyah",
+        "co-youth-old-skool-v-ayakkabi-siyah-siyah",
+        "eo-classic-slip-on-ayakkabi-beyaz",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vbka1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vw001",
+        "gs-genc-authentic-elastic-lace-ayakkabi-8-14-yas-vn000vacnvy1",
+        "gs-genc-old-skool-ayakkabi-8-14-yas-vn000d2vnvy1",
+        "cga-erkek-cocuk-sk8-tisort-beyaz",
+        "cga-cocuk-vans-sk8-kapusonlu-ust-siyah",
+        "gs-genc-slip-on-ayakkabi-8-14-yas-vn000d35bww1",
+        "cga-cocuk-patch-curved-bill-trucker-sapka-beyaz-siyah",
+        "gs-cocuk-vrugby-tisort-vn000w5plkz1",
+        "gs-genc-classic-slip-on-platform-ayakkabi-8-14-yas-vn000ys3ba21",
+        "gs-genc-old-skool-36-cup-ayakkabi-8-14-yas-vn000z22ccz1",
+        "cga-cocuk-stretch-logo-tall-bere-mavi",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyagsf1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyahn31",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyr4mg1",
+        "gs-cocuk-sk8-mid-reissue-v-ayakkabi-4-8-yas-vn000cyrgsf1",
+        "co-genc-authentic-ayakkabi-siyah",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bbla1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacblu1",
+        "gs-cocuk-authentic-elastic-lace-ayakkabi-4-8-yas-vn000vacgsf1",
+        "gs-genc-skate-old-skool-36-ayakkabi-8-14-yas-vn000zabho71",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyaccz1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cyafrt1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cydgrg1",
+        "gs-genc-knu-skool-ayakkabi-8-14-yas-vn000d2t5u81",
+        "gs-genc-classic-slip-on-ayakkabi-8-14-yas-vn000d354mg1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9bgsf1",
+        "gs-genc-authentic-ayakkabi-8-14-yas-vn000e9by6z1",
+        "gs-cocuk-off-the-wall-skatepack-sirt-cantasi-vn000pse1o31",
+        "rowan-cocuk-skate-kids-rowan-kirmizi",
+        "co-genc-authentic-hi-2-0-ayakkabi-siyah",
+        "gs-genc-authentic-hi-2-0-ayakkabi-8-14-yas-vn000v93bp61",
+        "cga-cocuk-dumpster-racoon-farmuarli-kapusonlu-ust-kirmizi",
+        "gs-cocuk-gum-sole-tisort-vn000w9hlkz1",
+        "gs-cocuk-knu-skool-bolt-ayakkabi-4-8-yas-vn000xyeizq1",
+        "gs-cocuk-old-skool-v-flower-ayakkabi-4-8-yas-vn000z6hgsb1",
+        "gs-cocuk-authentic-elastic-lace-flower-ayakkabi-4-8-yas-vn000z9kfrt1",
+        "gs-cocuk-old-skool-v-kpop-demon-hunters-ayakkabi-4-8-yas-vn000v21gld1",
+        "co-cocuk-authentic-hi-2-0-zip-ayakkabi-siyah",
+        "gs-cocuk-old-skool-grom-sirt-cantasi-vn000h56gse1",
+        "gs-cocuk-old-skool-v-ayakkabi-4-8-yas-vn000cya0fg1",
+        "gs-cocuk-core-basic-cuff-bere-vn000q1g10z1",
+        "gs-cocuk-sk8-mid-reissue-v-insulated-ayakkabi-4-8-yas-vn000v90brd1",
+        "gs-cocuk-stretch-logo-tall-cuff-bere-vn000zw1blk1",
+        "gs-cocuk-cruiser-kapusonlu-ust-vn00103yizq1"
+      ]
+    },
+    {
+      "slug": "fazla-havali-kiz-kardes",
+      "n": 9,
+      "title": "Fazla havalı kız kardeş",
+      "text": "Daha yeni ergenliğe girdi ama herkesin saçmalıklarından şimdiden bıkmış. TikTok’ta gezinmek ve internette kıyafet satmak konusunda yetenekli; satılanlar arasında annesinin dolabından ona sormadan aldığı parçalar da var. Bütün aile ondan biraz çekiniyor. Küçük erkek kardeşi de telefon bağımlılığından faydalanıyor. Akşam yemeğine katılmasına bile şükretmek lazım. Abartmaya gerek yok.",
+      "image": "/images/hediye-rehberi/fazla-havali-kiz-kardes.avif",
+      "hotspots": [
+        {
+          "x": 67.9,
+          "y": 19,
+          "productId": "cga-cocuk-torrey-coaches-ceket-siyah"
+        },
+        {
+          "x": 53.8,
+          "y": 32.2,
+          "productId": "ku-cameron-tisort-crimson-haze"
+        },
+        {
+          "x": 61.5,
+          "y": 53.2,
+          "productId": "ke-authentic-chino-mini-etek-siyah"
+        },
+        {
+          "x": 61,
+          "y": 96.8,
+          "productId": "ko-classic-slip-on-ayakkabi-checkerboard"
+        }
+      ],
+      "shelfTitle": "Çocuklar için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "gs-determined-kemer-vn000qcnemp1",
+        "km-mte-aubrey-primaloft-puffer-ceket-siyah",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-dreams-spill-tisort-vn000wssfs81",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "gs-clare-baby-tisort-vn000tbsizq1",
+        "gs-salton-crew-tisort-vn000w17h901",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-cameron-tisort-vn0010epgrr1",
+        "gs-cameron-tisort-vn0010eph8h1",
+        "gs-halter-yaka-tisort-vn000xfegrv1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-lilly-printed-atlet-vn000u65h901",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-salton-sweatshirt-vn000w19h8h1",
+        "gs-lilly-atlet-vn000xf75tu1",
+        "ka-check-5-mid-rise-straight-pantolon-koyu-mavi",
+        "gs-yin-and-yang-tisort-vn00109cgrz1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "csg-milliken-varsity-ceket-kirmizi",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1",
+        "gs-stretch-logo-snapback-sapka-vn000w12lkz1",
+        "gs-bow-back-crew-corap-1-cift-vn000x41kig1",
+        "gs-van-doren-sirt-cantasi-vn000stwgrk1",
+        "ka-check-5-mid-rise-straight-pantolon-acik-mavi",
+        "ka-check-5-mid-rise-straight-pantolon-siyah",
+        "gs-core-basic-cuff-bere-vn000qb410z1",
+        "yg-off-the-wall-sirt-cantasi-pembe",
+        "gs-off-the-wall-sirt-cantasi-vn000sublkz1",
+        "ka-chore-mid-rise-straight-pantolon-mavi",
+        "ka-chore-mid-rise-straight-pantolon-bej",
+        "ka-chore-mid-rise-straight-pantolon-siyah",
+        "gs-pulver-crew-corap-1-cift-vn000x7vfs81",
+        "gs-molly-henley-tisort-vn000xfko6t1"
+      ]
+    },
+    {
+      "slug": "toksik-erkek-arkadas",
+      "n": 10,
+      "title": "Toksik erkek arkadaş",
+      "text": "Serbest marka stratejisti mi yoksa acayip botlarıyla ortalıkta dolaşan bir tehlike sinyali mi belli değil. Letterboxd hesabı var ve şu an \"İnsanlığın Durumunu Anlatan Filmler\" listesini bitirmeye uğraşıyor. Belá Tarr’ı tanımamana inanamıyor. Çok fazla yüzüğü var. En sağlıklı ilişkisi köpeğiyle. Aile yemeğinde bir tartışma başlatıp bir şekilde kabahati sana yüklemesini izle.",
+      "image": "/images/hediye-rehberi/toksik-erkek-arkadas.avif",
+      "hotspots": [
+        {
+          "x": 71.3,
+          "y": 40.9,
+          "productId": "eg-check-5-checkerboard-denim-trucker-ceket-kahverengi"
+        },
+        {
+          "x": 59.7,
+          "y": 69.6,
+          "productId": "eg-authentic-chino-wide-leg-pantolon-haki"
+        },
+        {
+          "x": 55.7,
+          "y": 94.6,
+          "productId": "vp-premium-old-skool-oatmeal"
+        }
+      ],
+      "shelfTitle": "Erkekler için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-deppster-web-kemer-dama",
+        "csa-erkek-ward-capraz-asilan-canta-dama",
+        "gs-classic-patch-curved-bill-trucker-sapka-vn00066xy281",
+        "gs-premium-shrunken-tisort-vn000tpbemv1",
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "eg-check-5-loose-denim-pantolon-siyah",
+        "gs-determined-kemer-vn000qcnemp1",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-premium-loose-fit-tisort-vn000tbpfob1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "sorf-daily-sideline-sort-mayo-siyah",
+        "eg-hillgate-puffer-ceket-haki",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-classic-drop-v-tisort-vn000kmzy281",
+        "gs-classic-drop-v-tisort-vn000kmzyb21",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "csg-rugby-stripe-tisort-sari-lacivert",
+        "eg-cut-and-paste-kapusonlu-ust-gri",
+        "eg-cut-and-paste-kapusonlu-ust-siyah",
+        "gs-cut-and-paste-tisort-vn000wuxwht1",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-pismo-tisort-vn000xfm2vz1",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-left-chest-ii-loose-tisort-vn0010ff9jc1",
+        "bmx-left-chest-ii-loose-tisort-bordo",
+        "gs-antares-tisort-vn0010fsh891",
+        "gs-antares-tisort-vn0010fspwt1",
+        "gs-call-now-tisort-vn0010g0blk1",
+        "gs-premium-loose-tisort-vn000tbph8h1",
+        "gs-premium-shrunken-tisort-vn000tpbc9f1",
+        "eg-authentic-chino-wide-leg-pantolon-haki",
+        "gs-polo-yaka-fleece-sweatshirt-vn000xhdfst1",
+        "gs-oval-logo-loose-tisort-vn0010fegrk1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-caballero-tisort-vn000xhbizq1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1"
+      ]
+    },
+    {
+      "slug": "hayalindeki-kiz-arkadas",
+      "n": 11,
+      "title": "Hayalindeki kız arkadaş",
+      "text": "Bir Rus romancının iç dünyasına ve bir Berlin DJ’inin hareketli gece hayatına sahip. Dili fena halde sivri ama kalbi pamuk gibi. Son zamanlarda sinir sistemi üzerine çok çalıştığını söylüyor. Substack’te denemeler okur. On beş dakikalık sesli mesajlara bayılır. Adını bile duymadığın yerlerin tote çantalarını takar. Herkesin iyi yanını görür. Ailedeki hediyeleşme merasimini anında sevgi dilleri üzerine bir tartışmaya çevirebilir.",
+      "image": "/images/hediye-rehberi/hayalindeki-kiz-arkadas.avif",
+      "hotspots": [
+        {
+          "x": 64.6,
+          "y": 23.9,
+          "productId": "kh-salton-farmuarli-kapusonlu-ust-gri"
+        },
+        {
+          "x": 48.2,
+          "y": 43.7,
+          "productId": "ku-larkspur-gomlek-soft-slate"
+        },
+        {
+          "x": 49.7,
+          "y": 60.5,
+          "productId": "ke-authentic-chino-mini-etek-siyah"
+        },
+        {
+          "x": 43,
+          "y": 96,
+          "productId": "vp-premium-authentic-44-blackout"
+        }
+      ],
+      "shelfTitle": "Kadınlar için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "gs-determined-kemer-vn000qcnemp1",
+        "km-mte-aubrey-primaloft-puffer-ceket-siyah",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-dreams-spill-tisort-vn000wssfs81",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "gs-clare-baby-tisort-vn000tbsizq1",
+        "gs-salton-crew-tisort-vn000w17h901",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-cameron-tisort-vn0010epgrr1",
+        "gs-cameron-tisort-vn0010eph8h1",
+        "gs-halter-yaka-tisort-vn000xfegrv1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-lilly-printed-atlet-vn000u65h901",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-salton-sweatshirt-vn000w19h8h1",
+        "gs-lilly-atlet-vn000xf75tu1",
+        "ka-check-5-mid-rise-straight-pantolon-koyu-mavi",
+        "gs-yin-and-yang-tisort-vn00109cgrz1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "csg-milliken-varsity-ceket-kirmizi",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1",
+        "gs-stretch-logo-snapback-sapka-vn000w12lkz1",
+        "gs-bow-back-crew-corap-1-cift-vn000x41kig1",
+        "gs-van-doren-sirt-cantasi-vn000stwgrk1",
+        "ka-check-5-mid-rise-straight-pantolon-acik-mavi",
+        "ka-check-5-mid-rise-straight-pantolon-siyah",
+        "gs-core-basic-cuff-bere-vn000qb410z1",
+        "yg-off-the-wall-sirt-cantasi-pembe",
+        "gs-off-the-wall-sirt-cantasi-vn000sublkz1",
+        "ka-chore-mid-rise-straight-pantolon-mavi",
+        "ka-chore-mid-rise-straight-pantolon-bej",
+        "ka-chore-mid-rise-straight-pantolon-siyah",
+        "gs-pulver-crew-corap-1-cift-vn000x7vfs81",
+        "gs-molly-henley-tisort-vn000xfko6t1"
+      ]
+    },
+    {
+      "slug": "nereden-ciktigi-belirsiz-misafir",
+      "n": 12,
+      "title": "Nereden çıktığı belirsiz misafir",
+      "text": "Uçağını kaçırdı ama nasıl olduysa kendini aile yemeğinde buldu. Peşine takıldığı çiftin dinamiğini tam çözebilmiş değil. Bir planı veya acelesi yok ve eve ne zaman döneceğini de bilmiyor. Kimsenin adını bilmiyor ama ortamın enerjisine bayıldı ve en sevdiği teyzeyi çoktan seçti bile.",
+      "image": "/images/hediye-rehberi/nereden-ciktigi-belirsiz-misafir.avif",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 20,
+          "productId": "kda-off-the-wall-atki-beyaz"
+        },
+        {
+          "x": 44,
+          "y": 26.8,
+          "productId": "kh-teddy-round-neck-hirka-krem"
+        },
+        {
+          "x": 60.7,
+          "y": 63.6,
+          "productId": "ka-chore-mid-rise-straight-pantolon-bej"
+        },
+        {
+          "x": 55.7,
+          "y": 95.9,
+          "productId": "ea-2-eyelet-boat-shoe-ayakkabi-tan"
+        }
+      ],
+      "shelfTitle": "Kadınlar için mükemmel hediyeler",
+      "shelfIds": [
+        "csa-old-skool-dizustu-bilgisayar-kilifi-dama",
+        "ko-old-skool-dizustu-bilgisayar-kilifi-siyah-gri",
+        "gs-old-skool-sirt-cantasi-black-white-vn000h4wy281",
+        "csa-bail-capraz-asilan-cantasi-dama",
+        "gs-determined-kemer-vn000qcnemp1",
+        "km-mte-aubrey-primaloft-puffer-ceket-siyah",
+        "gs-drop-v-logo-snapback-sapka-vn000qah02f1",
+        "gs-ward-capraz-asilan-canta-vn0a2zxxbka1",
+        "gs-wilder-capraz-asilan-canta-vn000sshblk1",
+        "gs-original-shallow-cuff-bere-vn000hsqlkz1",
+        "gs-original-shallow-cuff-bere-vn000hsqn1z1",
+        "gs-dreams-spill-tisort-vn000wssfs81",
+        "gs-old-skool-check-sirt-cantasi-vn000h4xh8h1",
+        "gs-old-skool-trek-sirt-cantasi-vn000hrhgrk1",
+        "gs-micro-pergs-tote-canta-aksesuari-vn000q9c4mg1",
+        "gs-clare-baby-tisort-vn000tbsizq1",
+        "gs-salton-crew-tisort-vn000w17h901",
+        "gs-pointelle-crew-corap-1-cift-vn000x79fs81",
+        "gs-lawler-bel-cantasi-vn00104d1o71",
+        "gs-lawler-bel-cantasi-vn00104dh8h1",
+        "gs-call-it-a-day-sapka-vn00104yfs81",
+        "gs-cameron-tisort-vn0010epgrr1",
+        "gs-cameron-tisort-vn0010eph8h1",
+        "gs-halter-yaka-tisort-vn000xfegrv1",
+        "gs-old-skool-sirt-cantasi-vn000h4w1o31",
+        "gs-lilly-printed-atlet-vn000u65h901",
+        "gs-stretch-logo-snapback-sapka-vn000w12grv1",
+        "gs-salton-sweatshirt-vn000w19h8h1",
+        "gs-lilly-atlet-vn000xf75tu1",
+        "ka-check-5-mid-rise-straight-pantolon-koyu-mavi",
+        "gs-yin-and-yang-tisort-vn00109cgrz1",
+        "gs-pergs-tote-canta-vn0a7pqegrv1",
+        "gs-bow-back-curved-bill-jockey-sapka-vn000x51blk1",
+        "csg-milliken-varsity-ceket-kirmizi",
+        "gs-call-it-a-day-curved-bill-jockey-sapka-vn00104ygrt1",
+        "gs-stretch-logo-snapback-sapka-vn000w12lkz1",
+        "gs-bow-back-crew-corap-1-cift-vn000x41kig1",
+        "gs-van-doren-sirt-cantasi-vn000stwgrk1",
+        "ka-check-5-mid-rise-straight-pantolon-acik-mavi",
+        "ka-check-5-mid-rise-straight-pantolon-siyah",
+        "gs-core-basic-cuff-bere-vn000qb410z1",
+        "yg-off-the-wall-sirt-cantasi-pembe",
+        "gs-off-the-wall-sirt-cantasi-vn000sublkz1",
+        "ka-chore-mid-rise-straight-pantolon-mavi",
+        "ka-chore-mid-rise-straight-pantolon-bej",
+        "ka-chore-mid-rise-straight-pantolon-siyah",
+        "gs-pulver-crew-corap-1-cift-vn000x7vfs81",
+        "gs-molly-henley-tisort-vn000xfko6t1"
+      ]
+    }
+  ]
+}

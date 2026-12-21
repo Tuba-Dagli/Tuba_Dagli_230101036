@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sss-01",
+    "category": "Sipariş",
+    "question": "Siparişimi nasıl takip ederim?",
+    "answer": "Hesabım > Siparişlerim sayfasından veya Sipariş Takibi sayfasından sipariş numaranla durumunu görebilirsin."
+  },
+  {
+    "id": "sss-02",
+    "category": "Sipariş",
+    "question": "Siparişimi iptal edebilir miyim?",
+    "answer": "Siparişin kargoya verilmeden önce Müşteri Hizmetleri ile iletişime geçerek iptal talebinde bulunabilirsin."
+  },
+  {
+    "id": "sss-03",
+    "category": "Sipariş",
+    "question": "Sepetime eklediğim ürünler ne kadar süre saklanır?",
+    "answer": "Giriş yaptıysan sepetin hesabına kaydedilir; misafir olarak eklediğin ürünler bu tarayıcıda saklanır."
+  },
+  {
+    "id": "sss-04",
+    "category": "Ödeme",
+    "question": "Hangi ödeme yöntemlerini kullanabilirim?",
+    "answer": "Bu proje bir eğitim çalışmasıdır; ödeme adımı simüle edilir ve gerçek bir ödeme alınmaz."
+  },
+  {
+    "id": "sss-05",
+    "category": "Ödeme",
+    "question": "Taksit seçenekleri var mı?",
+    "answer": "Ödeme adımında kart bilgilerini girdikten sonra örnek taksit seçenekleri gösterilir."
+  },
+  {
+    "id": "sss-06",
+    "category": "Ödeme",
+    "question": "Fatura bilgilerimi nasıl değiştiririm?",
+    "answer": "Ödeme adımında 'Fatura adresim teslimat adresimle aynı' seçeneğini kaldırarak farklı bir fatura adresi girebilirsin."
+  },
+  {
+    "id": "sss-07",
+    "category": "Kargo",
+    "question": "Kargo ücreti ne kadar?",
+    "answer": "1.500 TL ve üzeri siparişlerde standart kargo ücretsizdir; altındaki siparişlerde seçtiğin kargo seçeneğinin ücreti uygulanır."
+  },
+  {
+    "id": "sss-08",
+    "category": "Kargo",
+    "question": "Siparişim ne zaman elime ulaşır?",
+    "answer": "Standart teslimatta 2-4 iş günü, hızlı teslimatta 1-2 iş günü içinde kargoya verilir."
+  },
+  {
+    "id": "sss-09",
+    "category": "Kargo",
+    "question": "Mağazadan teslim alabilir miyim?",
+    "answer": "Evet, kargo adımında 'Mağazadan Teslim Al' seçeneğini seçebilirsin."
+  },
+  {
+    "id": "sss-10",
+    "category": "İade",
+    "question": "İade süresi ne kadar?",
+    "answer": "Teslim aldığın tarihten itibaren 30 gün içinde kullanılmamış ürünleri iade edebilirsin."
+  },
+  {
+    "id": "sss-11",
+    "category": "İade",
+    "question": "İade kargo ücretini kim öder?",
+    "answer": "Anlaşmalı kargo firmasıyla gönderilen iadelerde kargo ücreti alınmaz."
+  },
+  {
+    "id": "sss-12",
+    "category": "İade",
+    "question": "İndirimli ürünleri iade edebilir miyim?",
+    "answer": "Evet, indirimli ürünler de aynı iade koşullarına tabidir."
+  },
+  {
+    "id": "sss-13",
+    "category": "Üyelik",
+    "question": "Nasıl üye olurum?",
+    "answer": "Sağ üstteki kullanıcı simgesine tıklayıp 'Kayıt ol' bağlantısından birkaç adımda üye olabilirsin."
+  },
+  {
+    "id": "sss-14",
+    "category": "Üyelik",
+    "question": "Parolamı unuttum, ne yapmalıyım?",
+    "answer": "Giriş sayfasındaki 'Parolanı mı unuttun?' bağlantısından e-posta adresine sıfırlama bağlantısı isteyebilirsin."
+  },
+  {
+    "id": "sss-15",
+    "category": "Üyelik",
+    "question": "Hesabımı nasıl silerim?",
+    "answer": "Hesap silme talebini İletişim sayfasındaki form üzerinden iletebilirsin."
+  },
+  {
+    "id": "sss-16",
+    "category": "Ürün",
+    "question": "Beden tablosuna nereden ulaşırım?",
+    "answer": "Ürün sayfasında beden seçiminin yanındaki 'Beden Tablosu' bağlantısına tıklayabilirsin."
+  },
+  {
+    "id": "sss-17",
+    "category": "Ürün",
+    "question": "Ürün yorumlarını kimler yazabilir?",
+    "answer": "Giriş yapan tüm üyeler ürün sayfasından yorum ve puan bırakabilir."
+  },
+  {
+    "id": "sss-18",
+    "category": "Ürün",
+    "question": "Tükenen ürünler tekrar gelir mi?",
+    "answer": "Popüler modeller düzenli olarak yeniden stoklanır; ürün sayfasını favorilerine ekleyerek takip edebilirsin."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "standart",
+    "name": "Standart Teslimat",
+    "description": "Siparişin 2-4 iş günü içinde kargoda.",
+    "price": 89.9,
+    "eta": "2-4 iş günü"
+  },
+  {
+    "id": "hizli",
+    "name": "Hızlı Teslimat",
+    "description": "Saat 14:00'e kadar verilen siparişler aynı gün kargoda.",
+    "price": 149.9,
+    "eta": "1-2 iş günü"
+  },
+  {
+    "id": "magazadan",
+    "name": "Mağazadan Teslim Al",
+    "description": "Siparişini seçtiğin mağazadan ücretsiz teslim al.",
+    "price": 0,
+    "eta": "3-5 iş günü"
+  }
+]

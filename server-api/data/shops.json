@@ -1,0 +1,850 @@
+[
+  {
+    "slug": "istiklal",
+    "name": "İstiklal Street Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Beyoğlu",
+    "address": "Tomtom Mahallesi, İstiklal Cd. No:229, 34433 Beyoğlu / Istanbul / Turkey",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.029517,
+    "lng": 28.975372,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "akasya",
+    "name": "Akasya Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "address": "Akasya AVM – Zemin Kat Acıbadem Mahallesi, Çeçen Sokağı, 34660 Üsküdar/İstanbul, Turkey",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.000545,
+    "lng": 29.055224,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "ankamall",
+    "name": "Ankamall Vans Store",
+    "type": "store",
+    "city": "Ankara",
+    "district": "Yenimahalle",
+    "address": "Ankamall AVM – 2.Kat Gazi Mahallesi, Mevlana Blv. No:2, 06560 Yenimahalle/Ankara, Turkey",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 39.950744,
+    "lng": 32.8306,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "kentpark",
+    "name": "Ankara Kentpark Vans Store",
+    "type": "store",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Eskişehir Yolu 7.km No:164 Çankaya / ANKARA Kentpark AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 39.909873,
+    "lng": 32.776154,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "capacity",
+    "name": "Capacity Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "address": "Ataköy 1.Kısım Mah. Fişekhane Cad. No:7 Capacity AVM B1 Katı Bakırköy/İstanbul",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 40.977097,
+    "lng": 28.871923,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "emaar",
+    "name": "Emaar Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "address": "Emaar AVM -1 Katı Ünalan Mahallesi, 3 81, Libadiye Cd, 34700 Üsküdar/İstanbul, Turkey",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.002487,
+    "lng": 29.070164,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "espark",
+    "name": "Eskişehir Espark Vans Store",
+    "type": "store",
+    "city": "Eskişehir",
+    "district": "Tepebaşı",
+    "address": "İÇ KAPI, ESKİBAĞLAR MAH. PROF. DR. YILMAZ BÜYÜKERŞEN BLV ESPARK AVM NO: 21, NO: 115, 26000 Tepebaşı/Eskişehir Espark AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 39.782759,
+    "lng": 30.510847,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "girne",
+    "name": "Girne Vans",
+    "type": "store",
+    "city": "Girne",
+    "district": "Girne",
+    "address": "Mete Adanır Cad. Piyalepaşa Sok. Hoca Apt. No:1 Girne - KKTC / Kyrenia - North Cyprus",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 35.333371,
+    "lng": 33.309918,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "buyaka",
+    "name": "İstanbul Buyaka Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Ümraniye",
+    "address": "Fatih Sultan Mehmet, Balkan Cd. Buyaka AVM, 34771 Ümraniye/İstanbul Buyaka AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.026627,
+    "lng": 29.127551,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "viaport",
+    "name": "İstanbul Viaport Vans Outlet",
+    "type": "outlet",
+    "city": "İstanbul",
+    "district": "Pendik",
+    "address": "Yenişehir, Dedepaşa Cd No:19, 34912 Pendik/İstanbul Viaport Asya AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 40.937848,
+    "lng": 29.326506,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Outlet ürünleri",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "optimum",
+    "name": "Optimum Vans Outlet",
+    "type": "outlet",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "address": "Yeni Sahra, Optimum AVM, Demokrasi Cd., 34746 Ataşehir/İstanbul, Türkiye",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 40.98875,
+    "lng": 29.08575,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Outlet ürünleri",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "rize",
+    "name": "Rize Şimal Vans Store",
+    "type": "store",
+    "city": "Rize",
+    "district": "Merkez",
+    "address": "Müftü, Atatürk Cd., 53020 Rize Merkez/Rize Rize Şimal AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.024327,
+    "lng": 40.532945,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "samsun",
+    "name": "Samsun Yeşilyurt Vans Store",
+    "type": "store",
+    "city": "Samsun",
+    "district": "Atakum",
+    "address": "Denizevleri, Atatürk Bl. No:156, 55200 Atakum/Samsun Samsun Yeşilyurt AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.330925,
+    "lng": 36.291566,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "trabzon",
+    "name": "Trabzon Forum Vans Store",
+    "type": "store",
+    "city": "Trabzon",
+    "district": "Ortahisar",
+    "address": "Kalkınma, 2. Sahil Yolu Cd No:101, 61200 Ortahisar/Trabzon Trabzon Forum AVM",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 40.999621,
+    "lng": 39.759988,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "vadistanbul",
+    "name": "Vadistanbul Vans Store",
+    "type": "store",
+    "city": "İstanbul",
+    "district": "Sarıyer",
+    "address": "Ayazağa Mah. Azerbaycan Cad. (Eski Cendere Cad.) No:3 Sarıyer / İstanbul Vadistanbul AVM Kat 2",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 41.107389,
+    "lng": 28.986714,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  },
+  {
+    "slug": "magusa",
+    "name": "Vans Gazi Mağusa / Famagusta Store",
+    "type": "store",
+    "city": "Gazimağusa",
+    "district": "Mağusa",
+    "address": "Ismet Inönü Bulvarı Gülseren Kavşağı Gazi Mağusa / Kuzey Kıbrıs / Famagusta, North Cyprus",
+    "phone": "0850 333 63 87",
+    "email": "online@vans.com",
+    "lat": 35.13425,
+    "lng": 33.922913,
+    "hours": [
+      {
+        "day": "Pazartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Salı",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Çarşamba",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Perşembe",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cuma",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Cumartesi",
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "day": "Pazar",
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "services": [
+      "Online sipariş teslim noktası",
+      "İade ve değişim"
+    ]
+  }
+]

@@ -1,0 +1,1090 @@
+{
+  "_aciklama": "Ücretsiz Unsplash Lisansı ile kullanılan fotoğraflar (https://unsplash.com/license). Hedef sitenin görselleri kullanılmaz. scripts/assign-photos.py bu kataloğu ürün ve sahne verisine işler.",
+  "products": [
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1670181830393-877c92daa0e3",
+      "note": "black old skool pair on wood"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1670181830277-e6db6b34cc3f",
+      "note": "pair on box"
+    },
+    {
+      "type": "low",
+      "color": "Gri",
+      "id": "photo-1618686081236-3ef081793aa6",
+      "note": "grey on teal"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1589312866743-e043e4a6e2b9",
+      "note": "close-up stripe"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1501813722636-45de2fe4f9b4",
+      "note": "on feet street"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1603994457622-63687030478a",
+      "note": "on feet"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1563183222-ff776d1076e1",
+      "note": "on feet terrace"
+    },
+    {
+      "type": "high",
+      "color": "Dama",
+      "id": "photo-1626379519421-36b5188a864e",
+      "note": "checker hi on rail"
+    },
+    {
+      "type": "high",
+      "color": "Dama",
+      "id": "photo-1626379530580-6a58c5cf1d5e",
+      "note": "checker hi pair"
+    },
+    {
+      "type": "low",
+      "color": "Dama",
+      "id": "photo-1650371177125-fa1ecb155bed",
+      "note": "checker held black bg"
+    },
+    {
+      "type": "high",
+      "color": "Siyah",
+      "id": "photo-1716661148246-603c6b6fafbe",
+      "note": "black sk8-hi on feet"
+    },
+    {
+      "type": "high",
+      "color": "Lacivert",
+      "id": "photo-1598808696556-4876c36d67d3",
+      "note": "navy hi close"
+    },
+    {
+      "type": "high",
+      "color": "Siyah",
+      "id": "photo-1619646176605-b7417fb53b1e",
+      "note": "black hi hanging red bg"
+    },
+    {
+      "type": "high",
+      "color": "Yeşil",
+      "id": "photo-1585940595491-8b40c808bbc1",
+      "note": "black/green hi teal laces"
+    },
+    {
+      "type": "high",
+      "color": "Mavi",
+      "id": "photo-1639161939986-d392ac1fad5c",
+      "note": "multicolor hi"
+    },
+    {
+      "type": "high",
+      "color": "Lacivert",
+      "id": "photo-1598808523232-98b73e76055f",
+      "note": "navy hi steps"
+    },
+    {
+      "type": "high",
+      "color": "Pembe",
+      "id": "photo-1580498934615-b2fc8b40dd3e",
+      "note": "pink knit hi"
+    },
+    {
+      "type": "high",
+      "color": "Beyaz",
+      "id": "photo-1704716416279-a78f2af17268",
+      "note": "white checker hi snow"
+    },
+    {
+      "type": "high",
+      "color": "Mor",
+      "id": "photo-1580498934961-1a0f3c7f5054",
+      "note": "purple pink hi"
+    },
+    {
+      "type": "high",
+      "color": "Mor",
+      "id": "photo-1589663114219-7240134f81d7",
+      "note": "black purple hi"
+    },
+    {
+      "type": "high",
+      "color": "Siyah",
+      "id": "photo-1566236485911-3bd1f07f9f7b",
+      "note": "black hi dark wood"
+    },
+    {
+      "type": "high",
+      "color": "Gri",
+      "id": "photo-1631746128995-7620093d47bf",
+      "note": "grey hi woman curb"
+    },
+    {
+      "type": "high",
+      "color": "Siyah",
+      "id": "photo-1621930997123-12b382615241",
+      "note": "black hi on track"
+    },
+    {
+      "type": "low",
+      "color": "Dama",
+      "id": "photo-1636594894147-30f082a3faeb",
+      "note": "checker slip pair on box"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1620324800051-f5a0a9ebbd61",
+      "note": "black low on feet"
+    },
+    {
+      "type": "slip",
+      "color": "Lacivert",
+      "id": "photo-1544441892-c22bce4dc3c8",
+      "note": "navy slip-on studio"
+    },
+    {
+      "type": "slip",
+      "color": "Beyaz",
+      "id": "photo-1546824950-98209667df24",
+      "note": "white slip on feet"
+    },
+    {
+      "type": "slip",
+      "color": "Siyah",
+      "id": "photo-1618949923357-590e2a7c47a8",
+      "note": "black skull slip held"
+    },
+    {
+      "type": "slip",
+      "color": "Dama",
+      "id": "photo-1602079269139-fb99f555d3b7",
+      "note": "checker slip brick"
+    },
+    {
+      "type": "slip",
+      "color": "Dama",
+      "id": "photo-1605896404796-d0a620d6f7b0",
+      "note": "checker slip grass"
+    },
+    {
+      "type": "slip",
+      "color": "Dama",
+      "id": "photo-1649964958815-40e2aa2093ea",
+      "note": "checker slip grass2"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1608454883429-cb31c212d0da",
+      "note": "black authentic close"
+    },
+    {
+      "type": "low",
+      "color": "Kırmızı",
+      "id": "photo-1792433927499-e8aea5df4a67",
+      "note": "red authentic tying"
+    },
+    {
+      "type": "low",
+      "color": "Pembe",
+      "id": "photo-1568283161776-f176c970bf12",
+      "note": "pink yellow green"
+    },
+    {
+      "type": "low",
+      "color": "Turuncu",
+      "id": "photo-1606296149205-69c6c18fa499",
+      "note": "orange green"
+    },
+    {
+      "type": "low",
+      "color": "Kırmızı",
+      "id": "photo-1514996242687-4d78a2f38ad4",
+      "note": "red low feet"
+    },
+    {
+      "type": "low",
+      "color": "Sarı",
+      "id": "photo-1542272605-15bd6a2bd4f4",
+      "note": "yellow/tan authentic studio"
+    },
+    {
+      "type": "low",
+      "color": "Siyah",
+      "id": "photo-1670181830389-48017c2798f1",
+      "note": "black pair shelf"
+    },
+    {
+      "type": "sandal",
+      "color": "Siyah",
+      "id": "photo-1793993534085-5d1ecbf1647a",
+      "note": "black slide woven"
+    },
+    {
+      "type": "sandal",
+      "color": "Siyah",
+      "id": "photo-1793993541212-79d531634527",
+      "note": "black slide sole"
+    },
+    {
+      "type": "sandal",
+      "color": "Turuncu",
+      "id": "photo-1781863065553-e2dfaf6c01a6",
+      "note": "colorful woven sandal grass"
+    },
+    {
+      "type": "tisort",
+      "color": "Beyaz",
+      "id": "photo-1581655353564-df123a1eb820",
+      "note": "white tee hanger"
+    },
+    {
+      "type": "tisort",
+      "color": "Siyah",
+      "id": "photo-1583743814966-8936f5b7be1a",
+      "note": "black tee hanger"
+    },
+    {
+      "type": "tisort",
+      "color": "Beyaz",
+      "id": "photo-1521572163474-6864f9cf17ab",
+      "note": "white tee on man"
+    },
+    {
+      "type": "tisort",
+      "color": "Beyaz",
+      "id": "photo-1651761179569-4ba2aa054997",
+      "note": "white tee flat"
+    },
+    {
+      "type": "tisort",
+      "color": "Siyah",
+      "id": "photo-1618354691373-d851c5c3a990",
+      "note": "black tee logo hanger"
+    },
+    {
+      "type": "tisort",
+      "color": "Bej",
+      "id": "photo-1783715209389-b8749dcd6777",
+      "note": "cream tee man red bg"
+    },
+    {
+      "type": "tisort",
+      "color": "Lacivert",
+      "id": "photo-1562157873-818bc0726f68",
+      "note": "folded tees"
+    },
+    {
+      "type": "tisort",
+      "color": "Siyah",
+      "id": "photo-1618453292459-53424b66bb6a",
+      "note": "black tee back print"
+    },
+    {
+      "type": "tisort",
+      "color": "Yeşil",
+      "id": "photo-1759572095329-1dcf9522762b",
+      "note": "light green tee"
+    },
+    {
+      "type": "tisort",
+      "color": "Yeşil",
+      "id": "photo-1523381294911-8d3cead13475",
+      "note": "green tees hanging"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Beyaz",
+      "id": "photo-1620799140188-3b2a02fd9a77",
+      "note": "white hoodie hanging"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Siyah",
+      "id": "photo-1680292783974-a9a336c10366",
+      "note": "black graphic hoodie"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Gri",
+      "id": "photo-1556821840-3a63f95609a7",
+      "note": "grey hoodie man"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Bej",
+      "id": "photo-1564557287817-3785e38ec1f5",
+      "note": "beige hoodie wall"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Mavi",
+      "id": "photo-1775836214303-416ff5ce9f81",
+      "note": "blue tracksuit"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Yeşil",
+      "id": "photo-1685354218016-3899c9ef79ad",
+      "note": "green butterfly hoodie"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Sarı",
+      "id": "photo-1609873814058-a8928924184a",
+      "note": "yellow skull hoodie"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Kahverengi",
+      "id": "photo-1578768079052-aa76e52ff62e",
+      "note": "brown hoodie stairs"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Beyaz",
+      "id": "photo-1620799140408-edc6dcb6d633",
+      "note": "white crew"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Siyah",
+      "id": "photo-1618354691551-44de113f0164",
+      "note": "black crew table"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Sarı",
+      "id": "photo-1774128089578-62b9454c0697",
+      "note": "yellow sweatshirt man"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Turuncu",
+      "id": "photo-1578587018452-892bacefd3f2",
+      "note": "orange crew woman"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Pembe",
+      "id": "photo-1565693413579-8ff3fdc1b03b",
+      "note": "pink hoodie"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Mor",
+      "id": "photo-1781935108662-9299bfb751bb",
+      "note": "purple sweatshirt woman"
+    },
+    {
+      "type": "sweatshirt",
+      "color": "Siyah",
+      "id": "photo-1499971856191-1a420a42b498",
+      "note": "black sweatshirts hangers"
+    },
+    {
+      "type": "pantolon",
+      "color": "Pembe",
+      "id": "photo-1594633312681-425c7b97ccd1",
+      "note": "pink joggers"
+    },
+    {
+      "type": "pantolon",
+      "color": "Yeşil",
+      "id": "photo-1548883354-7622d03aca27",
+      "note": "dark green cargo"
+    },
+    {
+      "type": "pantolon",
+      "color": "Bej",
+      "id": "photo-1776153627325-a5950e50b33a",
+      "note": "tan cargo woman"
+    },
+    {
+      "type": "pantolon",
+      "color": "Gri",
+      "id": "photo-1700676195086-81b936390de4",
+      "note": "grey cargo woman"
+    },
+    {
+      "type": "pantolon",
+      "color": "Pembe",
+      "id": "photo-1764568912406-67bbcfd752b5",
+      "note": "bright pink pants"
+    },
+    {
+      "type": "pantolon",
+      "color": "Mavi",
+      "id": "photo-1714143136372-ddaf8b606da7",
+      "note": "blue jeans white bg"
+    },
+    {
+      "type": "pantolon",
+      "color": "Mavi",
+      "id": "photo-1714143136367-7bb68f3f0669",
+      "note": "blue jeans back"
+    },
+    {
+      "type": "pantolon",
+      "color": "Lacivert",
+      "id": "photo-1714143164072-7646ef5cb24d",
+      "note": "dark jeans white bg"
+    },
+    {
+      "type": "pantolon",
+      "color": "Siyah",
+      "id": "photo-1718252540511-e958742e4165",
+      "note": "black jeans white bg"
+    },
+    {
+      "type": "ceket",
+      "color": "Siyah",
+      "id": "photo-1532332248682-206cc786359f",
+      "note": "black jacket man"
+    },
+    {
+      "type": "ceket",
+      "color": "Siyah",
+      "id": "photo-1510853851847-5c02796e8c8a",
+      "note": "black bomber woman"
+    },
+    {
+      "type": "ceket",
+      "color": "Kahverengi",
+      "id": "photo-1608976198709-5e70a09b9ff0",
+      "note": "brown jacket red wall"
+    },
+    {
+      "type": "ceket",
+      "color": "Siyah",
+      "id": "photo-1586231912972-d0970f9ce787",
+      "note": "black zip jacket"
+    },
+    {
+      "type": "ceket",
+      "color": "Kırmızı",
+      "id": "photo-1554201502-1c99ebd0c836",
+      "note": "red green puffer"
+    },
+    {
+      "type": "ceket",
+      "color": "Kırmızı",
+      "id": "photo-1776629255384-e754f1966457",
+      "note": "racing jacket"
+    },
+    {
+      "type": "ceket",
+      "color": "Lacivert",
+      "id": "photo-1771310972919-b91ef93d08ef",
+      "note": "varsity jackets"
+    },
+    {
+      "type": "sort",
+      "color": "Mavi",
+      "id": "photo-1591195853828-11db59a44f6b",
+      "note": "denim shorts flat"
+    },
+    {
+      "type": "sort",
+      "color": "Siyah",
+      "id": "photo-1667388624717-895854eea032",
+      "note": "black shorts mountain"
+    },
+    {
+      "type": "sort",
+      "color": "Gri",
+      "id": "photo-1598522325074-042db73aa4e6",
+      "note": "striped shorts woman"
+    },
+    {
+      "type": "canta",
+      "color": "Lacivert",
+      "id": "photo-1553062407-98eeb64c6a62",
+      "note": "navy backpack floor"
+    },
+    {
+      "type": "canta",
+      "color": "Bej",
+      "id": "photo-1765516833058-c322c800fee1",
+      "note": "beige backpack table"
+    },
+    {
+      "type": "canta",
+      "color": "Kırmızı",
+      "id": "photo-1622560480654-d96214fdc887",
+      "note": "red backpack wall"
+    },
+    {
+      "type": "canta",
+      "color": "Siyah",
+      "id": "photo-1581605405669-fcdf81165afa",
+      "note": "black backpack held"
+    },
+    {
+      "type": "canta",
+      "color": "Siyah",
+      "id": "photo-1680039211156-66c721b87625",
+      "note": "black backpack yellow bg"
+    },
+    {
+      "type": "canta",
+      "color": "Yeşil",
+      "id": "photo-1622260614153-03223fb72052",
+      "note": "green backpack rock"
+    },
+    {
+      "type": "canta",
+      "color": "Gri",
+      "id": "photo-1547949003-9792a18a2601",
+      "note": "grey brown backpack"
+    },
+    {
+      "type": "canta",
+      "color": "Beyaz",
+      "id": "photo-1574365569389-a10d488ca3fb",
+      "note": "white tote"
+    },
+    {
+      "type": "canta",
+      "color": "Bej",
+      "id": "photo-1544816155-12df9643f363",
+      "note": "beige tote"
+    },
+    {
+      "type": "canta",
+      "color": "Siyah",
+      "id": "photo-1578237493287-8d4d2b03591a",
+      "note": "black tote"
+    },
+    {
+      "type": "canta",
+      "color": "Yeşil",
+      "id": "photo-1763634708808-c56bf88021fd",
+      "note": "green tote"
+    },
+    {
+      "type": "bere",
+      "color": "Mavi",
+      "id": "photo-1648483092137-6e63796c8b06",
+      "note": "blue beanie rock"
+    },
+    {
+      "type": "corap",
+      "color": "Kırmızı",
+      "id": "photo-1778852532680-19be841dd3fd",
+      "note": "red sock floor"
+    },
+    {
+      "type": "bere",
+      "color": "Pembe",
+      "id": "photo-1576871337632-b9aef4c17ab9",
+      "note": "beanies black pink"
+    },
+    {
+      "type": "bere",
+      "color": "Bej",
+      "id": "photo-1775805043561-832a11d75870",
+      "note": "beige beanie man"
+    },
+    {
+      "type": "bere",
+      "color": "Sarı",
+      "id": "photo-1576529598261-96e376f6aabb",
+      "note": "yellow bobble beanie"
+    },
+    {
+      "type": "bere",
+      "color": "Siyah",
+      "id": "photo-1618354691792-d1d42acfd860",
+      "note": "black beanie white"
+    },
+    {
+      "type": "bere",
+      "color": "Yeşil",
+      "id": "photo-1510598969022-c4c6c5d05769",
+      "note": "green beanie woman"
+    },
+    {
+      "type": "bere",
+      "color": "Turuncu",
+      "id": "photo-1612887726773-e64e20cf08fe",
+      "note": "orange beanie hand"
+    },
+    {
+      "type": "bere",
+      "color": "Pembe",
+      "id": "photo-1761167474175-b15ad2a1573b",
+      "note": "pink beanie man"
+    },
+    {
+      "type": "bere",
+      "color": "Lacivert",
+      "id": "photo-1648483066215-e00f37a9e26f",
+      "note": "navy beanie rocks"
+    },
+    {
+      "type": "sapka",
+      "color": "Beyaz",
+      "id": "photo-1588850561407-ed78c282e89b",
+      "note": "white cap"
+    },
+    {
+      "type": "sapka",
+      "color": "Gri",
+      "id": "photo-1691256676359-20e5c6d4bc92",
+      "note": "white cap grey bg"
+    },
+    {
+      "type": "sapka",
+      "color": "Pembe",
+      "id": "photo-1777455163879-92852416eb36",
+      "note": "caps stack pink"
+    },
+    {
+      "type": "sapka",
+      "color": "Gri",
+      "id": "photo-1521369909029-2afed882baee",
+      "note": "grey cap"
+    },
+    {
+      "type": "sapka",
+      "color": "Turuncu",
+      "id": "photo-1560774358-d727658f457c",
+      "note": "orange cap"
+    },
+    {
+      "type": "sapka",
+      "color": "Bej",
+      "id": "photo-1759012036404-975090ca1f9a",
+      "note": "peach cap"
+    },
+    {
+      "type": "sapka",
+      "color": "Siyah",
+      "id": "photo-1523380744952-b7e00e6e2ffa",
+      "note": "black cap held"
+    },
+    {
+      "type": "corap",
+      "color": "Mavi",
+      "id": "photo-1585499583264-491df5142e83",
+      "note": "striped socks line"
+    },
+    {
+      "type": "corap",
+      "color": "Beyaz",
+      "id": "photo-1773385411245-a3def774aeaa",
+      "note": "white knee socks"
+    },
+    {
+      "type": "corap",
+      "color": "Yeşil",
+      "id": "photo-1640026199235-c24aa417b552",
+      "note": "green socks flat"
+    },
+    {
+      "type": "corap",
+      "color": "Mor",
+      "id": "photo-1615486364462-ef6363adbc18",
+      "note": "socks trio"
+    },
+    {
+      "type": "corap",
+      "color": "Sarı",
+      "id": "photo-1640025867572-f6b3a8410c81",
+      "note": "socks yellow bg"
+    },
+    {
+      "type": "corap",
+      "color": "Beyaz",
+      "id": "photo-1773837463640-e615246f7fa4",
+      "note": "white socks feet"
+    },
+    {
+      "type": "corap",
+      "color": "Gri",
+      "id": "photo-1730447153639-f559d50a91ec",
+      "note": "grey socks sneakers"
+    },
+    {
+      "type": "corap",
+      "color": "Pembe",
+      "id": "photo-1564379976409-79bd0786fff1",
+      "note": "pink yellow socks"
+    },
+    {
+      "type": "kemer",
+      "color": "Kahverengi",
+      "id": "photo-1664286074176-5206ee5dc878",
+      "note": "brown belt black"
+    },
+    {
+      "type": "kemer",
+      "color": "Kahverengi",
+      "id": "photo-1711443982852-b3df5c563448",
+      "note": "brown braided belts"
+    },
+    {
+      "type": "kemer",
+      "color": "Yeşil",
+      "id": "photo-1752386223406-b3d94092d790",
+      "note": "green belt"
+    },
+    {
+      "type": "kemer",
+      "color": "Siyah",
+      "id": "photo-1664286074240-d7059e004dff",
+      "note": "black belt close"
+    },
+    {
+      "type": "kid",
+      "color": "Mavi",
+      "id": "photo-1678192568478-9488ee55def6",
+      "note": "teal kids shoes bed"
+    },
+    {
+      "type": "kid",
+      "color": "Beyaz",
+      "id": "photo-1605523741177-cd660595c2cf",
+      "note": "white red kids grass"
+    },
+    {
+      "type": "kid",
+      "color": "Beyaz",
+      "id": "photo-1584564515943-b54cbb61836b",
+      "note": "white red baby"
+    },
+    {
+      "type": "kid",
+      "color": "Siyah",
+      "id": "photo-1605382165091-443eff32caf5",
+      "note": "black white kids low"
+    },
+    {
+      "type": "kid",
+      "color": "Mavi",
+      "id": "photo-1624958797025-b119e2fa2b53",
+      "note": "blue pink kids"
+    },
+    {
+      "type": "kid",
+      "color": "Pembe",
+      "id": "photo-1707013537977-90e0a6cfa484",
+      "note": "pink kids shoes"
+    },
+    {
+      "type": "kid",
+      "color": "Pembe",
+      "id": "photo-1766129486324-2d8894484750",
+      "note": "pink baby shoe"
+    },
+    {
+      "type": "sandal",
+      "color": "Yeşil",
+      "id": "photo-1622920799137-86c891159e44",
+      "note": "green slides"
+    },
+    {
+      "type": "sandal",
+      "color": "Bej",
+      "id": "photo-1627388484741-74dcc56ec343",
+      "note": "beige fluffy slides"
+    },
+    {
+      "type": "sandal",
+      "color": "Kahverengi",
+      "id": "photo-1625318880107-49baad6765fd",
+      "note": "black brown buckle sandals"
+    },
+    {
+      "type": "sandal",
+      "color": "Mavi",
+      "id": "photo-1620288091141-71640b6cd6f4",
+      "note": "blue slides"
+    },
+    {
+      "type": "sandal",
+      "color": "Beyaz",
+      "id": "photo-1633281651728-b7f0bd1f3eaa",
+      "note": "white slide court"
+    },
+    {
+      "type": "sandal",
+      "color": "Gri",
+      "id": "photo-1603487742131-4160ec999306",
+      "note": "grey slides"
+    }
+  ],
+  "scenes": {
+    "hero-kis": "photo-1484081064812-86e90e107fa8",
+    "hero-yeni": "photo-1553247407-23251ce81f59",
+    "hero-kaykay": "photo-1597019558926-3eef445fdf60",
+    "hero-outlet": "photo-1560858001-2a568c6ea1d7",
+    "promo-kids": "photo-1781369068097-32ba353516ec",
+    "promo-kareli": "photo-1626379530580-6a58c5cf1d5e",
+    "promo-hediye": "photo-1764773965801-72c3935bc229",
+    "cat-kadin": "photo-1784881212868-18702cdc8834",
+    "cat-erkek": "photo-1620283687963-4733dbf7359d",
+    "cat-cocuk": "photo-1596870230751-ebdfce98ec42",
+    "cat-kadin-ayakkabi": "photo-1631746128995-7620093d47bf",
+    "cat-erkek-ayakkabi": "photo-1670181830393-877c92daa0e3",
+    "cat-cocuk-ayakkabi": "photo-1678192568478-9488ee55def6",
+    "cat-kadin-giyim": "photo-1578587018452-892bacefd3f2",
+    "cat-erkek-giyim": "photo-1556821840-3a63f95609a7",
+    "cat-cocuk-giyim": "photo-1525507119028-ed4c629a60a3",
+    "cat-kadin-aksesuar": "photo-1576871337632-b9aef4c17ab9",
+    "cat-erkek-aksesuar": "photo-1553062407-98eeb64c6a62",
+    "cat-cocuk-aksesuar": "photo-1564379976409-79bd0786fff1",
+    "camp-yeni": "photo-1635650805023-f2529440b5aa",
+    "camp-vegan": "photo-1759572095329-1dcf9522762b",
+    "camp-outlet": "photo-1670181830277-e6db6b34cc3f",
+    "camp-kis": "photo-1625154869776-100eba31abbb",
+    "camp-kareli": "photo-1636594894147-30f082a3faeb",
+    "camp-cok-satan": "photo-1501813722636-45de2fe4f9b4",
+    "brand-classics": "photo-1589312866743-e043e4a6e2b9",
+    "brand-skate-pro": "photo-1765219272225-465c8e9f433c",
+    "brand-premium": "photo-1542272605-15bd6a2bd4f4",
+    "brand-kids-club": "photo-1624958797025-b119e2fa2b53",
+    "brand-kareli": "photo-1605896404796-d0a620d6f7b0",
+    "brand-her-hava": "photo-1632965551046-052f2d3394ca",
+    "brand-studio": "photo-1618924250113-e162305ac8cd",
+    "brand-arsiv": "photo-1563183222-ff776d1076e1",
+    "sport-kaykay": "photo-1723236900134-63561e5832b3",
+    "sport-sorf": "photo-1787894653068-bf1eeb927af4",
+    "sport-kar": "photo-1565992441121-4367c2967103",
+    "sport-bmx": "photo-1785975890568-61fcf32aeedf",
+    "gift-surpriz-misafir": "photo-1544816155-12df9643f363",
+    "gift-stil-ikonu-abla": "photo-1589742090907-b64224d1a7e7",
+    "gift-sporcu-sevgili": "photo-1499083773823-5000fa2b23e4",
+    "gift-sorfcu-dayi": "photo-1530870110042-98b2cb110834",
+    "gift-sehirli-anne": "photo-1484021377774-82f0a0673843",
+    "gift-sanatci-arkadas": "photo-1680292783974-a9a336c10366",
+    "gift-oyuncu-kardes": "photo-1550314124-301ca0b773ae",
+    "gift-minik-kasif": "photo-1584564515943-b54cbb61836b",
+    "gift-kitap-kurdu-teyze": "photo-1620799140188-3b2a02fd9a77",
+    "gift-kaykayci-kuzen": "photo-1765219272245-6e683e737628",
+    "gift-espri-ustasi-baba": "photo-1609873814058-a8928924184a",
+    "gift-enerjik-kardes": "photo-1784290624606-6163ff1be504",
+    "athlete-kaykay-1": "photo-1723236900134-63561e5832b3",
+    "athlete-kaykay-2": "photo-1765219272225-465c8e9f433c",
+    "athlete-kaykay-3": "photo-1597019558926-3eef445fdf60",
+    "athlete-kaykay-4": "photo-1569135579442-d37b7a0ea74e",
+    "athlete-kaykay-5": "photo-1784290624606-6163ff1be504",
+    "athlete-kaykay-6": "photo-1765219272245-6e683e737628",
+    "athlete-sorf-1": "photo-1787894653068-bf1eeb927af4",
+    "athlete-sorf-2": "photo-1530870110042-98b2cb110834",
+    "athlete-sorf-3": "photo-1773820681050-0a836221436a",
+    "athlete-sorf-4": "photo-1787894653068-bf1eeb927af4#zoom",
+    "athlete-sorf-5": "photo-1530870110042-98b2cb110834#zoom",
+    "athlete-sorf-6": "photo-1773820681050-0a836221436a#zoom",
+    "athlete-kar-1": "photo-1565992441121-4367c2967103",
+    "athlete-kar-2": "photo-1625154869776-100eba31abbb",
+    "athlete-kar-3": "photo-1760373899939-56721459abd8",
+    "athlete-kar-4": "photo-1565992441121-4367c2967103#zoom",
+    "athlete-kar-5": "photo-1625154869776-100eba31abbb#zoom",
+    "athlete-kar-6": "photo-1760373899939-56721459abd8#zoom",
+    "athlete-bmx-1": "photo-1785975890568-61fcf32aeedf",
+    "athlete-bmx-2": "photo-1594015197353-373334c20904",
+    "athlete-bmx-3": "photo-1510228957367-be4a85ea7509",
+    "athlete-bmx-4": "photo-1785975890568-61fcf32aeedf#zoom",
+    "athlete-bmx-5": "photo-1594015197353-373334c20904#zoom",
+    "athlete-bmx-6": "photo-1510228957367-be4a85ea7509#zoom"
+  },
+  "lifestyle": [
+    {
+      "tag": "-",
+      "id": "photo-1618225747659-433d5a5c6af7",
+      "note": "person skateboard sky"
+    },
+    {
+      "tag": "-",
+      "id": "photo-1560858001-2a568c6ea1d7",
+      "note": "sk8-hi lot tattoo"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1723236900134-63561e5832b3",
+      "note": "skater blue sky"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1765219272225-465c8e9f433c",
+      "note": "skatepark jump"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1597019558926-3eef445fdf60",
+      "note": "bowl sunset"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1569135579442-d37b7a0ea74e",
+      "note": "midair silhouette"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1784290624606-6163ff1be504",
+      "note": "aerial park"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1765219272245-6e683e737628",
+      "note": "palm skatepark"
+    },
+    {
+      "tag": "skate",
+      "id": "photo-1499083773823-5000fa2b23e4",
+      "note": "ollie"
+    },
+    {
+      "tag": "kadin",
+      "id": "photo-1784881212868-18702cdc8834",
+      "note": "woman sitting on skateboard sunglasses"
+    },
+    {
+      "tag": "kadin",
+      "id": "photo-1513462447748-c1d2dd474b1e",
+      "note": "woman white shirt skateboard"
+    },
+    {
+      "tag": "kadin",
+      "id": "photo-1660032109198-df76ae8bc13a",
+      "note": "woman sitting bench"
+    },
+    {
+      "tag": "erkek",
+      "id": "photo-1620283687963-4733dbf7359d",
+      "note": "man riding skateboard jeans"
+    },
+    {
+      "tag": "cocuk",
+      "id": "photo-1781369068097-32ba353516ec",
+      "note": "girl pink pants"
+    },
+    {
+      "tag": "erkek",
+      "id": "photo-1628030328071-538b251a4455",
+      "note": "man red jacket stairs"
+    },
+    {
+      "tag": "erkek",
+      "id": "photo-1635650804494-41f0ecefec22",
+      "note": "man glasses wall"
+    },
+    {
+      "tag": "cift",
+      "id": "photo-1635650805023-f2529440b5aa",
+      "note": "couple car"
+    },
+    {
+      "tag": "erkek",
+      "id": "photo-1550314124-301ca0b773ae",
+      "note": "man black cap"
+    },
+    {
+      "tag": "surf",
+      "id": "photo-1787894653068-bf1eeb927af4",
+      "note": "surfer wave"
+    },
+    {
+      "tag": "surf",
+      "id": "photo-1530870110042-98b2cb110834",
+      "note": "surfing"
+    },
+    {
+      "tag": "surf",
+      "id": "photo-1773820681050-0a836221436a",
+      "note": "waves sunset"
+    },
+    {
+      "tag": "snow",
+      "id": "photo-1565992441121-4367c2967103",
+      "note": "skier jump"
+    },
+    {
+      "tag": "snow",
+      "id": "photo-1625154869776-100eba31abbb",
+      "note": "snowboarder yellow"
+    },
+    {
+      "tag": "snow",
+      "id": "photo-1760373899939-56721459abd8",
+      "note": "snowboarder uphill"
+    },
+    {
+      "tag": "bmx",
+      "id": "photo-1785975890568-61fcf32aeedf",
+      "note": "bmx graffiti sunset"
+    },
+    {
+      "tag": "bmx",
+      "id": "photo-1594015197353-373334c20904",
+      "note": "bmx road"
+    },
+    {
+      "tag": "bmx",
+      "id": "photo-1510228957367-be4a85ea7509",
+      "note": "bmx silhouette"
+    },
+    {
+      "tag": "kis",
+      "id": "photo-1484081064812-86e90e107fa8",
+      "note": "woman blowing snow"
+    },
+    {
+      "tag": "kis",
+      "id": "photo-1484021377774-82f0a0673843",
+      "note": "woman blue jacket winter"
+    },
+    {
+      "tag": "kis",
+      "id": "photo-1764773965801-72c3935bc229",
+      "note": "woman laughing snowy forest"
+    },
+    {
+      "tag": "kis",
+      "id": "photo-1632965551046-052f2d3394ca",
+      "note": "woman arms up snow"
+    },
+    {
+      "tag": "kadin",
+      "id": "photo-1589742090907-b64224d1a7e7",
+      "note": "woman white tee jeans sitting"
+    },
+    {
+      "tag": "kadin",
+      "id": "photo-1618924250113-e162305ac8cd",
+      "note": "person black hoodie sitting"
+    },
+    {
+      "tag": "cift",
+      "id": "photo-1553247407-23251ce81f59",
+      "note": "two people caps"
+    },
+    {
+      "tag": "cocuk",
+      "id": "photo-1596870230751-ebdfce98ec42",
+      "note": "boy skateboard green jacket"
+    },
+    {
+      "tag": "giyim",
+      "id": "photo-1525507119028-ed4c629a60a3",
+      "note": "assorted clothes rack"
+    }
+  ]
+}

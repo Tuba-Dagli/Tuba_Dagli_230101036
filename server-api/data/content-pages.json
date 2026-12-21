@@ -1,0 +1,1187 @@
+[
+  {
+    "slug": "kaykay",
+    "title": "Kaykay",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Kaykay",
+        "to": null
+      }
+    ],
+    "sections": [
+      {
+        "id": "kaykay-hero",
+        "type": "hero",
+        "title": "Yeni Rowan Z3 ile Tanış",
+        "text": "Kaykay yaptığın herkes için bir tane var.",
+        "cta": "Alışverişe başla",
+        "image": "/images/kaykay/01-hero-rowan-z3.avif",
+        "video": null,
+        "poster": null,
+        "alt": "Rowan Z3 ayakkabılarıyla iki kaykaycı",
+        "to": "/koleksiyon/rowan-koleksiyonu",
+        "layout": "bottom-left",
+        "theme": "light",
+        "ctaStyle": "link",
+        "credit": [],
+        "aspect": null
+      },
+      {
+        "id": "kaykay-kartlar",
+        "type": "link-cards",
+        "label": "Bağlantılar",
+        "hoverUnderline": false,
+        "hoverTilt": false,
+        "links": [
+          {
+            "label": "Yeni Gelenler",
+            "to": "/koleksiyon/kaykay-yeni-gelenler"
+          },
+          {
+            "label": "Tüm Skate Ayakkabıları",
+            "to": "/koleksiyon/skate-koleksiyonu"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Skate Rowan Z3",
+            "to": "/koleksiyon/kaykay-skate-rowan-z3",
+            "image": "/images/kaykay/02-kart-skate-rowan-z3.avif",
+            "alt": "Kahverengi Rowan Z3 ile havada bir kaykaycı"
+          },
+          {
+            "title": "Skate Half Cab WaffleCup",
+            "to": "/koleksiyon/kaykay-skate-half-cab-wafflecup",
+            "image": "/images/kaykay/03-kart-skate-half-cab-wafflecup.avif",
+            "alt": "Kaykay ve kahverengi Half Cab WaffleCup ayakkabılar"
+          },
+          {
+            "title": "Skate Era WaffleCup",
+            "to": "/koleksiyon/kaykay-skate-era-wafflecup",
+            "image": "/images/kaykay/04-kart-skate-era-wafflecup.avif",
+            "alt": "Lacivert Era WaffleCup ayakkabılar"
+          }
+        ]
+      },
+      {
+        "id": "kaykay-skate-klasikleri",
+        "type": "video-banner",
+        "title": "Skate Klasikleri",
+        "cta": "Alışverişe Başla",
+        "to": "/spor/kaykay-skate-klasikleri",
+        "videos": [
+          {
+            "src": "/videos/kaykay/05-skate-klasikleri.mp4",
+            "poster": "/videos/kaykay/05-skate-klasikleri.jpg",
+            "label": "Kaykay üzerinde klasik Vans ayakkabılar"
+          }
+        ],
+        "underlineTitle": true,
+        "showProgress": false
+      },
+      {
+        "id": "kaykay-sporcular",
+        "type": "athlete-carousel",
+        "title": "Featured Athletes",
+        "columns": null,
+        "variant": "default",
+        "items": [
+          {
+            "name": "Zion Wright",
+            "label": "Zion Wright",
+            "image": "/images/kaykay/sporcular/01-sporcu.avif",
+            "instagram": "https://www.instagram.com/zionwright/",
+            "to": "/spor/kaykay-sporcu-1"
+          },
+          {
+            "name": "Arisa Trew",
+            "label": "Arisa Trew",
+            "image": "/images/kaykay/sporcular/02-sporcu.avif",
+            "instagram": "https://www.instagram.com/arisa_trew/",
+            "to": "/spor/kaykay-sporcu-2"
+          },
+          {
+            "name": "Basral Graito",
+            "label": "Basral Graito",
+            "image": "/images/kaykay/sporcular/03-sporcu.avif",
+            "instagram": "https://www.instagram.com/basralgraito/",
+            "to": "/spor/kaykay-sporcu-3"
+          },
+          {
+            "name": "Curren Caples",
+            "label": "Curren Caples",
+            "image": "/images/kaykay/sporcular/04-sporcu.avif",
+            "instagram": "https://www.instagram.com/currencaples/",
+            "to": "/spor/kaykay-sporcu-4"
+          },
+          {
+            "name": "Anthony Van Engelen",
+            "label": "Anthony Van Engelen",
+            "image": "/images/kaykay/sporcular/05-sporcu.avif",
+            "instagram": "https://www.instagram.com/ave/",
+            "to": "/spor/kaykay-sporcu-5"
+          },
+          {
+            "name": "Nelly Morville",
+            "label": "Nelly Morville",
+            "image": "/images/kaykay/sporcular/06-sporcu.avif",
+            "instagram": "https://www.instagram.com/n3ls0n___/",
+            "to": "/spor/kaykay-sporcu-6"
+          },
+          {
+            "name": "Etienne Gagné",
+            "label": "Etienne Gagné",
+            "image": "/images/kaykay/sporcular/07-sporcu.avif",
+            "instagram": "https://www.instagram.com/etiennnnnnnne/",
+            "to": "/spor/kaykay-sporcu-7"
+          },
+          {
+            "name": "Pedro Delfino",
+            "label": "Pedro Delfino",
+            "image": "/images/kaykay/sporcular/08-sporcu.avif",
+            "instagram": "https://www.instagram.com/_pedrodelfino66/",
+            "to": "/spor/kaykay-sporcu-8"
+          }
+        ]
+      },
+      {
+        "id": "kaykay-best-sellers",
+        "type": "product-shelf",
+        "title": "Best Sellers",
+        "label": "Ürünler",
+        "shortPrice": true,
+        "productIds": [
+          "kaykay-skate-slip-on-siyah-beyaz",
+          "kaykay-skate-old-skool-siyah-beyaz",
+          "kaykay-skate-old-skool-siyah",
+          "kaykay-skate-slip-on-siyah",
+          "kaykay-skate-old-skool-lacivert",
+          "kaykay-skate-sk8-hi-siyah-beyaz",
+          "kaykay-skate-half-cab-siyah-beyaz",
+          "kaykay-skate-authentic-siyah-beyaz",
+          "kaykay-skate-half-cab-siyah",
+          "kaykay-skate-old-skool-siyah-gum"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kaykay-skate-klasikleri",
+    "title": "Skate Klasikleri",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Skate Klasikleri",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-1",
+    "title": "Zion Wright",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Zion Wright",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-2",
+    "title": "Arisa Trew",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Arisa Trew",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-3",
+    "title": "Basral Graito",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Basral Graito",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-4",
+    "title": "Curren Caples",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Curren Caples",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-5",
+    "title": "Anthony Van Engelen",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Anthony Van Engelen",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-6",
+    "title": "Nelly Morville",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Nelly Morville",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-7",
+    "title": "Etienne Gagné",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Etienne Gagné",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "kaykay-sporcu-8",
+    "title": "Pedro Delfino",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Kaykay",
+        "to": "/spor/kaykay"
+      },
+      {
+        "label": "Pedro Delfino",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "bmx",
+    "title": "BMX",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "BMX",
+        "to": null
+      }
+    ],
+    "sections": [
+      {
+        "id": "bmx-hero",
+        "type": "hero",
+        "title": "Yeni BMX Proof\nWaffleCup",
+        "text": "En iyi BMX deneyimi için profesyoneller ile geliştirildi.",
+        "cta": "Alışverişe Başla",
+        "image": "/images/bmx/01-hero-bmx-proof-wafflecup.avif",
+        "video": null,
+        "poster": null,
+        "alt": "BMX bisikletiyle duvardan atlayan sürücü",
+        "to": "/urun/bmx-proof-wafflecup-black-black",
+        "layout": "bottom-left",
+        "theme": "light",
+        "ctaStyle": "link",
+        "credit": [],
+        "aspect": null
+      },
+      {
+        "id": "bmx-sporcular",
+        "type": "athlete-carousel",
+        "title": "Sporcularımız",
+        "columns": 3,
+        "variant": "default",
+        "items": [
+          {
+            "name": "Kevin Peraza",
+            "label": "Kevin Peraza",
+            "image": "/images/bmx/sporcular/01-sporcu.avif",
+            "instagram": "https://www.instagram.com/kevinperaza/",
+            "to": "/spor/bmx-sporcu-1"
+          },
+          {
+            "name": "Perris Benegas",
+            "label": "Perris Benegas",
+            "image": "/images/bmx/sporcular/02-sporcu.avif",
+            "instagram": "https://www.instagram.com/perrisbenegas/",
+            "to": "/spor/bmx-sporcu-2"
+          },
+          {
+            "name": "Courage Adams",
+            "label": "Courage Adams",
+            "image": "/images/bmx/sporcular/03-sporcu.avif",
+            "instagram": "https://www.instagram.com/courageadams/",
+            "to": "/spor/bmx-sporcu-3"
+          }
+        ]
+      },
+      {
+        "id": "bmx-sokaklarda-test-edildi",
+        "type": "video-banner",
+        "title": "Sokaklarda Test Edildi",
+        "cta": "BMX Koleksiyonunu Keşfet",
+        "to": "/koleksiyon/bmx-koleksiyonu",
+        "videos": [
+          {
+            "src": "/videos/bmx/03-sokaklarda-test-edildi.mp4",
+            "poster": "/videos/bmx/03-sokaklarda-test-edildi.jpg",
+            "label": "BMX rampasında bisiklet süren sürücü"
+          }
+        ],
+        "underlineTitle": false,
+        "showProgress": false
+      },
+      {
+        "id": "bmx-tisortler",
+        "type": "product-shelf",
+        "title": "",
+        "label": "BMX tişörtleri",
+        "shortPrice": false,
+        "productIds": [
+          "bmx-salton-loose-tisort-beyaz",
+          "bmx-vans-2-pack-tisort-beyaz",
+          "bmx-left-chest-ii-loose-tisort-bordo",
+          "bmx-vans-2-pack-tisort-siyah"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bmx-sporcu-1",
+    "title": "Kevin Peraza",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "BMX",
+        "to": "/spor/bmx"
+      },
+      {
+        "label": "Kevin Peraza",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "bmx-sporcu-2",
+    "title": "Perris Benegas",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "BMX",
+        "to": "/spor/bmx"
+      },
+      {
+        "label": "Perris Benegas",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "bmx-sporcu-3",
+    "title": "Courage Adams",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "BMX",
+        "to": "/spor/bmx"
+      },
+      {
+        "label": "Courage Adams",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow",
+    "title": "Snow",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": null
+      }
+    ],
+    "sections": [
+      {
+        "id": "snow-hero",
+        "type": "hero",
+        "title": "Snowboard Koleksiyonu",
+        "text": "",
+        "cta": "Tümünü Gör",
+        "image": "/images/snow/01-hero-snowboard-koleksiyonu.avif",
+        "video": null,
+        "poster": null,
+        "alt": "Karlı yamaçta snowboard yapan sporcu (siyah-beyaz)",
+        "to": "/koleksiyon/snowboard-koleksiyonu",
+        "layout": "right",
+        "theme": "dark",
+        "ctaStyle": "button",
+        "credit": [
+          "Cannon Cummins",
+          "Vans Snowboard Sporcusu"
+        ],
+        "aspect": "1920 / 901"
+      },
+      {
+        "id": "snow-medya",
+        "type": "media-trio",
+        "title": "Snow koleksiyonları",
+        "items": [
+          {
+            "kind": "image",
+            "title": "Kadın Koleksiyonu",
+            "titleTheme": "light",
+            "to": "/koleksiyon/snow-kadin-koleksiyonu",
+            "image": "/images/snow/02-kadin-koleksiyonu.avif",
+            "alt": "Kamyonetin önünde duran snowboard sporcusu",
+            "video": null,
+            "poster": null,
+            "label": "",
+            "credit": [
+              "Mia Brookes",
+              "Vans Snowboard Sporcusu"
+            ],
+            "creditAlign": "left"
+          },
+          {
+            "kind": "video",
+            "title": "",
+            "titleTheme": "light",
+            "to": null,
+            "image": null,
+            "alt": "",
+            "video": "/videos/snow/02-mia-brookes.mp4",
+            "poster": "/videos/snow/02-mia-brookes.jpg",
+            "label": "Snowboard botunun yakın çekim videosu",
+            "credit": [
+              "Mia Brookes",
+              "Vans Snowboard Sporcusu"
+            ],
+            "creditAlign": "left"
+          },
+          {
+            "kind": "image",
+            "title": "Progress Snowboard Botu",
+            "titleTheme": "light",
+            "to": null,
+            "image": "/images/snow/02-progress-snowboard-botu.avif",
+            "alt": "Karda yeşil-beyaz snowboard botunun kayışını bağlayan el",
+            "video": null,
+            "poster": null,
+            "label": "",
+            "credit": [],
+            "creditAlign": "left"
+          }
+        ]
+      },
+      {
+        "id": "snow-pisti-ele-gecir",
+        "type": "product-rail",
+        "title": "Pisti ele geçir",
+        "label": "Snowboard botları",
+        "productIds": [
+          "snow-aura-og-snowboard-botu",
+          "snow-invado-pro-snowboard-botu",
+          "snow-encore-og-snowboard-botu",
+          "snow-hi-standard-og-snowboard-botu",
+          "snow-encore-pro-2-0-snowboard-botu"
+        ],
+        "overrides": {
+          "snow-aura-og-snowboard-botu": {
+            "name": "Aura OG Snowboard Botu",
+            "image": "/images/snow/botlar/01-aura-og-snowboard-botu.avif"
+          },
+          "snow-invado-pro-snowboard-botu": {
+            "name": "Invado Pro Snowboard Botu",
+            "image": "/images/snow/botlar/02-invado-pro-snowboard-botu.avif"
+          },
+          "snow-encore-og-snowboard-botu": {
+            "name": "Encore OG Snowboard Botu",
+            "image": "/images/snow/botlar/03-encore-og-snowboard-botu.avif"
+          },
+          "snow-hi-standard-og-snowboard-botu": {
+            "name": "Hi-Standard OG Snowboard Botu",
+            "image": "/images/snow/botlar/04-hi-standard-og-snowboard-botu.avif"
+          },
+          "snow-encore-pro-2-0-snowboard-botu": {
+            "name": "Encore Pro 2.0 Snowboard Botu",
+            "image": "/images/snow/botlar/05-encore-pro-2-0-snowboard-botu.avif"
+          }
+        }
+      },
+      {
+        "id": "snow-medya-2",
+        "type": "media-trio",
+        "title": "Snow erkek koleksiyonu",
+        "items": [
+          {
+            "kind": "image",
+            "title": "Erkek Koleksiyonu",
+            "titleTheme": "dark",
+            "to": "/koleksiyon/snow-erkek-koleksiyonu",
+            "image": "/images/snow/04-erkek-koleksiyonu.avif",
+            "alt": "Snowboard botlarını taşıyan sporcu",
+            "video": null,
+            "poster": null,
+            "label": "",
+            "credit": [
+              "Ryo Aizawa",
+              "Vans Snowboard Sporcusu"
+            ],
+            "creditAlign": "center"
+          },
+          {
+            "kind": "video",
+            "title": "",
+            "titleTheme": "light",
+            "to": null,
+            "image": null,
+            "alt": "",
+            "video": "/videos/snow/04-ryo-aizawa.mp4",
+            "poster": "/videos/snow/04-ryo-aizawa.jpg",
+            "label": "Karlı sokakta yürüyen snowboard sporcusu videosu",
+            "credit": [
+              "Ryo Aizawa",
+              "Vans Snowboard Sporcusu"
+            ],
+            "creditAlign": "center"
+          },
+          {
+            "kind": "image",
+            "title": "Super Standard Snowboard\nBotu",
+            "titleTheme": "light",
+            "to": "/urun/snow-super-standard-snowboard-botu-black-snake",
+            "image": "/images/snow/04-super-standard-snowboard-botu.avif",
+            "alt": "Karda siyah snowboard botunun bağcığını bağlayan eller",
+            "video": null,
+            "poster": null,
+            "label": "",
+            "credit": [],
+            "creditAlign": "left"
+          }
+        ]
+      },
+      {
+        "id": "snow-modele-gore-kesfet",
+        "type": "section-heading",
+        "title": "Modele Göre Keşfet"
+      },
+      {
+        "id": "snow-modeller",
+        "type": "model-cards",
+        "label": "Modele göre snowboard botları",
+        "items": [
+          {
+            "title": "Aura",
+            "to": "/koleksiyon/snow-model-aura",
+            "image": "/images/snow/modeller/01-aura.avif",
+            "alt": "Aura snowboard botu"
+          },
+          {
+            "title": "Hi-Standard",
+            "to": "/koleksiyon/snow-model-hi-standard",
+            "image": "/images/snow/modeller/02-hi-standard.avif",
+            "alt": "Hi-Standard snowboard botu"
+          },
+          {
+            "title": "Encore",
+            "to": "/koleksiyon/snow-model-encore",
+            "image": "/images/snow/modeller/03-encore.avif",
+            "alt": "Encore snowboard botu"
+          },
+          {
+            "title": "Invado",
+            "to": "/koleksiyon/snow-model-invado",
+            "image": "/images/snow/modeller/04-invado.avif",
+            "alt": "Invado snowboard botu"
+          }
+        ]
+      },
+      {
+        "id": "snow-sporcular",
+        "type": "athlete-carousel",
+        "title": "Sporcularımız",
+        "columns": null,
+        "variant": "bleed",
+        "items": [
+          {
+            "name": "Mia Brookes",
+            "label": "Mia Brookes",
+            "image": "/images/snow/sporcular/01-sporcu.avif",
+            "instagram": "https://www.instagram.com/mia_brookes/",
+            "to": "/spor/snow-sporcu-1"
+          },
+          {
+            "name": "Rene Rinnekangas",
+            "label": "Rene Rinnekangas",
+            "image": "/images/snow/sporcular/02-sporcu.avif",
+            "instagram": "https://www.instagram.com/renerinnekangas/",
+            "to": "/spor/snow-sporcu-2"
+          },
+          {
+            "name": "Jill Perkins",
+            "label": "Jill Perkins",
+            "image": "/images/snow/sporcular/03-sporcu.avif",
+            "instagram": "https://www.instagram.com/jill_perkins/",
+            "to": "/spor/snow-sporcu-3"
+          },
+          {
+            "name": "Benny Urban",
+            "label": "Benny Urban",
+            "image": "/images/snow/sporcular/04-sporcu.avif",
+            "instagram": "https://www.instagram.com/b_urbs/",
+            "to": "/spor/snow-sporcu-4"
+          },
+          {
+            "name": "Jake Kuzyk",
+            "label": "Jake Kuzyk",
+            "image": "/images/snow/sporcular/05-sporcu.avif",
+            "instagram": "https://www.instagram.com/jakekuzyk/",
+            "to": "/spor/snow-sporcu-5"
+          },
+          {
+            "name": "Ivika Jurgenson",
+            "label": "Ivika Jurgenson",
+            "image": "/images/snow/sporcular/06-sporcu.avif",
+            "instagram": "https://www.instagram.com/ivikajuergenson/",
+            "to": "/spor/snow-sporcu-6"
+          }
+        ]
+      },
+      {
+        "id": "snow-e-bulten",
+        "type": "newsletter",
+        "title": "Tüm Yeniliklerden Haberdar Ol",
+        "subtitle": [
+          "Yeni gelenler, koleksiyonlar ve ilk siparişine özel %15 indirim -",
+          "anında mail kutunda."
+        ],
+        "formTitle": "Email Listemize Katıl",
+        "formText": "Ürünlere dair haberleri ve güncellemeleri al",
+        "placeholder": "E-posta Adresi *",
+        "consentBefore": "E-posta aracılığıyla ticari elektronik ileti gönderilmesine izin veriyorum. Daha fazla bilgi için ",
+        "consentLink": "KVKK Aydınlatma Metni",
+        "consentAfter": "’ni inceleyebilirsin.*",
+        "button": "Kayıt Ol"
+      }
+    ]
+  },
+  {
+    "slug": "snow-sporcu-1",
+    "title": "Mia Brookes",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Mia Brookes",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow-sporcu-2",
+    "title": "Rene Rinnekangas",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Rene Rinnekangas",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow-sporcu-3",
+    "title": "Jill Perkins",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Jill Perkins",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow-sporcu-4",
+    "title": "Benny Urban",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Benny Urban",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow-sporcu-5",
+    "title": "Jake Kuzyk",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Jake Kuzyk",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "snow-sporcu-6",
+    "title": "Ivika Jurgenson",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Snow",
+        "to": "/spor/snow"
+      },
+      {
+        "label": "Ivika Jurgenson",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "sorf",
+    "title": "Sörf",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Sörf",
+        "to": null
+      }
+    ],
+    "sections": [
+      {
+        "id": "sorf-hero",
+        "type": "hero",
+        "title": "Yeni UltraRange™ 2.0",
+        "text": "Tüm zeminlerde. Tüm stillerde. Daima hareket etmek için.",
+        "cta": "Alışverişe Başla",
+        "image": null,
+        "video": "/videos/surf/01-hero-ultrarange-2-0.mp4",
+        "poster": "/videos/surf/01-hero-ultrarange-2-0.jpg",
+        "alt": "Sörf tahtalarıyla yürüyen insanlar ve hızla geçen bir araç",
+        "to": "/koleksiyon/sorf-ultrarange",
+        "layout": "bottom-left",
+        "theme": "light",
+        "ctaStyle": "link",
+        "credit": [],
+        "aspect": null
+      },
+      {
+        "id": "sorf-koleksiyonlar",
+        "type": "link-cards",
+        "label": "Sörf bağlantıları",
+        "hoverUnderline": false,
+        "hoverTilt": true,
+        "links": [
+          {
+            "label": "Sörf Koleksiyonu",
+            "to": "/koleksiyon/sorf-koleksiyonu"
+          },
+          {
+            "label": "Şortlar",
+            "to": "/koleksiyon/sorf-sortlar"
+          },
+          {
+            "label": "Sandalet ve Terlik",
+            "to": "/koleksiyon/sorf-sandalet-ve-terlik"
+          }
+        ],
+        "cards": [
+          {
+            "title": "Crosspath XC",
+            "to": "/koleksiyon/sorf-crosspath-xc",
+            "image": "/images/surf/02-kart-crosspath-xc.avif",
+            "alt": "Sörf tahtasının yanında gri Crosspath XC ayakkabılar"
+          },
+          {
+            "title": "Crosspath",
+            "to": "/koleksiyon/sorf-crosspath",
+            "image": "/images/surf/03-kart-crosspath.avif",
+            "alt": "Elde tutulan turuncu Crosspath ayakkabılar"
+          },
+          {
+            "title": "UltraRange",
+            "to": "/koleksiyon/sorf-ultrarange",
+            "image": "/images/surf/04-kart-ultrarange.avif",
+            "alt": "Kayalık zeminde açık gri UltraRange ayakkabılar"
+          }
+        ]
+      },
+      {
+        "id": "sorf-sansini-dene",
+        "type": "video-banner",
+        "title": "Şansını Dene",
+        "cta": "Sörf Koleksiyonunu Keşfet",
+        "to": "/koleksiyon/sorf-koleksiyonu",
+        "videos": [
+          {
+            "src": "/videos/surf/05-sansini-dene.mp4",
+            "poster": "/videos/surf/05-sansini-dene.jpg",
+            "label": "Dalganın üstünde havada dönüş yapan sörfçü"
+          }
+        ],
+        "underlineTitle": false,
+        "showProgress": true
+      },
+      {
+        "id": "sorf-sporcular",
+        "type": "athlete-carousel",
+        "title": "Sporcularımız",
+        "columns": null,
+        "variant": "edge",
+        "items": [
+          {
+            "name": "Holly Wawn",
+            "label": "Holly Wawn",
+            "image": "/images/surf/sporcular/01-sporcu.avif",
+            "instagram": "https://www.instagram.com/hollywawn/",
+            "to": "/spor/sorf-sporcu-1"
+          },
+          {
+            "name": "Grant Noble",
+            "label": "Grant Noble",
+            "image": "/images/surf/sporcular/02-sporcu.avif",
+            "instagram": "https://www.instagram.com/grantnoble_/",
+            "to": "/spor/sorf-sporcu-2"
+          },
+          {
+            "name": "Chelsea Woody",
+            "label": "Chelsea Woody",
+            "image": "/images/surf/sporcular/03-sporcu.avif",
+            "instagram": "https://www.instagram.com/chel.bythe.sea/",
+            "to": "/spor/sorf-sporcu-3"
+          },
+          {
+            "name": "Pua Desoto",
+            "label": "Pua Desoto",
+            "image": "/images/surf/sporcular/04-sporcu.avif",
+            "instagram": "https://www.instagram.com/puadesoto/",
+            "to": "/spor/sorf-sporcu-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sorf-sporcu-1",
+    "title": "Holly Wawn",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Sörf",
+        "to": "/spor/sorf"
+      },
+      {
+        "label": "Holly Wawn",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "sorf-sporcu-2",
+    "title": "Grant Noble",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Sörf",
+        "to": "/spor/sorf"
+      },
+      {
+        "label": "Grant Noble",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "sorf-sporcu-3",
+    "title": "Chelsea Woody",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Sörf",
+        "to": "/spor/sorf"
+      },
+      {
+        "label": "Chelsea Woody",
+        "to": null
+      }
+    ],
+    "sections": []
+  },
+  {
+    "slug": "sorf-sporcu-4",
+    "title": "Pua Desoto",
+    "breadcrumb": [
+      {
+        "label": "Anasayfa",
+        "to": "/"
+      },
+      {
+        "label": "Aksiyon Sporları",
+        "to": null
+      },
+      {
+        "label": "Sörf",
+        "to": "/spor/sorf"
+      },
+      {
+        "label": "Pua Desoto",
+        "to": null
+      }
+    ],
+    "sections": []
+  }
+]
