@@ -13,11 +13,38 @@ function updateBp(): void {
   const width = window.innerWidth
   bp.value = width >= 1024 ? 'd' : width >= 768 ? 't' : 'm'
 }
+const root = ref<HTMLElement | null>(null)
+const heroEl = ref<HTMLVideoElement | null>(null)
+let heroTimer: ReturnType<typeof setTimeout> | undefined
+
+// SSR'dan gelen <video autoplay muted> bazı tarayıcılarda kendiliğinden başlamaz:
+// sessize alıp elle oynatırız. Kapak videosu 8 sn içinde yüklenemezse yerel kopyaya geçilir.
+function playAll(): void {
+  root.value?.querySelectorAll('video').forEach((video) => {
+    video.muted = true
+    video.play().catch(() => undefined)
+  })
+}
+function watchHero(): void {
+  clearTimeout(heroTimer)
+  if (heroFailed.value) return
+  heroTimer = setTimeout(() => {
+    if ((heroEl.value?.readyState ?? 0) < 2) heroFailed.value = true
+  }, 8000)
+}
+
 onMounted(() => {
   updateBp()
   window.addEventListener('resize', updateBp)
+  nextTick(() => {
+    playAll()
+    watchHero()
+  })
 })
-onBeforeUnmount(() => window.removeEventListener('resize', updateBp))
+onBeforeUnmount(() => {
+  window.removeEventListener('resize', updateBp)
+  clearTimeout(heroTimer)
+})
 
 const heroFailed = ref(false)
 const heroSrc = computed(() => {
@@ -27,6 +54,15 @@ const heroSrc = computed(() => {
 })
 const cardVideo = (card: GiftCard): string =>
   (bp.value === 'd' ? card.video : bp.value === 't' ? card.videoTablet : card.videoMobile) ?? card.video ?? ''
+
+watch(heroSrc, () => nextTick(() => {
+  playAll()
+  watchHero()
+}))
+
+// CDN videosu/görseli açılmazsa kartta o kişinin yerel kombin fotoğrafı gösterilir
+const lookImage = (card: GiftCard): string =>
+  props.guide.looks.find((look) => card.to.endsWith(`/${look.slug}`))?.image ?? ''
 
 const failed = ref<Record<string, boolean>>({})
 const hide = (key: string): void => {
@@ -49,10 +85,11 @@ const accordions = computed(() => [
 </script>
 
 <template>
-  <div class="gift">
+  <div ref="root" class="gift">
     <!-- KAPAK VİDEOSU -->
     <section class="gift-hero" aria-label="Yılbaşı hediye rehberi">
       <video
+        ref="heroEl"
         :key="heroSrc"
         class="gift-hero__video"
         :src="heroSrc"
@@ -63,6 +100,7 @@ const accordions = computed(() => [
         preload="auto"
         aria-hidden="true"
         @error="heroFailed = true"
+        @loadeddata="playAll"
       ></video>
       <h1 class="gift-hero__title">
         <a href="#lpg-intro" @click.prevent="scrollTo('lpg-intro')">Yılbaşı hediye rehberi</a>
@@ -128,6 +166,7 @@ const accordions = computed(() => [
               v-if="card.video && !failed[`c${card.n}`]"
               :key="cardVideo(card)"
               :src="cardVideo(card)"
+              :poster="lookImage(card) || undefined"
               autoplay
               muted
               loop
@@ -140,6 +179,7 @@ const accordions = computed(() => [
               <source media="(min-width: 768px)" :srcset="card.image" />
               <img :src="card.imageMobile ?? card.image" :alt="card.title" loading="lazy" @error="hide(`c${card.n}`)" />
             </picture>
+            <img v-else-if="lookImage(card)" class="gift-card__fallback" :src="lookImage(card)" :alt="card.title" loading="lazy" />
           </NuxtLink>
           <div class="gift-card__body">
             <h3 class="gift-card__title"><NuxtLink :to="card.to">{{ card.title }}</NuxtLink></h3>
@@ -349,6 +389,7 @@ const accordions = computed(() => [
 }
 .gift-card__media { display: block; }
 .gift-card__media video,
+.gift-card__media .gift-card__fallback,
 .gift-card__media img {
   display: block;
   width: 100%;
