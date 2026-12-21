@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: koyu zeminde yan yana eşit medya kartları (ilk ödevdeki MediaTrio; Snow › Kadın Koleksiyonu / video / …).
+// Organism: koyu zeminde yan yana eşit medya kartları (Snow › Kadın Koleksiyonu / video / …).
 // Kart görsel ya da sessiz video olabilir; başlık üst ortada, künye altta. Video kartında alt ortada ilerleme
 // çubuğu, sağ altta oynat/duraklat düğmesi vardır. Hedefi olan kartın tamamı tıklanabilir.
 import type { MediaTrioSection } from '~/types'

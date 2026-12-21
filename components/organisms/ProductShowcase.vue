@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: koyu zeminde başlıklı, yatay kaydırmalı büyük ürün kartları (ilk ödevdeki ProductRail; Snow › "Pisti ele geçir").
+// Organism: koyu zeminde başlıklı, yatay kaydırmalı büyük ürün kartları (Snow › "Pisti ele geçir").
 // Kart: dikey ürün görseli + altında altı çizili ürün adı (fiyat yazılmaz). Fareyle üstüne gelince kalp ve "+" görünür.
 import type { ProductShowcaseSection } from '~/types'
 

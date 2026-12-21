@@ -1,7 +1,7 @@
 // Nuxt yapılandırması — render modu dağılımı (routeRules) README'deki tabloyla aynıdır.
 import { readFileSync } from 'node:fs'
 
-// İlk ödevden aktarılan bilgi tabanı ve sözleşme sayfalarının adları (prerender listesi için)
+// Veri dosyalarından aktarılan bilgi tabanı ve sözleşme sayfalarının adları (prerender listesi için)
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf-8')) as T
 const HELP_SLUGS = readJson<{ nav: Array<{ slug: string; children?: Array<{ slug: string }> }> }>('./content/help-center.json').nav.flatMap(
   (item) => [item.slug, ...(item.children ?? []).map((child) => child.slug)]

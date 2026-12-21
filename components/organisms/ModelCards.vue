@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: beyaz zeminde yatay kaydırmalı model kartları (ilk ödevdeki ModelCards; Snow › "Modele Göre Keşfet").
+// Organism: beyaz zeminde yatay kaydırmalı model kartları (Snow › "Modele Göre Keşfet").
 // Kart: krem zeminli görsel + altında ortalanmış model adı; fareyle gelince adın altında çizgi belirir.
 // Masaüstünde 4 kart yan yana sığar; dar ekranda kaydırılır.
 import type { ModelCardsSection } from '~/types'

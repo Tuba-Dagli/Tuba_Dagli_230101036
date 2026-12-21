@@ -1,6 +1,6 @@
 <script setup lang="ts">
-// Bilgi tabanı sayfası (SSG — build sırasında üretilir). İlk ödevdeki düzen: solda bilgi tabanı menüsü, sağda içerik.
-// Aynı içerik /bilgi/kampanya adresinde de açılır. Metin: content/help-center.json (ilk ödevden aktarılır)
+// Bilgi tabanı sayfası (SSG — build sırasında üretilir). Orijinal sitedeki düzen: solda bilgi tabanı menüsü, sağda içerik.
+// Aynı içerik /bilgi/kampanya adresinde de açılır. Metin: content/help-center.json (scripts/veri-aktar.mjs ile üretilir)
 import { labelOf } from '~/content/help-center'
 
 usePageSeo({

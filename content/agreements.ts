@@ -1,4 +1,4 @@
-// Kullanıcı Sözleşmeleri (ilk ödevin data/agreements.js dosyasından scripts/import-first-project.mjs ile aktarılır).
+// Kullanıcı Sözleşmeleri (data/agreements.js veri dosyasından scripts/veri-aktar.mjs ile aktarılır).
 import type { AgreementsData } from '~/types'
 import raw from './agreements.json'
 

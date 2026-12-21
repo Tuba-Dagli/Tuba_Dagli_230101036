@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: yatay kaydırmalı sporcu kartları (ilk ödevdeki AthleteCarousel).
+// Organism: yatay kaydırmalı sporcu kartları.
 // Sporcunun Instagram hesabı varsa kart o hesabı yeni sekmede açar; yoksa sporcu sayfasını açar.
 // variant: 'default' (Kaykay/BMX: sağ üstte yuvarlak oklar), 'bleed' (Snow: kenardan kenara, oklar iki yanda),
 // 'edge' (Sörf: kartlar sol kenardan başlar). columns: ekranda yan yana tam görünen kart sayısı.

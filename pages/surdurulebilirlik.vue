@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Sürdürülebilirlik (SSG): ilk ödevdeki düzen — kahraman, UltraRange NeoVR3, Checkerboard Globe materyalleri,
+// Sürdürülebilirlik (SSG): orijinal sitedeki düzen — kahraman, UltraRange NeoVR3, Checkerboard Globe materyalleri,
 // teknoloji ve hedefler; altta bölümlere kaydıran sabit yeşil şerit.
 usePageSeo({
   title: 'Sürdürülebilirlik',

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Kullanıcı Sözleşmeleri (SSG): ilk ödevdeki #/sozlesmeler/<sayfa> görünümü.
+// Kullanıcı Sözleşmeleri (SSG): orijinal sitedeki sözleşme sayfaları.
 // Bilinmeyen sayfa adı KVKK Aydınlatma Metni'ni açar. Metin: content/agreements.json
 import { AGREEMENTS, resolveAgreementSlug } from '~/content/agreements'
 

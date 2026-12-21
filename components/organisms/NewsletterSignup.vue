@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: beyaz zeminde ortalanmış e-bülten kayıt bölümü (ilk ödevdeki NewsletterSignup; Snow sayfasının son bölümü).
+// Organism: beyaz zeminde ortalanmış e-bülten kayıt bölümü (Snow sayfasının son bölümü).
 // Yalnızca arayüzdür: e-posta hiçbir yere gönderilmez ve saklanmaz. E-posta biçimi ve izin kutusu kontrol edilir,
 // sonuç formun altında yazılır. "KVKK Aydınlatma Metni" sitenin kendi KVKK sayfasını açar.
 import type { NewsletterSection } from '~/types'

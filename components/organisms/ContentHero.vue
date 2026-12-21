@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: içerik sayfasının tam genişlik kahraman alanı (ilk ödevdeki PageHero).
+// Organism: içerik sayfasının tam genişlik kahraman alanı.
 // Görsel ya da sessiz video + sol altta (veya sağda) büyük başlık, açıklama ve bağlantı.
 // Hedef verilirse kahramanın tamamı tıklanabilir olur. Görsel yoksa nötr bir yuva gösterilir.
 import type { HeroSection } from '~/types'

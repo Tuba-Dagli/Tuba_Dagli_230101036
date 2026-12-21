@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Liste sayfası (SSR): ilk ödevden aktarılan menü sayfaları (Kışa Hazır, Kadın › Kaykay, Outlet …).
+// Liste sayfası (SSR): veri dosyalarından aktarılan menü sayfaları (Kışa Hazır, Kadın › Kaykay, Outlet …).
 // Hedef sitedeki gibi breadcrumb, başlık, "Filtrele" + ürün sayısı ve 3 sütunlu ızgara; ürünler sayfadaki sırayla gelir.
 import type { ApiResponse, CollectionSummary } from '~/types'
 

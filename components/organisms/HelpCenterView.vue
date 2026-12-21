@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: Bilgi tabanı (ilk ödevdeki HelpCenterPage; orijinal Vans TR yardım sayfaları düzeni).
+// Organism: Bilgi tabanı (orijinal Vans TR yardım sayfaları düzeni).
 // Solda menü, sağda içerik: iletisim → iletişim kartları, kampanya → kampanya koşulları (açılır bölümler),
 // *-beden-tablosu → beden tabloları (in/cm), sss → konu listesi, SSS alt sayfaları → soru-cevap,
 // islem-rehberi → İşlem Rehberi ve bilgi bankasında arama.

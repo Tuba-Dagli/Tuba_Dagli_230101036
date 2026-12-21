@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Bilgi tabanı (SSG): ilk ödevdeki #/bilgi/<sayfa> görünümü — iletişim, kampanya, beden tabloları, SSS ve İşlem Rehberi.
+// Bilgi tabanı (SSG): orijinal sitedeki bilgi tabanı sayfaları — iletişim, kampanya, beden tabloları, SSS ve İşlem Rehberi.
 // Bilinmeyen sayfa adı iletişim sayfasını açar. Metin: content/help-center.json
 import { labelOf, resolveHelpSlug } from '~/content/help-center'
 

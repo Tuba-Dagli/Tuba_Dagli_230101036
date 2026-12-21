@@ -31,7 +31,7 @@ export interface TileItem {
 }
 
 // ---- Bölüm bölüm kurulan içerik sayfaları (Aksiyon Sporları › Kaykay, BMX, Snow, Sörf) ----
-// Veri ilk ödevden aktarılır (scripts/import-first-project.mjs → server-api/data/content-pages.json).
+// Veri veri dosyalarından aktarılır (scripts/veri-aktar.mjs → server-api/data/content-pages.json).
 
 export interface LinkItem {
   label: string
@@ -193,7 +193,7 @@ export interface ContentPage {
   sections: ContentSection[]
 }
 
-// ---- Yılbaşı Hediye Rehberi (ilk ödevden aktarılır → server-api/data/gift-guide.json) ----
+// ---- Yılbaşı Hediye Rehberi (veri dosyalarından aktarılır → server-api/data/gift-guide.json) ----
 
 /** Metin parçası: düz yazı ya da site içi bağlantı */
 export interface TextPart {
@@ -272,7 +272,7 @@ export type RichPart = string | RichLink
 /** Bir satır: tek parça ya da parçalar dizisi */
 export type RichLine = RichPart | RichPart[]
 
-// ---- Bilgi tabanı (ilk ödevin data/helpCenter.js dosyası → content/help-center.json) ----
+// ---- Bilgi tabanı (data/helpCenter.js veri dosyası → content/help-center.json) ----
 
 export interface HelpNavItem {
   slug: string
@@ -328,7 +328,7 @@ export interface HelpCenterData {
   guideSections: HelpGuideSection[]
 }
 
-// ---- Kullanıcı Sözleşmeleri (ilk ödevin data/agreements.js dosyası → content/agreements.json) ----
+// ---- Kullanıcı Sözleşmeleri (data/agreements.js veri dosyası → content/agreements.json) ----
 
 export interface LegalTable {
   head: string[]
@@ -374,7 +374,7 @@ export interface AgreementsData {
   pages: Record<string, LegalPage>
 }
 
-// ---- Hakkımızda (ilk ödevin data/hakkimizda.js dosyası → content/about.json) ----
+// ---- Hakkımızda (data/hakkimizda.js veri dosyası → content/about.json) ----
 
 /** Yıl bölümündeki blok: paragraf, büyük görsel, yan yana görseller ya da solda küçük görsel + metin */
 export interface AboutBlock {

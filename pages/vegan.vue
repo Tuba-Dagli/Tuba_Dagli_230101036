@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Vegan (SSG): ilk ödevdeki düzen — tam genişlik siyah-beyaz fotoğraf ve "VANS AYAKKABILAR VEGAN MI?" metni.
+// Vegan (SSG): orijinal sitedeki düzen — tam genişlik siyah-beyaz fotoğraf ve "VANS AYAKKABILAR VEGAN MI?" metni.
 usePageSeo({
   title: 'Vans Ayakkabılar Vegan mı?',
   description: 'Vans ayakkabılarda kullanılan materyaller ve hayvansal ürün içermeyen modeller hakkında bilgi.',

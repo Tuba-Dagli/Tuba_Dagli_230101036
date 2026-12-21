@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Mağaza bulucu (SSR): ilk ödevdeki "Yakınındaki Mağazaları Bul" düzeni — solda arama ve mağaza kartları,
+// Mağaza bulucu (SSR): orijinal sitedeki "Yakınındaki Mağazaları Bul" düzeni — solda arama ve mağaza kartları,
 // sağda koyu harita. Mağazalar Express API'den (/api/shops) gelir.
 import type { ApiResponse, Shop } from '~/types'
 

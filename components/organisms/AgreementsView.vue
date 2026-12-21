@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: Kullanıcı Sözleşmeleri (ilk ödevdeki AgreementsPage): solda menü (aktif sayfa siyah kutu), sağda metin.
+// Organism: Kullanıcı Sözleşmeleri: solda menü (aktif sayfa siyah kutu), sağda metin.
 // Metin blokları: başlıklar, paragraf, girintili satırlar, maddeler, etiketli satırlar, tablo ve sayfa içi bağlantılar.
 import { AGREEMENTS } from '~/content/agreements'
 

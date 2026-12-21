@@ -1,9 +1,9 @@
 <script setup lang="ts">
-// Organism: Footer › Markamız › Hakkımızda (ilk ödevdeki AboutPage; orijinal Vans "Hakkımızda" düzeni).
+// Organism: Footer › Markamız › Hakkımızda (orijinal Vans "Hakkımızda" düzeni).
 // - En üstte ortalı "OFF THE WALL - SINCE 1966. THE STORY OF VANS" satırı.
 // - Solda yıl, ortadan itibaren metin ve görseller; açık gri dokulu zemin.
 // - Sağda ekrana sabit siyah yıl şeridi: tıklanan yıla kayar; ekrandaki yılın solunda beyaz ▶ çıkar.
-// - Görsel dosyası yoksa o görsel gizlenir. Metinler: content/about.json (ilk ödevden aktarılır)
+// - Görsel dosyası yoksa o görsel gizlenir. Metinler: content/about.json (scripts/veri-aktar.mjs ile üretilir)
 import { ABOUT, aboutImg } from '~/content/about'
 
 const { title: ABOUT_TITLE, tagline: ABOUT_TAGLINE, timeline: ABOUT_TIMELINE, railYears: RAIL_YEARS } = ABOUT

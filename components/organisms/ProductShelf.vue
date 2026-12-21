@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: gri zeminde yatay kaydırmalı ürün şeridi (ilk ödevdeki ProductShelf; Kaykay › "Best Sellers", BMX tişörtleri).
+// Organism: gri zeminde yatay kaydırmalı ürün şeridi (Kaykay › "Best Sellers", BMX tişörtleri).
 // Kartlar ortak ürün kartıdır: kalp (favori), + (hızlı bakış), görsel/ad (ürün sayfası).
 import type { ProductShelfSection } from '~/types'
 

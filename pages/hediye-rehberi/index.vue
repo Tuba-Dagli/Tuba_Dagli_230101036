@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Yılbaşı Hediye Rehberi (SSR): ana sayfadaki "Yılbaşı Hediye Rehberi" slaytının "Alışverişe Başla" bağlantısı.
-// İçerik ilk ödevden aktarılır (server-api/data/gift-guide.json); düzen GiftGuideView organizmasındadır.
+// İçerik veri dosyalarından aktarılır (server-api/data/gift-guide.json); düzen GiftGuideView organizmasındadır.
 import type { ApiResponse, GiftGuide } from '~/types'
 
 const api = useApi()

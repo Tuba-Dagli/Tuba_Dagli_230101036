@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: bölüm bölüm kurulan içerik sayfasını çizer (ilk ödevdeki SportPage.vue).
+// Organism: bölüm bölüm kurulan içerik sayfasını çizer.
 // Bölümler verideki sırayla gelir; her tür kendi bileşeniyle gösterilir.
 import type { ContentSection } from '~/types'
 

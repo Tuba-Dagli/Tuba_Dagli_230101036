@@ -1,6 +1,6 @@
 <script setup lang="ts">
 
-// Organism: Footer › Markamız › Sürdürülebilirlik (ilk ödevdeki SustainabilityPage). Orijinal Vans TR sayfa düzeni:
+// Organism: Footer › Markamız › Sürdürülebilirlik. Orijinal Vans TR sayfa düzeni:
 //  Hero ("Gelecek bugün başlıyor") → UltraRange NeoVR3 kolajı + "Asla yerinde durma" (#lp-sustain-shop)
 //  → Checkerboard Globe materyalleri → Teknolojiyi keşfet (#lp-sustain-tech) → Hedeflerimiz (#lp-sustain-goals)
 //  Altta sabit yeşil şerit: Alışverişe Başla / Teknoloji / Hedef → sayfadaki ilgili bölüme kaydırır.

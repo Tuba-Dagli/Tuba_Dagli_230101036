@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: Footer › Markamız › Vegan (ilk ödevdeki VeganPage). Orijinal Vans TR düzeni:
+// Organism: Footer › Markamız › Vegan. Orijinal Vans TR düzeni:
 // üstte tam genişlikte siyah-beyaz fotoğraf, altında kırmızı "VANS AYAKKABILAR VEGAN MI?" başlığı ve açıklama.
 const HERO = '/images/vegan/vegan-hero.avif'
 </script>

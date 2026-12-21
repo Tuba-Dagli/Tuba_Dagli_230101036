@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Organism: gri şeritte büyük, altı çizili başlık bağlantıları + altında görselli kart şeridi
-// (ilk ödevdeki LinkCards; Kaykay › "Yeni Gelenler / Tüm Skate Ayakkabıları", Sörf › koleksiyonlar).
+// (Kaykay › "Yeni Gelenler / Tüm Skate Ayakkabıları", Sörf › koleksiyonlar).
 // hoverUnderline: başlıklar çizgisiz, üstüne gelince altı çizili. hoverTilt: üstüne gelinen başlık hafifçe kalkıp eğilir.
 import type { LinkCardsSection } from '~/types'
 

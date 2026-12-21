@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// İletişim (SSG): ilk ödevdeki "Bilgi tabanı > Bizimle iletişime geçin" düzeni (sol menü, üç iletişim kartı)
+// İletişim (SSG): orijinal sitedeki "Bilgi tabanı > Bizimle iletişime geçin" düzeni (sol menü, üç iletişim kartı)
 // ve altında doğrulanmış e-posta formu. Demo: form hiçbir yere gönderilmez.
 import type { SelectOption } from '~/types'
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Atom: beyaz zeminde sola hizalı bölüm başlığı (ilk ödevdeki SectionHeading; Snow › "Modele Göre Keşfet").
+// Atom: beyaz zeminde sola hizalı bölüm başlığı (Snow › "Modele Göre Keşfet").
 defineProps<{ title: string }>()
 </script>
 

@@ -1,5 +1,5 @@
-// Statik sayfa metinleri (Gizlilik Politikası, Kullanım Koşulları). İlk ödevde bulunmayan bu iki sayfa dışındaki
-// bilgi sayfaları ilk ödevden aktarılır: content/help-center.json, content/agreements.json, content/about.json.
+// Statik sayfa metinleri (Gizlilik Politikası, Kullanım Koşulları). Veri dosyalarında bulunmayan bu iki sayfa dışındaki
+// bilgi sayfaları veri dosyalarından aktarılır: content/help-center.json, content/agreements.json, content/about.json.
 // Tamamı bu proje için yazılmış örnek metinlerdir;
 // hedef sitenin metinleri kopyalanmamıştır ve hukuki geçerliliği yoktur.
 import type { StaticPageContent } from '~/types'

@@ -43,7 +43,7 @@ brandsRouter.get('/:slug', (req, res) => {
   res.json(body)
 })
 
-// Liste sayfaları (ilk ödevden aktarılan menü sayfaları); ürünleri /api/products?collection=<slug> ile gelir
+// Liste sayfaları (veri dosyalarından aktarılan menü sayfaları); ürünleri /api/products?collection=<slug> ile gelir
 collectionsRouter.get('/', (_req, res) => {
   const body: ApiResponse<CollectionSummary[]> = { data: db.collections.map(summary) }
   res.json(body)

@@ -4,7 +4,7 @@ import type { Shop } from '~/types'
 const props = defineProps<{ shops: Shop[] }>()
 const STORE_COUNTRIES = ['Türkiye']
 
-// Organism: Menü › "Bir mağaza bulun" (ilk ödevdeki StoreLocatorPage; mağazalar API'den gelir).
+// Organism: Menü › "Bir mağaza bulun" (mağazalar API'den gelir).
 // Orijinal Vans "Yakınındaki Mağazaları Bul" düzeni: solda arama ve mağaza kartları, sağda koyu harita.
 // Dış harita servisi kullanılmaz: harita, Türkiye'nin sade bir çizimi üzerinde mağaza işaretleridir.
 

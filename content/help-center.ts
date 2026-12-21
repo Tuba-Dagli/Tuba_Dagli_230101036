@@ -1,4 +1,4 @@
-// Bilgi tabanı içeriği (ilk ödevin data/helpCenter.js dosyasından scripts/import-first-project.mjs ile aktarılır).
+// Bilgi tabanı içeriği (data/helpCenter.js veri dosyasından scripts/veri-aktar.mjs ile aktarılır).
 // Sayfalar SSG olduğu için veri API yerine derleme sırasında okunur.
 import type { HelpCenterData, HelpNavItem, RichLine } from '~/types'
 import raw from './help-center.json'

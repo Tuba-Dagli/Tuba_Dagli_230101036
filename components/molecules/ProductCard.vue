@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Molecule: ürün kartı (ilk ödevdeki CollectionProductCard düzeni; ölçüler vans.com.tr ürün listesinden).
+// Molecule: ürün kartı (ölçüler vans.com.tr ürün listesinden).
 // Sol üstte favori, sağ üstte hızlı bakış "+"; birden fazla görsel varsa oklar ve alttaki ince ilerleme çizgisi.
 // compact: şeritlerde (ör. Kaykay › Best Sellers) kısa düzen — etiket/özellik/renk satırı yok, kalın küçük ad, kısa fiyat.
 // Olaylar emit ile bildirilir, store'a erişmez.

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: hediye önerisi sayfası (ilk ödevdeki GiftLookPage; orijinal vans.com.tr/hediye-rehberi/N düzeni).
+// Organism: hediye önerisi sayfası (orijinal vans.com.tr/hediye-rehberi/N düzeni).
 // Solda büyük başlık + metin, sağda görünüm fotoğrafı ve üzerinde + noktaları. + noktası ürün kartını açar
 // (görsel, ad, fiyat; nokta × olur), karta tıklayınca ürün sayfası açılır. Altta kırmızı ok simgeli başlık
 // ve yatay kaydırmalı ürün şeridi (ortak ürün kartları).

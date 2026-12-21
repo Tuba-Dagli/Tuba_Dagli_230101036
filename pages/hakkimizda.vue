@@ -1,6 +1,6 @@
 <script setup lang="ts">
-// Hakkımızda (SSG — build sırasında üretilir): ilk ödevdeki Vans "Off The Wall" hikâyesi, yıl yıl.
-// Metin ve görseller: content/about.json (ilk ödevden aktarılır)
+// Hakkımızda (SSG — build sırasında üretilir): orijinal sitedeki Vans "Off The Wall" hikâyesi, yıl yıl.
+// Metin ve görseller: content/about.json (scripts/veri-aktar.mjs ile üretilir)
 import { ABOUT, aboutImg } from '~/content/about'
 
 usePageSeo({

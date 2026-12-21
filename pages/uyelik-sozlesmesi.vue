@@ -1,6 +1,6 @@
 <script setup lang="ts">
-// Sözleşme sayfası (SSG — build sırasında üretilir). İlk ödevdeki düzen: solda Kullanıcı Sözleşmeleri menüsü, sağda metin.
-// Aynı metin /sozlesmeler/uyelik-sozlesmesi adresinde de açılır. Metin: content/agreements.json (ilk ödevden aktarılır)
+// Sözleşme sayfası (SSG — build sırasında üretilir). Orijinal sitedeki düzen: solda Kullanıcı Sözleşmeleri menüsü, sağda metin.
+// Aynı metin /sozlesmeler/uyelik-sozlesmesi adresinde de açılır. Metin: content/agreements.json (scripts/veri-aktar.mjs ile üretilir)
 import { AGREEMENTS } from '~/content/agreements'
 
 const page = AGREEMENTS.pages['uyelik-sozlesmesi']

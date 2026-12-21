@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Hediye önerisi (SSR): Hediye Rehberi › kart › "Hediye önerileri" (ör. /hediye-rehberi/asi-kuzen).
-// Fotoğraftaki ürün noktaları ve alttaki şerit ilk ödevdeki ürünlerle aynıdır.
+// Fotoğraftaki ürün noktaları ve alttaki şerit orijinal sitedeki ürünlerle aynıdır.
 import type { ApiResponse, GiftLook } from '~/types'
 
 const route = useRoute()

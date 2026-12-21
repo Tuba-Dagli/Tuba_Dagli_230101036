@@ -1,4 +1,4 @@
-// Hakkımızda: Vans'ın yıl yıl hikâyesi (ilk ödevin data/hakkimizda.js dosyasından aktarılır).
+// Hakkımızda: Vans'ın yıl yıl hikâyesi (data/hakkimizda.js veri dosyasından aktarılır).
 import type { AboutData } from '~/types'
 import raw from './about.json'
 

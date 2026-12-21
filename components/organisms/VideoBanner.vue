@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: tam genişlik video bloğu (ilk ödevdeki VideoBanner; Kaykay › "Skate Klasikleri", BMX, Sörf).
+// Organism: tam genişlik video bloğu (Kaykay › "Skate Klasikleri", BMX, Sörf).
 // Video sessiz ve döngüde oynar; sağ alttaki düğme durdurur/oynatır. Başlık ve bağlantı hedef sayfayı açar.
 // Birden fazla video varsa sırayla oynar; alt ortadaki göstergede her video bir parçadır.
 // showProgress: tek videoda alt ortada ilerleme çubuğu.

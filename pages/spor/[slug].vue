@@ -1,8 +1,8 @@
 <script setup lang="ts">
 // Aksiyon sporu sayfası (SSR): Kaykay, BMX, Snow, Sörf ve bunların alt sayfaları.
-// İlk ödevdeki gibi bölüm bölüm kurulur (kahraman, kart şeridi, video, sporcular, ürün şeritleri, e-bülten …);
+// Orijinal sitedeki gibi bölüm bölüm kurulur (kahraman, kart şeridi, video, sporcular, ürün şeritleri, e-bülten …);
 // bölümler ve sıraları server-api/data/content-pages.json dosyasından gelir.
-// Henüz bölümü olmayan alt sayfalar (ör. Skate Klasikleri) ilk ödevdeki gibi sayfa yolu ve başlıkla açılır.
+// Henüz bölümü olmayan alt sayfalar (ör. Skate Klasikleri) orijinal sitedeki gibi sayfa yolu ve başlıkla açılır.
 import type { ApiResponse, ContentPage } from '~/types'
 
 const route = useRoute()
