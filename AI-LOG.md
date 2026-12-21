@@ -247,6 +247,13 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Sınırlar:** Commit tarihleri geriye alınmadı (hepsi betiğin çalıştığı gün); her commit'teki "Co-authored-by: Claude" satırı korundu; geçmişin betikle oluşturulduğu README'de yazılı. Ders gereksinimindeki en az 50 commit sınırı korunarak sayı 100'ün üzerinden 81'e indi.
 - **Kontrol:** Betik önce sahte bir depoda denendi: kaydedilmemiş değişikliğin son hâle eklendiği, `.env` dosyasının commit'e girmediği, yeni geçmişin son hâlinin eskisiyle birebir aynı olduğu (`git diff --quiet`) ve `--force-with-lease` ile gönderimin çalıştığı görüldü. Köşeli parantezli dosya adları (`[slug].vue`) için `--literal-pathspecs` kullanıldı.
 
+### 27. Orijinal siteyle karşılaştırma ve hediye rehberi düzeltmesi
+- **İstek:** "sitenin orijinali ile benim ödevimi karşılaştır farklılıkları düzelt eksikleri ekle" ve "yılbaşı hediye önerileri sayfası çalışmıyor"
+- **Hediye rehberi:** Kapak ve kart videoları sayfa sunucuda oluşturulduğunda bazen kendiliğinden başlamıyordu ve CDN yavaşken sayfa boş kırmızı görünüyordu. `GiftGuideView` artık videoları sessize alıp elle başlatıyor; kapak videosu 8 sn içinde yüklenmezse yerel videoya geçiyor; kart videolarına o kişinin yerel kombin fotoğrafı poster ve yedek görsel olarak eklendi.
+- **Karşılaştırma (ana sayfa, menü, footer, liste, ürün sayfası):** duyuru şeridi metinleri; kargo kuralı (2.500 TL üzeri ücretsiz, standart 79,90 TL, kurye 139,90 TL) ve 14 gün iade; ana sayfa slaytı "Seçili modellerde %40'a varan indirim"; menü altına "Hediye Kartları" (/bilgi/hediye-cekleri) ve "Üyelik"; footer bağlantı grupları, Facebook dahil resmî sosyal hesaplar, "Türkiye / Lokasyon Seç", alt yasal bağlantılar, şirket adresi satırı ve e-bülten onay metni; konum yolunda ">" oku; ürün sayfasında "Açıklama / Özellikler / Teslimat ve İadeler / İthalatçı Bilgileri" akordeonları ve avantaj listesi orijinaldeki gibi yapıldı.
+- **Bilerek farklı bırakılanlar:** Orijinal yazı tipi (FannDorenGrotesque) lisanslı olduğu için Arial kullanılmaya devam ediyor; ürün kartı ölçüleri 1920 px genişlikte ölçülen değerlerde bırakıldı.
+- **Kontrol:** Vitest 40/40, `nuxi typecheck` ve `nuxi build` geçti; sayfalar öğrencinin bilgisayarındaki tarayıcıda orijinal siteyle yan yana açılarak kontrol edildi.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -269,6 +276,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "ama bazı arasayfalar vans sitesinin yapısıyla aynı değil hoca birebir aynı istiyor tüm sayfalar tıklanan saufalar videolar fln olsun ama hocanın istediği gibi çek ama sayfa düzeni yapısı birebir aynı olsun hatta resimler videolar da benzesin" | Spor, hediye rehberi, listeleme ve ürün sayfası orijinal düzene; videolar eklendi (kayıt 24) |
 | Nuxt sürümü | "her şey değişti hoca resimleri siteden alın dedi yani bu ödevi değil ilk ödevi baz alıcaz ama o gereksinimlere resim dışında metin fln uyucaz yine ona göre yapalım her şeyi" | İlk ödevin ürünleri, görselleri, videoları, metinleri ve sayfa düzenleri Nuxt projesine aktarıldı (kayıt 25) |
 | Nuxt sürümü | "bir de benim commit im aşşırı fazla bu ilk ödev ikinci ödev muhabbeti hiç olmasın direkt bu ödevi yazmışım gibi commitleri düzenlle" | Geçmiş mimari sırayla 81 commit olarak yeniden düzenlendi (kayıt 26) |
+| Nuxt sürümü | "sitenin orijinali ile benim ödevimi karşılaştır farklılıkları düzelt eksikleri ekle" / "yılbaşı hediye önerileri sayfası çalışmıyor" | Hediye rehberi videoları düzeltildi; menü, footer, kargo kuralları ve ürün sayfası orijinale eşitlendi (kayıt 27) |
 
 ## Öğrencinin kendi kayıtları
 
