@@ -1,11 +1,28 @@
 <script setup lang="ts">
-// Organism: ürün görsel galerisi — masaüstünde iki sütunlu ızgara, mobilde kaydırmalı;
-// görsele tıklayınca büyük görüntüleyici açılır.
+// Organism: ürün görsel galerisi — masaüstünde iki sütunlu ızgara (tek görsel tüm genişliği kaplar), mobilde kaydırmalı.
+// Orijinal sitedeki gibi fare görselin üzerindeyken görsel yerinde büyür ve imleci izler; tıklayınca büyük görüntüleyici açılır.
 const props = defineProps<{ images: string[]; alt: string; badge?: string | null }>()
 
 const zoomIndex = ref<number | null>(null)
 const slider = ref<HTMLElement | null>(null)
 const current = ref(0)
+
+// Yerinde yakınlaştırma: imlecin görsel üzerindeki konumu büyütmenin merkezi olur
+const hoverIndex = ref<number | null>(null)
+const origin = ref('50% 50%')
+const canHover = ref(false)
+onMounted(() => {
+  canHover.value = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+})
+
+function onMove(index: number, event: MouseEvent): void {
+  if (!canHover.value) return
+  const rect = (event.currentTarget as HTMLElement).getBoundingClientRect()
+  const x = ((event.clientX - rect.left) / rect.width) * 100
+  const y = ((event.clientY - rect.top) / rect.height) * 100
+  hoverIndex.value = index
+  origin.value = `${x.toFixed(1)}% ${y.toFixed(1)}%`
+}
 
 function onSliderScroll(): void {
   const el = slider.value
@@ -36,16 +53,21 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
 <template>
   <div class="gallery">
     <p v-if="badge" class="gallery__badge"><AppBadge :text="badge" /></p>
-    <div ref="slider" class="gallery__grid" @scroll.passive="onSliderScroll">
+    <div ref="slider" class="gallery__grid" :class="{ 'gallery__grid--single': images.length === 1 }" @scroll.passive="onSliderScroll">
       <button
         v-for="(image, index) in images"
         :key="image"
         type="button"
         class="gallery__item"
+        :class="{ 'is-zoomed': hoverIndex === index }"
         :aria-label="`${alt} — görsel ${index + 1}, büyüt`"
+        @mousemove="onMove(index, $event)"
+        @mouseleave="hoverIndex = null"
         @click="zoomIndex = index"
       >
-        <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" ratio="1 / 1" :eager="index < 2" />
+        <span class="gallery__zoom" :style="hoverIndex === index ? { transformOrigin: origin } : undefined">
+          <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" :ratio="images.length === 1 ? '4 / 3' : '1 / 1'" fit="contain" :eager="index < 2" />
+        </span>
       </button>
     </div>
     <div class="gallery__dots" aria-hidden="true">
@@ -84,10 +106,36 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
 
 .gallery__item {
   display: block;
+  overflow: hidden;
   padding: 0;
-  background: var(--c-surface);
+  background: #e9e6e1;
   border: 0;
   cursor: zoom-in;
+}
+
+.gallery__zoom {
+  display: block;
+}
+
+.gallery__zoom :deep(.image) {
+  background: transparent;
+}
+
+.gallery__zoom {
+  transition: transform 0.25s ease;
+}
+
+.gallery__item.is-zoomed .gallery__zoom {
+  transform: scale(2);
+}
+
+/* Tek görselli üründe görsel iki sütunu da kaplar, sağda boşluk kalmaz */
+.gallery__grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.gallery__grid--single .gallery__item :deep(.image) {
+  max-height: calc(100vh - 120px);
 }
 
 .gallery__dots {

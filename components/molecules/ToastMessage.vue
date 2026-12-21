@@ -1,5 +1,6 @@
 <script setup lang="ts">
-// Molecule: tek bildirim
+// Molecule: tek bildirim — orijinal sitedeki gibi sağ üstte; başarıda yeşil kutu,
+// solda daire içinde onay simgesi, kalın mesaj, altında altı çizili bağlantı, sağda kapatma.
 import type { Toast } from '~/types'
 
 defineProps<{ toast: Toast }>()
@@ -8,11 +9,13 @@ defineEmits<{ dismiss: [] }>()
 
 <template>
   <div class="toast" :class="`toast--${toast.type}`" role="status">
-    <AppIcon :name="toast.type === 'error' ? 'info' : 'check'" :size="18" />
-    <p class="toast__message">{{ toast.message }}</p>
-    <NuxtLink v-if="toast.action" :to="toast.action.to" class="toast__action" @click="$emit('dismiss')">{{ toast.action.label }}</NuxtLink>
+    <span class="toast__icon" aria-hidden="true"><AppIcon :name="toast.type === 'error' ? 'info' : 'check'" :size="16" /></span>
+    <div class="toast__text">
+      <p class="toast__message">{{ toast.message }}<span v-if="toast.detail" class="visually-hidden">: {{ toast.detail }}</span></p>
+      <NuxtLink v-if="toast.action" :to="toast.action.to" class="toast__action" @click="$emit('dismiss')">{{ toast.action.label }}</NuxtLink>
+    </div>
     <button type="button" class="toast__close" aria-label="Bildirimi kapat" @click="$emit('dismiss')">
-      <AppIcon name="close" :size="16" />
+      <AppIcon name="close" :size="18" />
     </button>
   </div>
 </template>
@@ -21,36 +24,58 @@ defineEmits<{ dismiss: [] }>()
 .toast {
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-width: 280px;
-  max-width: 420px;
-  padding: 12px 12px 12px 16px;
+  gap: 14px;
+  width: min(440px, calc(100vw - 24px));
+  padding: 16px 16px 16px 22px;
   color: #fff;
-  background: var(--c-dark);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
-  font-size: 14px;
+  background: #262424;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  font-size: 16px;
+}
+
+.toast--success {
+  background: #4f8a5b;
 }
 
 .toast--error {
   background: var(--c-sale);
 }
 
-.toast__message {
+.toast__icon {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.toast__text {
+  display: grid;
   flex: 1;
-  line-height: 20px;
+  gap: 6px;
+}
+
+.toast__message {
+  font-weight: 600;
+  line-height: 22px;
 }
 
 .toast__action {
+  justify-self: start;
   color: #fff;
   font-weight: 600;
-  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .toast__close {
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
   padding: 0;
   color: #fff;
   background: none;

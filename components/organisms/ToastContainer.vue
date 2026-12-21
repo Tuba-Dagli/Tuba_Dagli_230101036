@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: bildirim yığını (ui store'daki toast listesi)
+// Organism: bildirim yığını (ui store'daki toast listesi), orijinal sitedeki gibi sağ üstte
 const ui = useUiStore()
 </script>
 
@@ -14,8 +14,8 @@ const ui = useUiStore()
 <style scoped>
 .toasts {
   position: fixed;
-  right: 24px;
-  bottom: 24px;
+  top: 64px;
+  right: 16px;
   z-index: var(--z-toast);
   display: flex;
   flex-direction: column;
@@ -36,13 +36,13 @@ const ui = useUiStore()
 .toast-enter-from,
 .toast-leave-to {
   opacity: 0;
-  transform: translateY(12px);
+  transform: translateX(24px);
 }
 
 @media (max-width: 767px) {
   .toasts {
+    top: 56px;
     right: 12px;
-    bottom: 12px;
     left: 12px;
     align-items: stretch;
   }

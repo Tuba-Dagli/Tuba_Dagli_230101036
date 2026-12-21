@@ -19,7 +19,7 @@ export function usePageSeo(input: MaybeRefOrGetter<PageSeoInput>) {
   useSeoMeta({
     title: () => value.value.title,
     description: () => value.value.description,
-    ogTitle: () => `${value.value.title} • VANS Klon`,
+    ogTitle: () => `${value.value.title} • ${SITE_NAME}`,
     ogDescription: () => value.value.description,
     ogType: () => (value.value.type === 'product' ? 'website' : (value.value.type ?? 'website')),
     ogImage: () => toAbsoluteUrl(value.value.image ?? DEFAULT_OG_IMAGE, config.public.siteUrl),

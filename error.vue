@@ -18,7 +18,7 @@ const message = computed(() =>
 )
 
 // Hata sayfası app.vue yerine çizildiği için başlık şablonu ve ortak katmanlar burada da eklenir
-useHead({ titleTemplate: (title?: string) => (title ? `${title} • VANS Klon` : 'VANS Klon') })
+useHead({ titleTemplate: (title?: string) => (title ? `${title} • ${SITE_NAME}` : SITE_NAME) })
 useSeoMeta({ title: () => (notFound.value ? 'Sayfa bulunamadı' : 'Hata'), robots: 'noindex' })
 
 const goHome = (): Promise<void> => clearError({ redirect: '/' })

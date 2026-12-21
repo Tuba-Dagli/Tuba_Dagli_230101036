@@ -29,7 +29,8 @@ onMounted(() => {
 })
 
 usePageSeo(() => ({
-  title: product.value ? `${product.value.name} — ${product.value.color.name}` : 'Ürün',
+  // Orijinal sitedeki sekme başlığı: "Old Skool Check Sırt Çantası Black/Charcoal • Vans Türkiye"
+  title: product.value ? `${titleCase(product.value.name)} ${product.value.color.name}` : 'Ürün',
   description: product.value ? product.value.description.slice(0, 155) : 'Ürün detayı',
   image: product.value?.images[0],
   type: 'product'

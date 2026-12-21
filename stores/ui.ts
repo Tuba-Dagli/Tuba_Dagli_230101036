@@ -43,9 +43,9 @@ export const useUiStore = defineStore('ui', () => {
     toasts.value = toasts.value.filter((toast) => toast.id !== id)
   }
 
-  function pushToast(message: string, type: ToastType = 'success', action?: Toast['action']): void {
+  function pushToast(message: string, type: ToastType = 'success', action?: Toast['action'], detail?: string): void {
     const id = nextToastId++
-    toasts.value = [...toasts.value.slice(-2), { id, type, message, action }]
+    toasts.value = [...toasts.value.slice(-2), { id, type, message, action, detail }]
     if (import.meta.client) setTimeout(() => dismissToast(id), 4000)
   }
 

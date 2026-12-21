@@ -9,6 +9,8 @@ export interface Toast {
   type: ToastType
   message: string
   action?: { label: string; to: string }
+  /** Ekran okuyucuya okunan ek bilgi (ör. ürün adı); görünmez */
+  detail?: string
 }
 
 export interface NavLink {

@@ -45,7 +45,7 @@ withDefaults(defineProps<{ items: TileItem[]; title?: string; showTitle?: boolea
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 28%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.25) 22%, transparent 40%);
   transition: background-color 0.2s;
 }
 
@@ -55,11 +55,11 @@ withDefaults(defineProps<{ items: TileItem[]; title?: string; showTitle?: boolea
 
 .tiles__name {
   position: absolute;
-  bottom: 18px;
-  left: 14px;
+  bottom: 40px;
+  left: 20px;
   z-index: 1;
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 20px;
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 4px;
 }

@@ -11,7 +11,7 @@ const failed = ref(false)
 
 <template>
   <span class="image" :style="{ aspectRatio: ratio }">
-    <img v-if="!failed" :src="src" :alt="alt" :loading="eager ? 'eager' : 'lazy'" :style="{ objectFit: fit }" @error="failed = true" />
+    <img v-if="!failed" :src="src" :alt="alt" :loading="eager ? 'eager' : 'lazy'" draggable="false" :style="{ objectFit: fit }" @error="failed = true" />
     <span v-else class="image__fallback" role="img" :aria-label="alt">{{ alt }}</span>
   </span>
 </template>

@@ -1,4 +1,7 @@
 // Biçimlendirme yardımcıları (Nuxt utils/ klasörü otomatik içe aktarılır)
+/** Sekme başlıklarında ve paylaşım etiketlerinde kullanılan site adı (orijinal sitedeki gibi) */
+export const SITE_NAME = 'Vans Türkiye'
+
 const priceFormatter = new Intl.NumberFormat('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
 
 /** 5699 → "5.699,00 TL" */
@@ -41,4 +44,11 @@ export const ORDER_STATUS_LABELS: Record<string, string> = {
 export function toAbsoluteUrl(path: string, base: string): string {
   if (/^https?:\/\//.test(path)) return path
   return `${base.replace(/\/$/, '')}${path.startsWith('/') ? '' : '/'}${path}`
+}
+
+/** "OLD SKOOL ÇANTA (4-8 YAŞ)" → "Old Skool Çanta (4-8 Yaş)" (Türkçe büyük/küçük harf kurallarıyla) */
+export function titleCase(text: string): string {
+  return text
+    .toLocaleLowerCase('tr')
+    .replace(/(^|[\s(/-])(\p{L})/gu, (_match, before: string, letter: string) => `${before}${letter.toLocaleUpperCase('tr')}`)
 }
