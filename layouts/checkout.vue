@@ -1,24 +1,20 @@
 <script setup lang="ts">
-// Ödeme şablonu (template): dikkat dağıtmayan başlık + adım göstergesi + içerik alanı.
+// Ödeme şablonu (template): orijinal sitedeki gibi yalnızca logodan oluşan sade başlık,
+// adım göstergesi, içerik alanı ve sitenin normal footer'ı. Sepet ve ödeme sayfaları kullanır.
 // Şablon veri içermez; adım bilgisi CheckoutSteps organizmasındadır.
 </script>
 
 <template>
   <div class="checkout-layout">
+    <a href="#main" class="skip-link">İçeriğe geç</a>
     <header class="checkout-layout__head">
-      <NuxtLink to="/sepet" class="checkout-layout__back"><AppIcon name="chevron-left" :size="18" /> <span>Sepete dön</span></NuxtLink>
       <AppLogo />
-      <p class="checkout-layout__secure"><AppIcon name="lock" :size="18" /> <span>Güvenli Ödeme</span></p>
     </header>
     <CheckoutSteps />
-    <main id="main" class="checkout-layout__main container">
+    <main id="main" class="checkout-layout__main" tabindex="-1">
       <slot />
     </main>
-    <footer class="checkout-layout__foot">
-      <span>Sorun mu yaşıyorsun? <NuxtLink to="/iletisim">Bize ulaş</NuxtLink></span>
-      <NuxtLink to="/mesafeli-satis-sozlesmesi">Mesafeli Satış Sözleşmesi</NuxtLink>
-      <NuxtLink to="/iade-ve-degisim">İade ve Değişim</NuxtLink>
-    </footer>
+    <SiteFooter />
   </div>
 </template>
 
@@ -30,54 +26,25 @@
 }
 
 .checkout-layout__head {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  display: flex;
   align-items: center;
-  height: var(--header-h);
+  height: 48px;
   padding: 0 var(--page-pad);
+  background: #fff;
   border-bottom: 1px solid var(--c-line);
-}
-
-.checkout-layout__back,
-.checkout-layout__secure {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--c-text);
-  font-size: 14px;
-  text-decoration: none;
-}
-
-.checkout-layout__secure {
-  justify-self: end;
 }
 
 .checkout-layout__main {
   flex: 1;
   width: 100%;
-  padding-top: 32px;
-  padding-bottom: 64px;
+  outline: none;
 }
 
-.checkout-layout__foot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 24px;
-  padding: 20px 16px;
-  color: var(--c-muted-2);
-  background: var(--c-surface);
-  font-size: 12px;
-}
-
-.checkout-layout__foot a {
-  color: var(--c-text);
-}
-
-@media (max-width: 575px) {
-  .checkout-layout__back span,
-  .checkout-layout__secure span {
-    display: none;
-  }
+/* Ödeme adımlarının içerik kutusu (sepet sayfası kendi page-section boşluğunu kullanır) */
+.checkout-layout__main :deep(.checkout),
+.checkout-layout__main :deep(.confirm) {
+  max-width: 1488px;
+  margin: 0 auto;
+  padding: 32px var(--page-pad) 64px;
 }
 </style>

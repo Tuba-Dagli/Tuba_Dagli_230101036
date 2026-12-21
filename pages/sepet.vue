@@ -1,18 +1,32 @@
 <script setup lang="ts">
-// Sepet (CSR): satırlar, adet değişikliği, tutarlar, ücretsiz kargo eşiği
+// Sepet (CSR): satırlar, adet değişikliği, tutarlar, ücretsiz kargo eşiği.
+// Orijinal sitedeki gibi sade başlıklı şablon (checkout layout) ve iki ödeme seçeneği:
+// "Üye Girişi ve Ödeme" ya da "Misafir olarak ödeme" (üye olmadan sipariş).
 import { FREE_SHIPPING_LIMIT } from '~/utils/checkout'
+
+definePageMeta({ layout: 'checkout' })
 
 const cart = useCartStore()
 const auth = useAuthStore()
+const checkout = useCheckoutStore()
 
 const progress = computed(() => Math.min(100, (cart.totals.subtotal / FREE_SHIPPING_LIMIT) * 100))
 const remainingText = computed(() => formatPrice(cart.remainingForFreeShipping))
-const checkoutTo = computed(() => (auth.isLoggedIn ? '/odeme/adres' : '/giris?redirect=%2Fodeme%2Fadres'))
+const memberCheckoutTo = computed(() => (auth.isLoggedIn ? '/odeme/adres' : '/giris?redirect=%2Fodeme%2Fadres'))
+
+function payAsGuest(): void {
+  checkout.startGuest()
+  void navigateTo('/odeme/adres')
+}
 
 useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
 </script>
 
 <template>
+  <div v-if="!auth.isLoggedIn" class="cart-promo">
+    <p><strong>Sepetindekileri kaybetme!</strong> Şimdi hesap oluştur ve e-bültene kayıt ol, yeni üyelere özel <strong>%15 indirimden</strong> yararlan.</p>
+    <AppButton to="/kayit?redirect=%2Fsepet" variant="light" class="cart-promo__btn">Üye ol</AppButton>
+  </div>
   <section class="page-section cart-page">
     <AppHeading :level="1" variant="page" class="cart-page__title">Sepet <span class="cart-page__count">({{ cart.count }} adet)</span></AppHeading>
 
@@ -33,11 +47,14 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
             <CartItemRow :item="item" @quantity="cart.updateQuantity(item.key, $event)" @remove="cart.remove(item.key)" />
           </li>
         </ul>
-        <NuxtLink to="/" class="cart-page__continue"><AppIcon name="chevron-left" :size="16" /> Alışverişe devam et</NuxtLink>
+        <div class="cart-page__actions">
+          <NuxtLink to="/" class="cart-page__continue"><AppIcon name="chevron-left" :size="16" /> Alışverişe devam</NuxtLink>
+          <button type="button" class="cart-page__clear" @click="cart.clear()">Sepeti Temizle</button>
+        </div>
       </div>
 
       <aside class="cart-page__summary">
-        <h2>Sipariş Özeti</h2>
+        <h2>Sipariş özeti</h2>
         <OrderTotals
           :subtotal="cart.totals.subtotal"
           :discount="cart.totals.discount"
@@ -45,8 +62,8 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
           :total="cart.totals.total"
           shipping-label="Kargo (standart)"
         />
-        <AppButton :to="checkoutTo" block size="lg">Ödemeye Geç</AppButton>
-        <p v-if="!auth.isLoggedIn" class="cart-page__hint">Siparişini tamamlamak için giriş yapman istenecek.</p>
+        <AppButton :to="memberCheckoutTo" block size="lg">{{ auth.isLoggedIn ? 'Ödemeye Geç' : 'Üye Girişi ve Ödeme' }}</AppButton>
+        <AppButton v-if="!auth.isLoggedIn" variant="secondary" block size="lg" class="cart-page__guest" @click="payAsGuest">Misafir olarak ödeme</AppButton>
         <ul class="cart-page__trust">
           <li><AppIcon name="lock" :size="16" /> Güvenli ödeme (demo)</li>
           <li><AppIcon name="return" :size="16" /> 14 gün içinde ücretsiz iade</li>
@@ -106,13 +123,54 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
   list-style: none;
 }
 
-.cart-page__continue {
+.cart-promo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 48px;
+  padding: 16px var(--page-pad);
+  color: #fff;
+  background: #000;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.cart-promo p {
+  max-width: 520px;
+}
+
+.cart-promo strong {
+  text-transform: uppercase;
+}
+
+.cart-promo__btn {
+  min-width: 132px;
+}
+
+.cart-page__actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cart-page__continue,
+.cart-page__clear {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  margin-top: 20px;
+  padding: 8px 12px;
   color: var(--c-text);
+  background: #fff;
+  border: 1px solid var(--c-text);
   font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cart-page__guest {
+  text-transform: uppercase;
 }
 
 .cart-page__summary {
