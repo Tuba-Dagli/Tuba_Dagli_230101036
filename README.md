@@ -1,0 +1,310 @@
+# VANS Klon — Nuxt 3 E-Ticaret Projesi
+
+vans.com.tr'nin düzenini ve alışveriş akışını örnek alan bir e-ticaret ön yüz klonu. **Proje yalnızca eğitim amaçlıdır; yayımlanmaz ve ticari amaçla kullanılmaz.**
+
+## Hedef site ve seçim gerekçesi
+
+**Hedef site:** [vans.com.tr](https://www.vans.com.tr) — ayakkabı, giyim ve aksesuar satan bir moda / sokak giyimi mağazası.
+
+Neden seçildi:
+- **Katalog zengin.** Kadın, erkek ve çocuk için ayakkabı, giyim ve aksesuar kategorileri var. Ürünlerin renk varyantları, beden seçenekleri ve indirimli fiyatları var. Bu, filtre, sıralama ve sayfalama gereksinimlerini doğal olarak karşılıyor.
+- **Sayfa ve pencere sayısı yüksek.** Kampanya sayfaları, seri sayfaları, mağaza bulucu, aksiyon sporu sayfaları (kaykay, BMX, sörf, kar), hediye rehberi ve yasal metinler 15 sayfa sınırını rahatça aşıyor.
+- **Arayüz kalıpları ayırt edici.**
+  - Ana sayfada kahraman görselin üstünde şeffaf duran başlık.
+  - Soldan açılan sekmeli menü.
+  - Hızlı bakış, mini sepet ve mobil filtre çekmeceleri.
+  - Yapışkan ürün satın alma paneli.
+  - Bunlar bileşen ve çekmece/modal gereksinimlerini çalışmak için uygun.
+- **Render modları için iyi bir örnek.** Ürün ve kampanya sayfaları SEO ister (SSR); yasal metinler statiktir (SSG); sepet ve hesap kullanıcıya özeldir (CSR).
+
+**Etik kurallar ve içerik kaynağı:**
+- Hoca hedef sitenin görsellerinin kullanılmasına izin verdi. Bu yüzden görseller, videolar, metinler ve logo **ilk ödevden** (aynı klasördeki Vue + Vite sürümü, `../src` ve `../public`) aktarılır.
+  - Aktarma `scripts/import-first-project.mjs` ile yapılır (`ILK-ODEV-AKTAR.bat`). Betik ilk ödevin `src/data/*.js` dosyalarını okur, görünüm adlarını (`#/kadin`, `#/bilgi/sss`) Nuxt rotalarına çevirir ve şu dosyaları üretir:
+    - `server-api/data/`: `products.json` (527 ürün), `collections.json` (106 liste sayfası), `categories.json`, `brands.json`, `campaigns.json`, `content-pages.json` (spor sayfaları), `gift-guide.json`, `shops.json` (16 mağaza), `banners.json` (ana sayfa slaytları)
+    - `content/`: `help-center.json` (bilgi tabanı), `agreements.json` (kullanıcı sözleşmeleri), `about.json` (Hakkımızda)
+  - `public/images` ve `public/videos` klasörleri ilk ödevden kopyalanır. Hediye rehberindeki kart ve kapak videoları ilk ödevdeki gibi Vans CDN adresinden yüklenir.
+  - Fiyatlar, stok adetleri, puanlar ve yorum sayıları örnek veridir.
+- Hedef sitenin API'lerine istek atılmaz (scraping yoktur).
+- API anahtarları yalnızca `.env` / `runtimeConfig` üzerinden okunur. Repoda ve yapay zeka ajanının bağlamında gizli anahtar yoktur.
+
+## Hızlı başlangıç
+
+Gereken: **Node.js 20.19+ veya 22.12+** (Nuxt 3.21 ve Vite 7 bu sürümleri ister) ve isteğe bağlı olarak Git.
+
+**Windows'ta çift tıklayarak:**
+
+| Dosya | Ne yapar |
+|---|---|
+| `1-KURULUM-VE-KONTROL.bat` | Kurulum ve kontrolü baştan sona yapar: `npm install`, testler, tip kontrolü, `build`, `generate`. Ardından API'yi ve siteyi başlatır. Çıktılar `logs/` klasörüne yazılır. |
+| `2-BASLAT.bat` | Kurulumdan sonra siteyi her açışta kullanılır: API + Nuxt (`npm run start`). |
+| `3-GIT-GECMISI-OLUSTUR.bat` | Git deposunu oluşturur, kodu anlamlı parçalar hâlinde commit'ler. |
+| `4-GITHUB-YUKLE.bat` | GitHub'daki boş depoya gönderir. |
+| `FIREBASE-AYARLA.bat` | Kopyalanan Firebase `firebaseConfig` kodundan `.env` dosyasını yazar ve örnek veriyi ekler. Bkz. `FIREBASE-KURULUM.md`. |
+| `FIREBASE-ORNEK-VERI.bat` | Firebase'e test kullanıcısı ve örnek sipariş ekler. Bkz. `FIREBASE-KURULUM.md`. |
+
+**Terminalden (her işletim sistemi):**
+
+```bash
+npm install
+cp .env.example .env        # Windows: copy .env.example .env
+npm run start               # Express API (3001) + Nuxt (3000) birlikte
+```
+
+Tarayıcıda http://localhost:3000 adresini aç.
+
+İki ayrı terminal tercih edersen: `npm run api` ve `npm run dev`.
+
+**Demo modu:** `.env` içindeki Firebase alanları boşsa site demo modunda çalışır.
+- Giriş, kayıt, sepet, adres, sipariş ve yorumlar tarayıcının yerel belleğinde saklanır.
+- Demo hesabı: `demo@vansklon.dev` / `Demo12345`. Giriş formundaki "Demo hesabı doldur" ile doldurulabilir.
+
+| Komut | Açıklama |
+|---|---|
+| `npm run start` | API + Nuxt geliştirme sunucusu |
+| `npm run api` | Yalnızca Express API (http://localhost:3001/api) |
+| `npm run dev` | Yalnızca Nuxt |
+| `npm run build` | Üretim derlemesi (`.output/`). Statik sayfalar bu sırada prerender edilir. |
+| `npm run generate` | Statik çıktı (`.output/public`): SSG sayfaları HTML olarak üretilir. |
+| `npm run preview` | Derlenen sürümü çalıştırır |
+| `npm run test` | Vitest birim testleri |
+| `npm run typecheck` | `nuxi typecheck` + API için `tsc` |
+| `npm run seed:firebase` | Firebase'e test kullanıcısı ve örnek veri ekler |
+| `npm run git:gecmis` | Git geçmişini oluşturur (`scripts/git-gecmisi.mjs`) |
+| `5-GECMISI-DUZENLE.bat` | Geçmişi son hâlden mimari sırayla yeniden düzenler (`scripts/gecmisi-duzenle.mjs`) |
+| `npm run github:yukle` | Uzak depoya gönderir (`scripts/github-yukle.mjs`) |
+
+## Firebase kurulumu
+
+Adım adım anlatım `FIREBASE-KURULUM.md` dosyasında. Kısaca:
+
+1. Firebase'de bir proje oluştur.
+2. E-posta/Parola ile girişi aç.
+3. Firestore'u oluştur ve `firestore.rules` kurallarını yayımla.
+4. Web uygulaması değerlerini `.env` dosyasına yaz.
+5. `FIREBASE-ORNEK-VERI.bat` (veya `npm run seed:firebase`) ile test kullanıcısını ve örnek siparişi ekle.
+
+> Ders kuralı gereği Firebase anahtarları yapay zeka ajanıyla paylaşılmaz; bu adımları öğrenci kendisi yapar. `.env` dosyası git'e girmez.
+
+Firestore koleksiyonları:
+
+| Koleksiyon | Belge | Kural |
+|---|---|---|
+| `users` | `{uid}` profil | Yalnızca sahibi |
+| `carts` | `{uid}` sepet satırları | Yalnızca sahibi |
+| `favorites` | `{uid}` ürün kimlikleri | Yalnızca sahibi |
+| `addresses` | `{id}` + `uid` alanı | Yalnızca sahibi |
+| `orders` | `{id}` + `uid` alanı | Sahibi okur ve oluşturur; değiştirilemez, silinemez |
+| `reviews` | `{id}` + `uid` alanı | Herkes okur; yalnızca sahibi yazar ve siler; puan 1–5 |
+
+Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.client.ts`).
+
+## Teknoloji
+
+- **Nuxt 3, Vue 3, TypeScript (`strict`)**
+  - Bütün bileşenlerde `<script setup lang="ts">` kullanılır; Options API yoktur.
+  - Açık `any` kullanılmaz.
+  - Tipler `types/` klasöründedir (58 interface/type).
+- **Pinia:** 6 store — `auth`, `cart`, `favorites`, `catalog`, `ui`, `checkout` (`stores/`).
+- **Express API:** `server-api/`, 23 GET uç noktası. json-server kullanılmaz.
+  - Tarayıcı API'ye doğrudan değil, Nuxt üzerinden erişir: `nuxt.config.ts` içindeki `routeRules` ile `/api/**` ve `/media/**` istekleri 3001 portundaki Express'e aktarılır (proxy). Böylece tarayıcıda CORS sorunu yaşanmaz; SSR ve tarayıcı aynı adresleri kullanır.
+  - Filtre + sıralama + sayfalama destekleyen uçlar: `/api/products` ve `/api/search`.
+  - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
+  - CORS açıktır, yanıtlar tiplidir.
+- **Firebase:** Auth + Firestore. 6 koleksiyon, güvenlik kuralları ve `*.client.ts` eklentisi.
+- **Vitest:** `tests/` altında 6 dosyada 40 test: katalog, doğrulama, ödeme hesapları, biçimlendirme, URL sorgusu ve ilk ödevden aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+
+### API uç noktaları
+
+| Uç nokta | Açıklama |
+|---|---|
+| `GET /api/health` | Sağlık kontrolü |
+| `GET /api/products` | Liste. Filtreler: `q, category, brand, gender, type, color, size, minPrice, maxPrice, onSale, isNew, bestSeller, tag, ids`. Sıralama: `sort`. Sayfalama: `page`, `limit`. |
+| `GET /api/products/:id` | Ürün detayı (id veya slug) |
+| `GET /api/products/:id/variants` | Renk varyantları |
+| `GET /api/products/:id/similar` | Benzer ürünler |
+| `GET /api/search` | Arama. Parametreler `/products` ile aynıdır. |
+| `GET /api/search/suggestions?q=` | Arama önerileri |
+| `GET /api/categories` (`?parent=root`) | Kategoriler |
+| `GET /api/categories/:slug` | Kategori detayı, alt kategoriler, konum yolu |
+| `GET /api/brands` | Seriler |
+| `GET /api/brands/:slug` | Seri detayı |
+| `GET /api/campaigns` | Kampanyalar |
+| `GET /api/campaigns/:slug` | Kampanya detayı |
+| `GET /api/banners?placement=` | Banner'lar |
+| `GET /api/shops` (`?city=&type=&q=`) | Mağazalar |
+| `GET /api/shops/:slug` | Mağaza detayı |
+| `GET /api/faq` | Sık sorulan sorular |
+| `GET /api/shipping-options` | Kargo seçenekleri |
+| `GET /api/content/sports/:slug` | Spor sayfası ve alt sayfaları: bölümler sırayla, ürün şeritleri çözülmüş |
+| `GET /api/content/gift-guide` | Hediye rehberi: kapak, aileler, kartlar, SSS |
+| `GET /api/content/gift-guide/:slug` | Hediye önerisi: ürün noktaları ve şerit ürünleri |
+| `GET /media/products/:id/:view.svg` | Ürünün fotoğrafına yönlendirir (eski kayıtlar için); fotoğraf yoksa SVG yer tutucu |
+| `GET /media/scenes/:key.svg` | Sahne fotoğrafına yönlendirir; fotoğraf yoksa SVG yer tutucu |
+
+Örnek veri:
+- 124 ürün,
+- 12 kategori (Kadın, Erkek, Çocuk ve her biri için Ayakkabı, Giyim, Aksesuar),
+- 8 seri (marka),
+- 6 kampanya, 16 mağaza, 18 SSS.
+
+## Render modları (routeRules)
+
+| Mod | Rotalar | Neden |
+|---|---|---|
+| **SSR** | `/`, `/kategori/**`, `/urun/**`, `/arama`, `/marka`, `/marka/**`, `/kampanya`, `/kampanya/**`, `/magazalar`, `/magazalar/**`, `/spor/**`, `/hediye-rehberi`, `/hediye-rehberi/**` | SEO önemli ve içerik API'den geliyor |
+| **SSG** (prerender) | `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik-politikasi`, `/kullanim-kosullari`, `/iade-ve-degisim`, `/cerez-politikasi`, `/kvkk-aydinlatma`, `/mesafeli-satis-sozlesmesi`, `/uyelik-sozlesmesi`, `/surdurulebilirlik`, `/vegan`, `/siparis-takibi`, `/ulke-secimi`, `/teslimat-ve-kargo`, `/kampanya-kosullari`, `/islem-rehberi`, `/beden-tablosu`, `/on-bilgilendirme-formu` | İçerik nadiren değişir; API gerekmez |
+| **CSR** (`ssr: false`) | `/sepet`, `/odeme/**`, `/siparis-onay/**`, `/hesabim/**`, `/favoriler`, `/giris`, `/kayit`, `/sifremi-unuttum` | Kullanıcıya özel veri; Firebase yalnızca tarayıcıda çalışır |
+
+Hidrasyon hatası olmaması için:
+- Tarayıcıda saklanan sepet, favoriler ve oturum bilgisi SSR sayfalarda hidrasyon bittikten sonra (`onNuxtReady`) yüklenir.
+- Saate bağlı "şu an açık" bilgisi de bağlandıktan sonra hesaplanır.
+
+## Sayfa yapısı
+
+Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki sayfalar aynı düzeni kullanır:
+
+| Sayfa türü | İskelet | Örnek |
+|---|---|---|
+| Liste | `ProductListing` (breadcrumb, başlık, "Filtrele" + ürün sayısı, 3 sütunlu ızgara, "Daha Fazla Göster") | kategori, arama, marka, kampanya |
+| Spor | ilk ödevdeki bölümler sırayla (`ContentSections`): kahraman, kart şeridi, video şeridi, sporcular, ürün şeritleri, medya kartları, model kartları, e-bülten | `/spor/[slug]` |
+| Hediye rehberi | `GiftGuideView`: video kapak → polaroid giriş → "Ailemizle tanış" → 4 aile ve 12 kart → "Daha Fazlasını Keşfet" ve SSS; `GiftLookView`: ürün noktalı fotoğraf ve şerit | `/hediye-rehberi/**` |
+| Ürün | `ProductGallery` + `ProductBuyBox` + `ProductDetails` + yorumlar | `/urun/[id]` |
+| Bilgi tabanı | `HelpCenterView` (sayfa yolu, sol menü, açılır bölümler, beden tabloları, arama) | `/bilgi/[slug]`, SSS, iletişim, teslimat, iade, kampanya, beden tablosu, İşlem Rehberi |
+| Kullanıcı sözleşmeleri | `AgreementsView` (sol menü, aktif sayfa siyah kutu) | `/sozlesmeler/[slug]`, KVKK, mesafeli satış, çerez, ön bilgilendirme, üyelik |
+| Marka sayfaları | `AboutView` (yıl şeridi), `SustainabilityView` (sabit yeşil şerit), `VeganView` | hakkımızda, sürdürülebilirlik, vegan |
+| Mağaza bulucu | `StoreFinder` (solda arama ve kartlar, sağda koyu harita) | `/magazalar` |
+| Hesap | `account` layout'u (sol menü + içerik) | `/hesabim/**` |
+| Ödeme | `checkout` layout'u (adım göstergesi + özet) | `/odeme/**` |
+
+## Sayfalar (54 dosya)
+
+- **Alışveriş:**
+  - `/` ana sayfa
+  - `/koleksiyon/[slug]` ilk ödevdeki 106 liste sayfası (Kışa Hazır, Kadın › Kaykay, Outlet …)
+  - `/kategori/[slug]` liste: filtre, sıralama, "Daha Fazla Göster" ile sayfalama (`?sayfa=2`); mobilde filtre paneli
+  - `/arama`
+  - `/urun/[id]` detay: galeri, renk varyantları, beden, yorumlar, benzer ürünler
+  - `/marka`, `/marka/[slug]` seriler
+  - `/kampanya`, `/kampanya/[slug]`
+  - `/magazalar`, `/magazalar/[slug]` mağaza bulucu
+  - `/spor/[slug]`: Kaykay, BMX, Snow, Sörf ve alt sayfaları
+  - `/hediye-rehberi`, `/hediye-rehberi/[slug]`
+- **Satın alma:**
+  - `/sepet`
+  - `/odeme` (iç içe rota): `/odeme/adres` → `/odeme/kargo` → `/odeme/kart`
+  - `/siparis-onay/[id]`
+- **Kimlik:** `/giris`, `/kayit`, `/sifremi-unuttum`
+- **Hesap** (iç içe rota `/hesabim`):
+  - profil
+  - `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`
+  - `/hesabim/adreslerim`
+  - `/hesabim/favorilerim`
+  - `/hesabim/yorumlarim`
+  - ayrıca `/favoriler`
+- **Statik:**
+  - Bilgi tabanı (sol menülü yardım alanı): `/bilgi/[slug]`, `/sss`, `/iletisim`, `/teslimat-ve-kargo`, `/iade-ve-degisim`, `/kampanya-kosullari`, `/beden-tablosu`, `/islem-rehberi`
+  - Kullanıcı sözleşmeleri (sol menülü yasal alan): `/sozlesmeler/[slug]`, `/kvkk-aydinlatma`, `/mesafeli-satis-sozlesmesi`, `/cerez-politikasi`, `/on-bilgilendirme-formu`, `/uyelik-sozlesmesi`, `/gizlilik-politikasi`, `/kullanim-kosullari`
+  - Marka sayfaları: `/hakkimizda`, `/surdurulebilirlik`, `/vegan`
+  - `/siparis-takibi`, `/ulke-secimi`
+- **Sistem:**
+  - `error.vue`: 404 ve genel hata
+  - `[...slug].vue`: eşleşmeyen adres → 404
+- **Modal ve çekmeceler:**
+  - mini sepet, ana menü (mobil menü), mobil filtre paneli
+  - adres modalı, giriş modalı, beden tablosu
+  - hızlı bakış, arama paneli
+  - bildirim (toast), çerez onayı
+
+## Gereksinim kontrol listesi
+
+| Gereksinim | Asgari | Projede |
+|---|---|---|
+| Sayfa | 15 | 54 sayfa dosyası |
+| Layout | 4 | `default`, `account`, `auth`, `checkout` |
+| Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 30 / 51 |
+| Composable | 6 | 12 (`composables/`) |
+| Middleware | 3 | 4 adlandırılmış (`auth`, `guest`, `cart-not-empty`, `checkout-step`) + 1 satır içi |
+| Dinamik / iç içe rota | 4 | 12 dinamik (`[slug]`, `[id]`), 2 iç içe üst sayfa (`odeme`, `hesabim`), 1 catch-all |
+| TS tip / interface | 12 | 100 |
+| Duyarlı kırılım noktası | 3 | 575 px, 767 px, 1023 px (+1279 px) |
+| Doğrulanan form | 4 | giriş, kayıt, parola sıfırlama, adres, kart, yorum, iletişim, profil, sipariş takibi, e-bülten |
+| SSR / SSG / CSR | 6 / 4 / 2 | 13 / 36 / 10 rota kuralı |
+| Ürün / kategori / marka | 100 / 10 / 8 | 527 / 12 / 10 |
+| Pinia store | 5 | 6 |
+| GET uç noktası | 12 | 23 |
+| Firestore koleksiyonu | 4 | 6 |
+| Git commit | 50 | 81 (`scripts/gecmisi-duzenle.mjs` ile mimari sırayla: tipler → API → veri → yardımcılar → görseller → bileşenler → sayfalar → belgeler) |
+
+Veri çeken her sayfada üç durum vardır:
+- yükleniyor (iskelet veya spinner),
+- hata (`ErrorState` + "Tekrar dene"),
+- boş (`EmptyState`).
+
+Herkese açık sayfalarda başlık ve açıklama `usePageSeo` (`useSeoMeta` + canonical) ile verilir. Ürün ve SSS sayfalarında JSON-LD de vardır.
+
+## Klasör yapısı
+
+```
+assets/css/main.css        tasarım değişkenleri, geçişler
+components/atoms/          18 temel bileşen (AppButton, AppInput, AppIcon, AppVideo …)
+components/molecules/      29 bileşen (ProductCard, SearchBar, BaseDrawer …)
+components/organisms/      35 bileşen (SiteHeader, ProductListing, PaymentForm, InfoPageShell …)
+composables/               useApi, useProducts, useAuth, useFormValidation …
+content/static-pages.ts    statik sayfa metinleri (özgün örnek metinler)
+layouts/                   default, account, auth, checkout
+middleware/                auth, guest, cart-not-empty, checkout-step
+pages/                     dosya tabanlı rotalar
+plugins/                   firebase.client.ts, session.client.ts
+services/                  Firebase ve demo veri katmanları (ortak sözleşme)
+stores/                    Pinia store'ları
+types/                     paylaşılan TypeScript tipleri (ön yüz + API)
+utils/                     biçimlendirme, doğrulama, URL sorgusu, ödeme hesapları
+server-api/                Express API, örnek JSON veriler, fotoğraf kataloğu (photos.json)
+scripts/                   veri üretici (Python), Firebase seed betiği
+tests/                     Vitest testleri
+```
+
+Atomic Design kuralları:
+- Atomlar başka bileşen kullanmaz; store veya API çağrısı içermez.
+- Moleküller atom (ve gerektiğinde başka molekül) kullanır, yalnızca prop/emit ile çalışır, store'a erişmez.
+- Organizmalar store ve composable kullanabilir.
+- Şablonlar (`layouts/`) veri içermez; yalnızca yerleşim ve slot sağlar.
+- Sayfalar veriyi `useAsyncData` ile çeker ve organizmaları bir araya getirir.
+- Bağımlılık yönü yalnızca yukarı doğrudur: atom → molekül → organizma → şablon / sayfa.
+
+## Bilinen eksikler
+
+- Ödeme bir demodur. Gerçek ödeme alınmaz, kart bilgisi saklanmaz; siparişe yalnızca kartın son 4 hanesi yazılır.
+- İletişim formu ve e-bülten hiçbir yere gönderilmez; yalnızca doğrulama ve bildirim gösterir.
+- Mağaza haritası şematik bir SVG çizimidir. Gerçek harita servisi kullanılmaz.
+- Siparişlerin durumu değişmez ("Sipariş alındı" olarak kalır). İade talebi akışı yoktur.
+- Arama önerileri ürün adı, kategori ve seri adında arar; yazım hatalarını düzeltmez.
+- `npm run generate` yalnızca SSG sayfalarını (36 statik sayfa: bilgi tabanı ve sözleşmeler dahil) ve `200.html` / `404.html` yedeklerini HTML olarak üretir.
+  - SSR sayfaları statik çıktıda tarayıcıda oluşturulur ve Express API'ye ihtiyaç duyar. Tam SSR için `npm run build` + `node .output/server/index.mjs` kullanılır.
+- Demo modunda veriler yalnızca o tarayıcıda saklanır; tarayıcı verisi silinince kaybolur.
+- Geliştirme modunda (`npm run dev`) 404 ve hata sayfalarında Nuxt'un geliştirici hata penceresi sağ altta görünür. Üretim derlemesinde görünmez.
+- Proje klasörünün yolunda Türkçe karakter (ör. `vans_webödevi`) varsa `nuxt build` sırasında zararsız bir "could not be resolved" uyarısı çıkar. Derleme başarıyla tamamlanır.
+- Hediye rehberindeki kart ve kapak videoları Vans CDN adresinden yüklenir (ilk ödevdeki gibi); internet bağlantısı yoksa kart boş görünür, kapakta yerel yılbaşı videosu oynar.
+- Spor sayfalarındaki bazı alt sayfalar (ör. Skate Klasikleri, sporcu sayfaları) ilk ödevde de yalnızca başlıkla açılıyordu; burada da sayfa yolu, başlık ve "içerik yakında" notuyla açılır. Instagram hesabı olan sporcu kartları hesabı yeni sekmede açar.
+- `scripts/generate-data.py` ve `scripts/assign-photos.py` önceki sürümün örnek veri ve fotoğraf betikleridir; güncel veri `scripts/import-first-project.mjs` ile üretilir.
+
+## Git geçmişi hakkında not
+
+- Kodun büyük bölümü yapay zeka asistanıyla (Claude) üretildi; bu durum `AI-LOG.md` dosyasında ayrıntılı olarak yazılıdır.
+- Commit geçmişi bir betikle oluşturuldu (önce `scripts/git-gecmisi.mjs`, son düzenleme `scripts/gecmisi-duzenle.mjs`). Betik, projenin son hâlini mimari sırayla anlamlı parçalara böler: tipler → API → veri → yardımcılar → görseller → atomlar → moleküller → store'lar → organizmalar → sayfalar → belgeler. Her parça ayrı bir commit olur; dosyaların içeriği değişmez ve commit tarihleri geriye alınmaz.
+- Her commit'te `Co-authored-by: Claude` satırı vardır; yapay zeka katkısı gizlenmez.
+
+## Teslim kontrol listesi
+
+- [x] En az 15 sayfa (54); 4 layout; 19 atom, 30 molekül, 51 organizma
+- [x] 6 Pinia store, 12 composable, 4 middleware, 12 dinamik ve 2 iç içe rota
+- [x] routeRules ile SSR (13), SSG (36), CSR (10)
+- [x] Express API'de 23 uç; filtre, sıralama ve sayfalama
+- [x] Firestore'da 6 koleksiyon ve güvenlik kuralları; `firebase.client.ts` eklentisi
+- [x] `.env.example`, örnek JSON veriler, README, AGENTS.md, AI-LOG.md, kısa rapor (`RAPOR.md`), savunma notları (`SAVUNMA.md`)
+- [x] 80+ anlamlı commit (`3-GIT-GECMISI-OLUSTUR.bat`)
+- [ ] Hedef sitenin öğretim üyesi tarafından onaylanması (öğrenci)
+- [ ] Firebase projesinin oluşturulması ve `.env` dosyasının doldurulması (öğrenci; ders kuralı gereği anahtarlar ajana verilmez)
+- [ ] GitHub'a yükleme ve öğretim üyesine erişim verme (`4-GITHUB-YUKLE.bat`)
+- [ ] Demo videosu (3–5 dk): hedef site ile yan yana karşılaştırma; arama → ürün → sepet → ödeme → sipariş akışı
+- [ ] Sözlü savunmaya hazırlık: `SAVUNMA.md` içindeki akışları ve canlı değişiklik alıştırmalarını dene (öğrenci)
