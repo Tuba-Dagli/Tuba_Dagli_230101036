@@ -284,7 +284,7 @@ Atomic Design kuralları:
 - Demo modunda veriler yalnızca o tarayıcıda saklanır; tarayıcı verisi silinince kaybolur.
 - Geliştirme modunda (`npm run dev`) 404 ve hata sayfalarında Nuxt'un geliştirici hata penceresi sağ altta görünür. Üretim derlemesinde görünmez.
 - Proje klasörünün yolunda Türkçe karakter (ör. `vans_webödevi`) varsa `nuxt build` sırasında zararsız bir "could not be resolved" uyarısı çıkar. Derleme başarıyla tamamlanır.
-- Hediye rehberindeki kart ve kapak videoları Vans CDN adresinden yüklenir (ilk ödevdeki gibi); internet bağlantısı yoksa kart boş görünür, kapakta yerel yılbaşı videosu oynar.
+- Hediye rehberindeki kart ve kapak videoları Vans CDN adresinden yüklenir. Bağlantı yoksa ya da CDN yavaşsa kapakta yerel yılbaşı videosu oynar, kartlarda o kişinin yerel kombin fotoğrafı görünür.
 - Spor sayfalarındaki bazı alt sayfalar (ör. Skate Klasikleri, sporcu sayfaları) ilk ödevde de yalnızca başlıkla açılıyordu; burada da sayfa yolu, başlık ve "içerik yakında" notuyla açılır. Instagram hesabı olan sporcu kartları hesabı yeni sekmede açar.
 - `scripts/generate-data.py` ve `scripts/assign-photos.py` önceki sürümün örnek veri ve fotoğraf betikleridir; güncel veri `scripts/import-first-project.mjs` ile üretilir.
 
