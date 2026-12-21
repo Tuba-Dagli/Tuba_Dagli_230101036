@@ -1,4 +1,4 @@
-// İlk ödevden aktarılan içerik sayfalarının bütünlük testleri:
+// Aktarılan içerik sayfalarının bütünlük testleri:
 // bağlantıların gerçek rotalara gitmesi, bölümlerdeki ürünlerin katalogda olması, bilgi tabanı araması.
 import { describe, expect, it } from 'vitest'
 import type { ContentSection } from '../types'
@@ -43,7 +43,7 @@ function linksOf(section: ContentSection): string[] {
   }
 }
 
-describe('aksiyon sporu sayfaları (ilk ödevden)', () => {
+describe('aksiyon sporu sayfaları', () => {
   it('dört spor sayfası bölümleriyle birlikte gelir', () => {
     for (const slug of ['kaykay', 'bmx', 'snow', 'sorf']) {
       const page = db.contentPages.find((item) => item.slug === slug)
