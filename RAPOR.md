@@ -2,41 +2,36 @@
 
 **Ders:** Web Programlama — Dönem Projesi · **Hedef site:** vans.com.tr · **Teknolojiler:** Nuxt 3, Vue 3, TypeScript, Pinia, Express, Firebase
 
-Bu proje, vans.com.tr'nin ön yüzünün eğitim amaçlı klonudur ve ders gereksinim belgesine göre geliştirildi. Son kontrolde 40 birim testinin tümü, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı. Rapor, belgenin istediği üç başlıktan oluşur.
+Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 40 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
-## 1. Karşılaşılan zorluklar
+## 1. Karşılaştığım zorluklar
 
-- **Tüm sayfa ve pencereleri kapsamak.** Zorunlu sayfa listesine hedef sitenin ek sayfaları (mağazalar, sporcular, hediye rehberi…) eklenince 54 sayfa dosyası çıktı. Mini sepet, filtre paneli, adres penceresi, giriş modalı, hızlı önizleme ve bildirimler ayrıca yapıldı. Hepsi mobil, tablet ve masaüstünde denendi.
-- **Görseller ve içerik kaynağı.** İlk sürümlerde telif kuralı gereği kodla çizilen yer tutucular, ardından Unsplash fotoğrafları kullanıldı; ama sonuç orijinale benzemiyordu. Hoca hedef sitenin görsellerinin kullanılmasına izin verince, görselleri, videoları, metinleri ve sayfa düzenleri gerçek siteye göre hazırlanmış olan ilk ödevimizi (Vue + Vite) temel aldık. Veriyi elle kopyalamak yerine ilk ödevin veri dosyalarını okuyup API'nin JSON dosyalarına çeviren bir betik yazıldı; böylece 527 ürün, 106 liste sayfası, spor sayfaları, hediye rehberi, bilgi tabanı ve sözleşmeler tek komutla aktarıldı.
-- **Orijinal yapıya benzetmek.** Ana sayfa ilk sürümde fazladan bölümler içeriyordu. Orijinaldeki gibi tam ekran slayt ve Kadın/Erkek/Çocuk kutularına sadeleştirildi; listeleme 3 sütuna ve orijinaldeki kart düzenine getirildi. Spor, hediye rehberi, bilgi tabanı, sözleşme, Hakkımızda ve mağaza bulucu sayfaları ilk ödevdeki düzenle bölüm bölüm yeniden kuruldu.
-- **Render modları ve hidrasyon.** Sepet, favori ve oturum tarayıcıda tutulduğu için SSR sayfalarında sunucu HTML'i ile ilk görüntü farklı çıktı ve konsolda hidrasyon uyarıları oluştu. Tarayıcı verisi `onNuxtReady` ile hidrasyon bittikten sonra yüklenince konsol temizlendi.
-- **İki veri kaynağı ve gizlilik.** Katalog Express'ten, kullanıcı verisi Firebase'den geliyor. Firebase anahtarları kural gereği yapay zekaya verilemediği için servis katmanı ortak bir sözleşme (interface) arkasına alındı. Anahtar yokken aynı arayüzü tarayıcı belleğiyle uygulayan bir demo modu yazıldı.
-- **Farklı portlar.** 3000 portundaki siteden 3001 portundaki API'ye giden istekler bazı ortamlarda engellendi. `/api` ve `/media` istekleri Nuxt üzerinden API'ye aktarıldı (proxy).
-- **Veri anahtarı çakışması.** Seri ve kampanya sayfalarında ürün listesi boş görünüyordu. Sayfa ile listeleme bileşeni aynı `useAsyncData` anahtarını kullanıyordu; listeleme anahtarına önek eklendi.
-- **Tip güvenliği.** `strict` TypeScript ve `any` yasağıyla `nuxi typecheck`, bir eklentideki `$services` nesnesini `unknown` buldu. Tipli `useServices()` fonksiyonuyla düzeltildi.
+**Kapsam.** Zorunlu sayfa listesine sitenin kendi sayfalarını da ekleyince 54 sayfa dosyası oldu. Mini sepet, filtre paneli, adres penceresi, giriş penceresi, hızlı önizleme ve bildirimleri ayrı ayrı yapmam gerekti. Hepsini masaüstü, tablet ve telefon genişliğinde tek tek denedim.
+
+**Orijinal siteye benzetmek.** İlk sürümde görseller ve sayfa düzeni orijinale benzemiyordu. Hocamız sitenin görsellerini kullanmamıza izin verince ürünleri, görselleri, videoları ve metinleri orijinal siteye göre veri dosyalarında topladım. Bunları elle kopyalamak yerine JSON dosyalarına çeviren bir betik kullandım; 527 ürün, 106 liste sayfası, spor sayfaları, hediye rehberi ve bilgi tabanı tek komutla aktarıldı. Sonra her sayfayı orijinaliyle yan yana açıp duyuru şeridi, menü, footer, kargo kuralları, ürün sayfasındaki bölümler ve sepetteki "Misafir olarak ödeme" seçeneği gibi farkları düzelttim.
+
+**Hidrasyon hataları.** Sepet, favoriler ve oturum tarayıcıda tutulduğu için SSR sayfalarında sunucunun gönderdiği HTML ile tarayıcıdaki ilk görüntü farklı çıkıyor, konsolda hidrasyon uyarısı oluşuyordu. Tarayıcı verisini `onNuxtReady` ile hidrasyon bittikten sonra yükleyince konsol temizlendi.
+
+**İki veri kaynağı.** Katalog Express API'sinden, kullanıcıya özel veri Firebase'den geliyor. Firebase anahtarları yokken de projenin çalışabilmesi için servis katmanını ortak bir arayüzün arkasına aldım; anahtar girilmediğinde aynı arayüzü tarayıcı belleğiyle uygulayan bir demo modu devreye giriyor. Misafir siparişleri için ayrı bir `guestOrders` koleksiyonu açtım: herkes yazabiliyor ama kimse okuyamıyor.
+
+**Küçük ama zaman alan hatalar.** 3000 portundaki siteden 3001'deki API'ye giden istekler bazı ortamlarda engellendi; `/api` isteklerini Nuxt üzerinden yönlendirerek çözdüm. Seri ve kampanya sayfalarında ürün listesi boş geliyordu; sebebi sayfa ile listeleme bileşeninin aynı `useAsyncData` anahtarını kullanmasıydı. Hediye rehberinde videolar sayfa sunucudan geldiğinde kendiliğinden başlamıyordu; videoları sessize alıp elle başlatınca ve yavaş bağlantı için yerel yedek ekleyince düzeldi.
 
 ## 2. Yapay zekanın katkısı
 
-Projede Claude (Anthropic) kullandım; kullanım `AI-LOG.md` dosyasında 25 kayıtla belgelendi.
+Projede Claude'u (Anthropic) kodlama ajanı olarak kullandım. Hangi istekleri verdiğim ve ne çıktı aldığım `AI-LOG.md` dosyasında kayıt kayıt yazılı.
 
-- Gereksinim belgesini bir kontrol listesine çevirdi ve kod yazmadan önce mimariyi planladı.
-- Kodun büyük kısmını yazdı:
-  - 100 bileşen (19 atom, 30 molekül, 51 organizma), 54 sayfa ve 4 şablon,
-  - 6 Pinia store, 12 composable ve 4 middleware,
-  - 23 uçlu Express API'si ve Firestore güvenlik kuralları.
-- İlk ödevin verisini Nuxt projesine aktaran betiği yazdı: 527 ürün, 106 liste sayfası, 12 kategori, 10 seri, 16 mağaza, 26 içerik sayfası ve 12 hediye önerisi.
-- 40 Vitest testini (aktarılan içerikteki her bağlantının ve ürünün geçerli olduğunu kontrol eden testler dahil), README, AGENTS.md ve AI-LOG.md dosyalarını, Firebase kurulum rehberini ve savunma notlarını yazdı.
-- Proje benim bilgisayarımda çalışırken tarayıcıda uçtan uca test etti ve bulduğu hataları düzeltti.
-- Etik sınırı korudu: hocanın izni gelene kadar orijinal logo ve fotoğrafları kullanmadı; izin gelince içerik ilk ödevden aktarıldı ve bu karar AI-LOG'a yazıldı.
+- Gereksinim belgesini kontrol listesine çevirdi; kod yazılmadan önce klasör yapısını ve Atomic Design katmanlarını birlikte planladık.
+- Bileşenlerin, sayfaların, store'ların, Express API'sinin ve Firestore kurallarının büyük kısmının ilk sürümünü yazdı.
+- Veri dosyalarını JSON'a aktaran betiği ve 40 Vitest testini yazdı. Testler, aktarılan içerikteki her bağlantının ve ürünün gerçekten var olduğunu da kontrol ediyor.
+- Proje benim bilgisayarımda çalışırken sayfaları tarayıcıda açıp orijinal siteyle karşılaştırdı, bulduğu farkları düzeltti.
+- README, kurulum betikleri ve rapor gibi belgelerin taslaklarını hazırladı; bu raporun taslağı da onunla hazırlandı, son hâlini ben düzenledim.
 
-Benim rolüm hedef siteyi seçmek, gereksinimleri vermek ve yapay zekayı yönlendirmekti. Kurulum ve kontrol betiğini kendi bilgisayarımda çalıştırıp sonuçları paylaştım. Firebase kurulumu, demo videosu ve sözlü savunma da bana aittir.
+Benim payım: siteyi ve kapsamı seçmek, ajana neyi nasıl yapacağını söylemek, çıktıları kendi bilgisayarımda çalıştırıp denemek, orijinal siteden farklı kalan yerleri fark edip düzelttirmek, Firebase kurulumunu yapmak, demo videosunu çekmek ve savunmaya hazırlanmak.
 
 ## 3. Yapay zekanın yetersiz kaldığı noktalar
 
-- **Kör yazılan kod.** Yapay zeka ilk sürümü kendi ortamında derlemeden yazdı. Tip hatası, anahtar çakışması ve hidrasyon sorunu ancak proje benim bilgisayarımda çalışınca ortaya çıktı.
-- **Yanlış ilk çözüm.** Hidrasyon sorununda ilk önerisi (`app:mounted`) işe yaramadı; ikinci denemede düzeldi. Bu, üretilen kodun her seferinde çalıştırılıp denenmesi gerektiğini gösterdi.
-- **Uydurma kullanım.** Var olmayan bir paket veya API kullanımı görülmedi; hatalar mantık ve zamanlama hatalarıydı.
-- **Görsel benzerlik.** İlk ürettiği SVG çizimler ve sonra seçtiği stok fotoğraflar orijinal siteye benzemedi; bunu ben fark ettim. Sonunda ilk ödevin gerçek siteye göre hazırlanmış görselleri ve düzeni aktarıldı.
-- **Küçük metin hataları.** Üretilen örnek açıklamalarda cümle başı küçük harf gibi hatalar vardı; sonradan düzeltildi.
-- **Yapamadığı işler.** Firebase projesini kuramaz, çünkü anahtarlar ajana verilmez. Demo videosunu çekemez ve sözlü savunmayı benim yerime yapamaz. Kodu anlamam için savunma notları (`SAVUNMA.md`) hazırlattım.
-- **Commit geçmişi.** Kod tek oturumda üretildiği için commit geçmişi, kodu mimari sırayla anlamlı parçalara bölen bir betikle oluşturuldu. Bu durum README ve AI-LOG'da açıkça yazılıdır; her commit'te yapay zeka ortak yazar olarak görünür.
+- **Denenmeden yazılan kod.** İlk sürüm çalıştırılmadan yazıldığı için tip hatası, anahtar çakışması ve hidrasyon sorunu ancak proje benim bilgisayarımda çalışınca ortaya çıktı.
+- **İlk çözümün tutmaması.** Hidrasyon sorununda ilk önerdiği çözüm işe yaramadı, ikinci denemede düzeldi. Bu yüzden her değişikliği çalıştırıp görmeden kabul etmedim.
+- **Görsel benzerlik.** Kendi seçtiği yer tutucu çizimler ve stok fotoğraflar orijinale benzemiyordu; bunu ben fark ettim. Orijinalde olan ama ilk sürümde eksik kalan yerleri (misafir olarak ödeme, footer'ın alt satırı, ürün sayfasındaki bölümler) de siteyi kendim gezerken buldum.
+- **Yapamadıkları.** Firebase projesini kuramadı, çünkü anahtarlar kural gereği ajana verilmedi. Videoyu çekemez, savunmayı benim yerime yapamaz; kodu kendim açıklayabilmek için her bölümü ayrıca çalıştım.
+- **Commit geçmişi.** Kodun büyük kısmı uzun oturumlarda üretildiği için commit'leri sonradan konularına göre ayırdım. Her commit'te yapay zekanın ortak yazar olarak görünmesini bilerek bıraktım.

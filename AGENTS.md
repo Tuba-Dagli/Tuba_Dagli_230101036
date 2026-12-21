@@ -11,8 +11,8 @@ Bu repoda çalışan yapay zeka ajanları (Claude, Copilot, Cursor vb.) aşağı
 
 ## Etik ve güvenlik
 
-- Görseller, videolar, metinler ve logo **ilk ödevden** (üst klasördeki Vue + Vite projesi) aktarılır; hoca hedef sitenin görsellerinin kullanılmasına izin verdi.
-  - Aktarma `scripts/import-first-project.mjs` ile yapılır (`ILK-ODEV-AKTAR.bat`). Üretilen JSON dosyaları (`server-api/data/*.json`, `content/*.json`) elle düzenlenmez; değişiklik ilk ödevin `src/data/` dosyalarında yapılıp betik yeniden çalıştırılır.
+- Görseller, videolar, metinler ve logo, orijinal siteye göre hazırlanmış veri dosyalarından (`../src/data`, `../public`) aktarılır; hoca hedef sitenin görsellerinin kullanılmasına izin verdi.
+  - Aktarma `scripts/veri-aktar.mjs` ile yapılır (`VERI-AKTAR.bat`). Üretilen JSON dosyaları (`server-api/data/*.json`, `content/*.json`) elle düzenlenmez; değişiklik `src/data/` veri dosyalarında yapılıp betik yeniden çalıştırılır.
   - Fiyat, stok, puan ve yorum sayıları örnek veridir.
 - Hedef sitenin API'lerine otomatik istek atma; scraping yapma.
 - Gizli anahtar, Firebase yapılandırması veya kişisel veri isteme, yazma ya da commit'leme.
@@ -64,7 +64,7 @@ Bu repoda çalışan yapay zeka ajanları (Claude, Copilot, Cursor vb.) aşağı
 - Layout dosyalarına veri çekme veya store okuma ekleme.
 - Tarayıcıya özgü API'leri (`window`, `localStorage`, Firebase) SSR sırasında çalışacak yerde kullanma; `onMounted` ya da `*.client.ts` eklentisi kullan.
 - Şablon içinde otomatik içe aktarılan yardımcı fonksiyonları (`formatPrice` vb.) doğrudan çağırma; `computed` ile hazırla.
-- Hedef siteye otomatik istek atma (scraping); ilk ödevden aktarılan JSON dosyalarını elle düzenleme.
+- Hedef siteye otomatik istek atma (scraping); veri dosyalarından aktarılan JSON dosyalarını elle düzenleme.
 - `.env` dosyasını, API anahtarlarını veya kişisel verileri commit'leme ya da ajana verme.
 - json-server gibi hazır sahte API araçları ekleme; katalog API'si `server-api/` içindeki Express kodudur.
 - Çalıştırıp test etmeden commit atma; tek seferde devasa commit atma.

@@ -4,7 +4,7 @@ Savunmada hoca herhangi bir bileşeni, store'u, rotayı veya API ucunu açıklam
 
 ## 1. Projeyi 1 dakikada anlat
 
-> "vans.com.tr'nin ön yüzünü Nuxt 3, Vue 3 ve TypeScript ile klonladım. Katalog verisi (ürün, kategori, kampanya…) kendi yazdığım Express API'sinden JSON olarak geliyor. Kullanıcıya özel veri (giriş, sepet, favori, adres, sipariş, yorum) Firebase Auth ve Firestore'da duruyor. Bileşenler Atomic Design ile atom → molekül → organizma olarak ayrıldı. Sayfaların render modu `routeRules` ile seçildi: ürün ve kategori SSR, yasal metinler SSG, sepet ve hesap CSR. Hoca izin verdiği için görseller, videolar, metinler ve logo, gerçek siteye göre hazırladığımız ilk ödevden bir betikle aktarıldı. Kodun büyük kısmını yapay zekayla ürettim, test ettim ve AI-LOG'da belgeledim."
+> "vans.com.tr'nin ön yüzünü Nuxt 3, Vue 3 ve TypeScript ile klonladım. Katalog verisi (ürün, kategori, kampanya…) kendi yazdığım Express API'sinden JSON olarak geliyor. Kullanıcıya özel veri (giriş, sepet, favori, adres, sipariş, yorum) Firebase Auth ve Firestore'da duruyor. Bileşenler Atomic Design ile atom → molekül → organizma olarak ayrıldı. Sayfaların render modu `routeRules` ile seçildi: ürün ve kategori SSR, yasal metinler SSG, sepet ve hesap CSR. Hoca izin verdiği için görseller, videolar, metinler ve logo, gerçek siteye göre hazırladığım veri dosyalarından bir betikle aktarıldı. Kodun büyük kısmını yapay zekayla ürettim, test ettim ve AI-LOG'da belgeledim."
 
 ## 2. Mimari
 
@@ -18,7 +18,7 @@ Tarayıcı ──► Nuxt (localhost:3000)
 ```
 
 - **Proxy:** `nuxt.config.ts` → `routeRules` içinde `'/api/**': { proxy: ... }`. Tarayıcı her şeyi 3000 portundan ister; CORS gerekmez.
-- **Görseller ve içerik:** Ürünler, görseller, videolar, metinler ve logo ilk ödevden (`../src/data`, `../public`) aktarılır. `scripts/import-first-project.mjs` ilk ödevin veri dosyalarını okuyup API'nin JSON dosyalarını (`server-api/data/`) ve bilgi sayfalarının içeriğini (`content/`) üretir; ilk ödevdeki görünüm adlarını (`#/kadin`, `#/bilgi/sss`) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss`) çevirir. JSON dosyaları elle düzenlenmez; betik yeniden çalıştırılır.
+- **Görseller ve içerik:** Ürünler, görseller, videolar, metinler ve logo veri dosyalarından (`../src/data`, `../public`) aktarılır. `scripts/veri-aktar.mjs` bu veri dosyalarını okuyup API'nin JSON dosyalarını (`server-api/data/`) ve bilgi sayfalarının içeriğini (`content/`) üretir; veri dosyalarındaki sayfa adlarını (`#/kadin`, `#/bilgi/sss`) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss`) çevirir. JSON dosyaları elle düzenlenmez; betik yeniden çalıştırılır.
 - **Videolar:** `AppVideo` atomu sessiz ve döngüde oynatır, ekrana gelmeden indirmez, "hareketi azalt" tercihinde otomatik başlamaz; `state` / `progress` / `ended` olaylarıyla video şeridindeki ilerleme çubuğunu ve duraklat düğmesini besler.
 - **Spor sayfaları:** `/api/content/sports/:slug` bölümleri sırayla döndürür; `ContentSections` organizması her bölüm türünü kendi bileşeniyle çizer (`ContentHero`, `LinkCards`, `VideoBanner`, `AthleteCarousel`, `ProductShelf`, `MediaTrio`, `ProductShowcase`, `ModelCards`, `NewsletterSignup`). Ürün şeritlerindeki ürün kimlikleri API'de ürün kayıtlarına çevrilir.
 

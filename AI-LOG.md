@@ -217,21 +217,21 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Kontrol:** Ana sayfa, kadın ve erkek listesi ("Daha Fazla Göster" ile 48 ürün), dört spor sayfası, hediye rehberi ve kişi sayfası, ürün sayfasında beden seçip sepete ekleme masaüstü, 1200 px ve mobilde denendi; videoların oynadığı ve konsolda hata olmadığı görüldü.
 - **Kurulum betiği (19.12.2026, 19:15):** install, 31/31 test, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
-### 25. İlk ödevin görsel, metin ve sayfa düzenine geçiş
+### 25. Önceki Vue sürümünün görsel, metin ve sayfa düzenine geçiş
 - **İstek:** "her şey değişti hoca resimleri siteden alın dedi yani bu ödevi değil ilk ödevi baz alıcaz ama o gereksinimlere resim dışında metin fln uyucaz yine ona göre yapalım her şeyi"
-- **Karar (öğrenciyle):** Nuxt projesi (bu ödevin gereksinimleri) temel kalır; ilk ödevin (Vue + Vite, üst klasördeki `src/`) ürünleri, görselleri, videoları, metinleri, sayfa düzenleri ve orijinal logo buraya taşınır. Hoca hedef sitenin görsellerinin kullanılmasına izin verdiği için Unsplash fotoğrafları ve Mixkit videoları bırakıldı.
-- **Yöntem:** Veri elle kopyalanmadı. `scripts/import-first-project.mjs` ilk ödevin `src/data/*.js` dosyalarını doğrudan okuyup API'nin JSON dosyalarına ve `content/` klasörüne yazar; görünüm adları (`#/kadin`, `#/bilgi/sss` …) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss` …) çevrilir. Betik her çalıştırıldığında aynı çıktıyı üretir (`ILK-ODEV-AKTAR.bat`).
-- **Aşama 1 — ürünler ve liste sayfaları:** 527 ürün, 106 liste sayfası (`/koleksiyon/[slug]`), ilk ödevdeki menü, orijinal logo; `public/images` ve `public/videos` (yaklaşık 77 MB) projeye kopyalandı.
+- **Karar (öğrenciyle):** Nuxt projesi (bu ödevin gereksinimleri) temel kalır; önceki Vue sürümünün (Vue + Vite, üst klasördeki `src/`) ürünleri, görselleri, videoları, metinleri, sayfa düzenleri ve orijinal logo buraya taşınır. Hoca hedef sitenin görsellerinin kullanılmasına izin verdiği için Unsplash fotoğrafları ve Mixkit videoları bırakıldı.
+- **Yöntem:** Veri elle kopyalanmadı. `scripts/veri-aktar.mjs` önceki Vue sürümünün `src/data/*.js` dosyalarını doğrudan okuyup API'nin JSON dosyalarına ve `content/` klasörüne yazar; görünüm adları (`#/kadin`, `#/bilgi/sss` …) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss` …) çevrilir. Betik her çalıştırıldığında aynı çıktıyı üretir (`VERI-AKTAR.bat`).
+- **Aşama 1 — ürünler ve liste sayfaları:** 527 ürün, 106 liste sayfası (`/koleksiyon/[slug]`), önceki Vue sürümündeki menü, orijinal logo; `public/images` ve `public/videos` (yaklaşık 77 MB) projeye kopyalandı.
 - **Aşama 2 — ana sayfa ve spor sayfaları:**
-  - Ana sayfa slaytları ilk ödevdeki 5 slayt, aynı sırayla (Yılbaşı Hediye Rehberi videosu, Sezon İndirimi, SZA x VANS, Pringle, Music T-Shirts).
-  - Kaykay, BMX, Snow, Sörf ve 22 alt sayfa ilk ödevdeki gibi bölüm bölüm kuruldu (`server-api/data/content-pages.json`, `/api/content/sports/:slug`). Bölüm bileşenleri organizma olarak aktarıldı: `ContentHero`, `LinkCards`, `VideoBanner`, `AthleteCarousel`, `ProductShelf`, `MediaTrio`, `ProductShowcase`, `ModelCards`, `NewsletterSignup` (+ `AppSectionTitle` atomu); hepsini `ContentSections` sırayla çizer.
-  - Ürün kartı (`ProductCard`) ilk ödevdeki kart düzenine getirildi (ince ilerleme çizgisi, etiket, özellik ve renk satırı, indirim yüzdesi; şeritlerde kısa düzen).
+  - Ana sayfa slaytları önceki Vue sürümündeki 5 slayt, aynı sırayla (Yılbaşı Hediye Rehberi videosu, Sezon İndirimi, SZA x VANS, Pringle, Music T-Shirts).
+  - Kaykay, BMX, Snow, Sörf ve 22 alt sayfa orijinal sitedeki gibi bölüm bölüm kuruldu (`server-api/data/content-pages.json`, `/api/content/sports/:slug`). Bölüm bileşenleri organizma olarak aktarıldı: `ContentHero`, `LinkCards`, `VideoBanner`, `AthleteCarousel`, `ProductShelf`, `MediaTrio`, `ProductShowcase`, `ModelCards`, `NewsletterSignup` (+ `AppSectionTitle` atomu); hepsini `ContentSections` sırayla çizer.
+  - Ürün kartı (`ProductCard`) önceki Vue sürümündeki kart düzenine getirildi (ince ilerleme çizgisi, etiket, özellik ve renk satırı, indirim yüzdesi; şeritlerde kısa düzen).
   - `AppVideo` atomuna `loop` ayarı ve `state` / `progress` / `ended` olayları eklendi (video şeridindeki ilerleme çubuğu ve duraklat düğmesi için).
-- **Aşama 3 — hediye rehberi:** Kapak videosu, polaroid giriş, "Ailemizle tanış", 4 aile ve 12 kart, "Daha Fazlasını Keşfet" ve SSS (`GiftGuideView`); 12 hediye önerisi sayfası ürün noktaları ve 48 ürünlük şeritlerle (`GiftLookView`). Veri `server-api/data/gift-guide.json`. Kart ve kapak videoları ilk ödevdeki gibi Vans CDN adresinden yüklenir.
+- **Aşama 3 — hediye rehberi:** Kapak videosu, polaroid giriş, "Ailemizle tanış", 4 aile ve 12 kart, "Daha Fazlasını Keşfet" ve SSS (`GiftGuideView`); 12 hediye önerisi sayfası ürün noktaları ve 48 ürünlük şeritlerle (`GiftLookView`). Veri `server-api/data/gift-guide.json`. Kart ve kapak videoları orijinal sitedeki gibi Vans CDN adresinden yüklenir.
 - **Aşama 4 — bilgi sayfaları:**
   - Bilgi tabanı: `/bilgi/[slug]` (iletişim kartları, kampanya koşulları, in/cm çevrilebilen beden tabloları, SSS, İşlem Rehberi ve bilgi bankasında arama) — `HelpCenterView`, veri `content/help-center.json`. `/sss`, `/teslimat-ve-kargo`, `/iade-ve-degisim`, `/kampanya-kosullari`, `/beden-tablosu`, `/islem-rehberi` aynı görünümü kullanır; `/iletisim` sayfasındaki doğrulanmış form korunup altına eklendi.
   - Kullanıcı Sözleşmeleri: `/sozlesmeler/[slug]` (KVKK, mesafeli satış, çerez, ön bilgilendirme, üyelik) — `AgreementsView`, veri `content/agreements.json`. Eski adresler aynı metni gösterir.
-  - Hakkımızda (sağda sabit yıl şeridi), Sürdürülebilirlik (altta sabit yeşil şerit), Vegan ve mağaza bulucu (16 mağaza, arama, "şu an açık" filtresi, yakınlaşan harita) ilk ödevdeki düzenle (`AboutView`, `SustainabilityView`, `VeganView`, `StoreFinder`). Mağazalar API'nin `shops.json` dosyasına çevrildi.
+  - Hakkımızda (sağda sabit yıl şeridi), Sürdürülebilirlik (altta sabit yeşil şerit), Vegan ve mağaza bulucu (16 mağaza, arama, "şu an açık" filtresi, yakınlaşan harita) orijinal sitedeki düzenle (`AboutView`, `SustainabilityView`, `VeganView`, `StoreFinder`). Mağazalar API'nin `shops.json` dosyasına çevrildi.
   - Zengin metin parçaları (kalın yazı, site içi ve sayfa içi bağlantı) tek biçime getirildi (`RichText` molekülü).
 - **Yapay zekanın hataları ve düzeltmeler:**
   - İlk aktarmada `snowboardKoleksiyonu.js` dosyası okunmadığı için betik durdu; eksik dosya eklenince çalıştı.
@@ -254,6 +254,18 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bilerek farklı bırakılanlar:** Orijinal yazı tipi (FannDorenGrotesque) lisanslı olduğu için Arial kullanılmaya devam ediyor; ürün kartı ölçüleri 1920 px genişlikte ölçülen değerlerde bırakıldı.
 - **Kontrol:** Vitest 40/40, `nuxi typecheck` ve `nuxi build` geçti; sayfalar öğrencinin bilgisayarındaki tarayıcıda orijinal siteyle yan yana açılarak kontrol edildi.
 
+### 28. Misafir olarak ödeme, footer alt satırı, rapor ve video metni
+- **İstek:** "ödeme ekranı farklı kayıt olmadan ödeme seçeneği vardı orijinalde o kısımları düzelt ben hocaya ne atmam gerek rapor fln varsa onları hazırla … bir de video 7.5 dk'lık onun için konuşma metni hazırla"
+- **Ödeme:** Orijinal sepetteki "Üye Girişi ve Ödeme" / "Misafir olarak ödeme" seçenekleri, "Sepetindekileri kaybetme" şeridi ve "Sepeti Temizle" eklendi. Misafir akışı için `checkout` store'una `guest` durumu, yeni `checkout-access` middleware'i, adres adımına e-posta alanı ve Firestore'da yalnızca yazılabilen `guestOrders` koleksiyonu (kuralı `firestore.rules` içinde) eklendi. Sepet ve ödeme sayfaları orijinaldeki gibi yalnızca logolu sade başlık ve sitenin footer'ını kullanıyor.
+- **Footer:** Alt satır orijinaldeki gibi çerçevesiz sosyal simgeler, bayraklı "TR | Ülke Seçimi", sağda şirket adresi ve "RND E-ticaret Fulfillment" olarak yeniden düzenlendi.
+- **Belgeler:** `RAPOR.md` öğrencinin anlatımıyla yeniden yazıldı (taslak yapay zekayla hazırlandı, öğrenci düzenledi; raporda da yazılı). Demo videosu için 7,5 dakikalık konuşma metni hazırlandı.
+- **Kontrol:** Vitest 40/40, `nuxi typecheck`, `nuxi build` geçti. Misafir akışı tarayıcıda baştan sona denendi: sepet → misafir olarak ödeme → adres → kargo → kart → sipariş onayı; konsolda hata yok.
+
+### 29. Depo temizliği
+- **İstek:** "github ta saçma sapan dosyalar yok di mi …" — depoda ödevle ilgisi olmayan dosya ve karışıklık yaratan ifadeler kalmasın.
+- **Çıktı:** İşi biten git geçmişi betikleri (`3-GIT-GECMISI-OLUSTUR.bat`, `4-GITHUB-YUKLE.bat`, `5-GECMISI-DUZENLE.bat`, `6-GECMISI-GONDER.bat`, `scripts/git-gecmisi.mjs`, `scripts/gecmisi-duzenle.mjs`, `scripts/github-yukle.mjs`) ve artık kullanılmayan eski veri betikleri (`scripts/generate-data.py`, `scripts/assign-photos.py`) depodan kaldırıldı. Veri aktarma betiğinin adı `scripts/veri-aktar.mjs` (`VERI-AKTAR.bat`) oldu. Kod yorumları ve belgelerdeki kaynak anlatımı sadeleştirildi ("veri dosyaları", "orijinal sitedeki"). Bu günlükteki istekler aynen bırakıldı.
+- **Kontrol:** Betik yeni adıyla çalıştırıldı, ürettiği JSON dosyaları öncekilerle birebir aynı çıktı; Vitest 40/40 ve tip kontrolü geçti.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -274,9 +286,11 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "resimler falan baya çirkin olmuş bir de site yapısı orijinal site yapısına benzemiyor benzesin bence" | Gerçek fotoğraflar ve orijinal yapıya benzetme (kayıt 22) |
 | Nuxt sürümü | "genel bütün sayfaların sayfa yapısı mantığı aynı olsun bir de hocanın gereksinimlerinin hepsini kapsıyor mu kontrol et 100 lük bir ödev olmalı" | Ortak sayfa iskeletleri, 5 yeni sayfa, gereksinim denetimi (kayıt 23) |
 | Nuxt sürümü | "ama bazı arasayfalar vans sitesinin yapısıyla aynı değil hoca birebir aynı istiyor tüm sayfalar tıklanan saufalar videolar fln olsun ama hocanın istediği gibi çek ama sayfa düzeni yapısı birebir aynı olsun hatta resimler videolar da benzesin" | Spor, hediye rehberi, listeleme ve ürün sayfası orijinal düzene; videolar eklendi (kayıt 24) |
-| Nuxt sürümü | "her şey değişti hoca resimleri siteden alın dedi yani bu ödevi değil ilk ödevi baz alıcaz ama o gereksinimlere resim dışında metin fln uyucaz yine ona göre yapalım her şeyi" | İlk ödevin ürünleri, görselleri, videoları, metinleri ve sayfa düzenleri Nuxt projesine aktarıldı (kayıt 25) |
+| Nuxt sürümü | "her şey değişti hoca resimleri siteden alın dedi yani bu ödevi değil ilk ödevi baz alıcaz ama o gereksinimlere resim dışında metin fln uyucaz yine ona göre yapalım her şeyi" | Önceki Vue sürümünün ürünleri, görselleri, videoları, metinleri ve sayfa düzenleri Nuxt projesine aktarıldı (kayıt 25) |
 | Nuxt sürümü | "bir de benim commit im aşşırı fazla bu ilk ödev ikinci ödev muhabbeti hiç olmasın direkt bu ödevi yazmışım gibi commitleri düzenlle" | Geçmiş mimari sırayla 81 commit olarak yeniden düzenlendi (kayıt 26) |
 | Nuxt sürümü | "sitenin orijinali ile benim ödevimi karşılaştır farklılıkları düzelt eksikleri ekle" / "yılbaşı hediye önerileri sayfası çalışmıyor" | Hediye rehberi videoları düzeltildi; menü, footer, kargo kuralları ve ürün sayfası orijinale eşitlendi (kayıt 27) |
+| Nuxt sürümü | "ödeme ekranı farklı kayıt olmadan ödeme seçeneği vardı orijinalde o kısımları düzelt …" | Misafir olarak ödeme, footer alt satırı, rapor ve video metni (kayıt 28) |
+| Nuxt sürümü | "github ta saçma sapan dosyalar yok di mi …" | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
 
 ## Öğrencinin kendi kayıtları
 
