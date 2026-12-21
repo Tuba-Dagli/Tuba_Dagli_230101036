@@ -65,11 +65,11 @@ describe('aksiyon sporu sayfaları (ilk ödevden)', () => {
 })
 
 describe('ana sayfa ve hediye rehberi', () => {
-  it('ana sayfa slaytları ilk ödevdeki sırayla gelir', () => {
+  it('ana sayfa slaytları orijinal sitedeki sırayla gelir', () => {
     const hero = db.banners.filter((banner) => banner.placement === 'home-hero')
     expect(hero.map((banner) => banner.title)).toEqual([
       'Yılbaşı Hediye Rehberi',
-      'Seçili modellerde %30 indirim',
+      "Seçili modellerde %40'a varan indirim",
       'SZA x VANS',
       'Pringle of Scotland x Vans',
       'Music T-Shirts'

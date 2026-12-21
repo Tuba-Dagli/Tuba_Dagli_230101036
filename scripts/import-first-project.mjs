@@ -281,7 +281,7 @@ const collections = pages.map((page) => ({
 
 // ---- kampanyalar (öne çıkan koleksiyonlar) ----
 const CAMPAIGNS = [
-  ['outlet', 'Outlet', 'Seçili modellerde %30 indirim', 'İndirim'],
+  ['outlet', 'Outlet', "Seçili modellerde %40'a varan indirim", 'İndirim'],
   ['yeni-gelenler', 'Yeni Gelenler', 'Sezonun yeni ürünleri', 'Yeni'],
   ['cok-satanlar', 'Çok Satanlar', 'En çok tercih edilenler', 'Popüler'],
   ['kisa-hazir', 'Kışa Hazır', 'MTE koleksiyonu', 'Sezon'],
@@ -444,7 +444,7 @@ for (const page of contentPages)
 // ---- ana sayfa slaytları (ilk ödevin HeroSection.vue dosyasındaki sırayla) ----
 const HERO_SLIDES = [
   ['hero-hediye-rehberi', 'Yılbaşı Hediye Rehberi', null, '/videos/hero/yilbasi-hediye-rehberi.mp4', 'hediye-rehberi'],
-  ['hero-sezon-indirimi', 'Seçili modellerde %30 indirim', '/images/sezon-desk-0112.avif', null, 'outlet'],
+  ['hero-sezon-indirimi', "Seçili modellerde %40'a varan indirim", '/images/sezon-desk-0112.avif', null, 'outlet'],
   ['hero-sza', 'SZA x VANS', '/images/sza-desktop.avif', null, 'vansza'],
   ['hero-pringle', 'Pringle of Scotland x Vans', '/images/HP-Hero-Banner_Desktop_1.avif', null, 'skate-koleksiyonu'],
   ['hero-music', 'Music T-Shirts', null, '/videos/hero/vans-muzik-koleksiyonu.mp4', 'music-t-shirts']
