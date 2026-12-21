@@ -89,7 +89,7 @@ Firestore koleksiyonları:
 | `favorites` | `{uid}` ürün kimlikleri | Yalnızca sahibi |
 | `addresses` | `{id}` + `uid` alanı | Yalnızca sahibi |
 | `orders` | `{id}` + `uid` alanı | Sahibi okur ve oluşturur; değiştirilemez, silinemez |
-| `guestOrders` | `{id}`, `uid: "misafir"` | Üye olmadan verilen siparişler: herkes oluşturabilir, kimse okuyamaz, değiştiremez |
+| `guestOrders` | `{id}`, `uid: "misafir"`, `invoice` (bireysel: maskeli T.C. kimlik · kurumsal: firma, vergi dairesi, vergi no) | Üye olmadan verilen siparişler: herkes oluşturabilir, kimse okuyamaz, değiştiremez |
 | `reviews` | `{id}` + `uid` alanı | Herkes okur; yalnızca sahibi yazar ve siler; puan 1–5 |
 
 Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.client.ts`).
@@ -107,7 +107,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 6 dosyada 40 test: katalog, doğrulama, ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 6 dosyada 42 test: katalog, doğrulama (kart, T.C. kimlik), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ### API uç noktaları
 
@@ -217,7 +217,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 |---|---|---|
 | Sayfa | 15 | 54 sayfa dosyası |
 | Layout | 4 | `default`, `account`, `auth`, `checkout` |
-| Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 30 / 51 |
+| Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 30 / 52 |
 | Composable | 6 | 12 (`composables/`) |
 | Middleware | 3 | 5 adlandırılmış (`auth`, `guest`, `checkout-access`, `cart-not-empty`, `checkout-step`) + 1 satır içi |
 | Dinamik / iç içe rota | 4 | 12 dinamik (`[slug]`, `[id]`), 2 iç içe üst sayfa (`odeme`, `hesabim`), 1 catch-all |
@@ -242,9 +242,9 @@ Herkese açık sayfalarda başlık ve açıklama `usePageSeo` (`useSeoMeta` + ca
 
 ```
 assets/css/main.css        tasarım değişkenleri, geçişler
-components/atoms/          18 temel bileşen (AppButton, AppInput, AppIcon, AppVideo …)
-components/molecules/      29 bileşen (ProductCard, SearchBar, BaseDrawer …)
-components/organisms/      35 bileşen (SiteHeader, ProductListing, PaymentForm, InfoPageShell …)
+components/atoms/          19 temel bileşen (AppButton, AppInput, AppIcon, AppVideo …)
+components/molecules/      30 bileşen (ProductCard, SearchBar, BaseDrawer …)
+components/organisms/      52 bileşen (SiteHeader, ProductListing, PaymentForm, GuestAddressForm …)
 composables/               useApi, useProducts, useAuth, useFormValidation …
 content/static-pages.ts    statik sayfa metinleri (özgün örnek metinler)
 layouts/                   default, account, auth, checkout
@@ -292,7 +292,7 @@ Atomic Design kuralları:
 
 ## Teslim kontrol listesi
 
-- [x] En az 15 sayfa (54); 4 layout; 19 atom, 30 molekül, 51 organizma
+- [x] En az 15 sayfa (54); 4 layout; 19 atom, 30 molekül, 52 organizma
 - [x] 6 Pinia store, 12 composable, 5 middleware, 12 dinamik ve 2 iç içe rota
 - [x] routeRules ile SSR (13), SSG (36), CSR (10)
 - [x] Express API'de 23 uç; filtre, sıralama ve sayfalama

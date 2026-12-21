@@ -266,6 +266,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Çıktı:** İşi biten git geçmişi betikleri (`3-GIT-GECMISI-OLUSTUR.bat`, `4-GITHUB-YUKLE.bat`, `5-GECMISI-DUZENLE.bat`, `6-GECMISI-GONDER.bat`, `scripts/git-gecmisi.mjs`, `scripts/gecmisi-duzenle.mjs`, `scripts/github-yukle.mjs`) ve artık kullanılmayan eski veri betikleri (`scripts/generate-data.py`, `scripts/assign-photos.py`) depodan kaldırıldı. Veri aktarma betiğinin adı `scripts/veri-aktar.mjs` (`VERI-AKTAR.bat`) oldu. Kod yorumları ve belgelerdeki kaynak anlatımı sadeleştirildi ("veri dosyaları", "orijinal sitedeki"). Bu günlükteki istekler aynen bırakıldı.
 - **Kontrol:** Betik yeni adıyla çalıştırıldı, ürettiği JSON dosyaları öncekilerle birebir aynı çıktı; Vitest 40/40 ve tip kontrolü geçti.
 
+### 30. Misafir ödeme formu ve boş sepet orijinal düzene
+- **İstek:** "orijinal misafir olarak ödeme ekranı böyle bunu düzelt firebase i başka nasıl kontrol edicez ya da kontrol etmemiz gereken başka ne var" (orijinal sitenin misafir adres formu ve boş sepet ekran görüntüleriyle)
+- **Çıktı:**
+  - Yeni `GuestAddressForm` organizması: orijinaldeki alan sırası (Adres Adı, İsim, Soyad, E-Posta, Ülke: Türkiye, Şehir, Adres, +90'lı telefon `000-000-00-00` maskesiyle, TC Kimlik), "Kurumsal Fatura: Hayır / Evet" (Evet'te firma adı, vergi dairesi, vergi no) ve "Fatura adresim teslimat adresim ile aynı olsun" (işaret kaldırılınca ayrı fatura adresi bölümü).
+  - `utils/validation.ts`: resmî algoritmayla T.C. kimlik doğrulaması, 10 haneli vergi no kuralı ve kimlik maskeleme. Siparişe kimlik numarasının tamamı değil maskeli hali (`123******50`) yazılır; misafir siparişi `invoice` alanını taşır.
+  - Boş sepet orijinaldeki gibi yalnızca "Alışveriş sepetiniz boş!" yazısı ve "Alışverişe devam et" düğmesi oldu. Mahalle/ilçe olmayan misafir adresleri için kargo ve onay sayfalarındaki adres satırı düzeltildi.
+- **Kontrol:** Vitest 42/42 (2 yeni test), `nuxi typecheck`, `nuxt build` geçti. Tarayıcıda boş form gönderilince zorunlu alan hataları, geçersiz kimlik numarasında hata, Evet / ayrı fatura adresi seçeneklerinde ek alanlar görüldü; geçerli test verisiyle kargo adımına geçildi ve ödeme durumuna e-posta, adres ve maskeli kimlik doğru yazıldı. Firebase'de `guestOrders` kuralı öğrenci tarafından yayımlandı ve konsolda misafir siparişinin oluştuğu görüldü.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -291,6 +299,8 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "sitenin orijinali ile benim ödevimi karşılaştır farklılıkları düzelt eksikleri ekle" / "yılbaşı hediye önerileri sayfası çalışmıyor" | Hediye rehberi videoları düzeltildi; menü, footer, kargo kuralları ve ürün sayfası orijinale eşitlendi (kayıt 27) |
 | Nuxt sürümü | "ödeme ekranı farklı kayıt olmadan ödeme seçeneği vardı orijinalde o kısımları düzelt …" | Misafir olarak ödeme, footer alt satırı, rapor ve video metni (kayıt 28) |
 | Nuxt sürümü | "github ta saçma sapan dosyalar yok di mi …" | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
+| Nuxt sürümü | "orijinal misafir olarak ödeme ekranı böyle bunu düzelt firebase i başka nasıl kontrol edicez ya da kontrol etmemiz gereken başka ne var" | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
+| Nuxt sürümü | "benim şimdi sitem bitti di mi … hocanın istekleri doğrultusunda kaç alırım 100 üzerinden tüm kontrolleri sağla firebase git fln" | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
 
 ## Öğrencinin kendi kayıtları
 
