@@ -210,8 +210,8 @@ export const MENU_TABS: MenuTab[] = [
 // Menünün altındaki bağlantılar (ilk ödevdeki sırayla); "Üyelik" giriş yapılmamışsa giriş sayfasını açar
 export const MENU_FOOTER_LINKS: NavLink[] = [
   { label: 'Üyelik', to: '/hesabim' },
-  { label: 'Favorilerim', to: '/favoriler' },
   { label: 'Sipariş Takibi', to: '/siparis-takibi' },
+  { label: 'Hediye Kartları', to: '/bilgi/hediye-cekleri' },
   { label: 'Bir mağaza bulun', to: '/magazalar' },
   { label: 'Yardım', to: '/sss' }
 ]
@@ -224,21 +224,25 @@ export const FOOTER_GROUPS: NavGroup[] = [
       { label: 'Erkek', to: '/koleksiyon/erkek' },
       { label: 'Kadın', to: '/koleksiyon/kadin' },
       { label: 'Çocuk', to: '/koleksiyon/cocuk' },
-      { label: 'Classics', to: '/koleksiyon/core-classics' },
-      { label: 'Yeni Sezon', to: '/koleksiyon/yeni-gelenler' },
-      { label: 'Outlet', to: '/koleksiyon/outlet' },
-      { label: 'Hediye Rehberi', to: '/hediye-rehberi' }
+      { label: 'Core Classics', to: '/koleksiyon/core-classics' },
+      { label: 'Yeni Sezon', to: '/koleksiyon/yeni-gelenler' }
     ]
   },
-  { label: 'Spor', children: SPORT_LINKS },
+  {
+    label: 'Spor',
+    children: [
+      { label: 'Kaykay', to: '/spor/kaykay' },
+      { label: 'BMX', to: '/spor/bmx' },
+      { label: 'Surf', to: '/spor/sorf' },
+      { label: 'Snow', to: '/spor/snow' }
+    ]
+  },
   {
     label: 'Markamız',
     children: [
       { label: 'Hakkımızda', to: '/hakkimizda' },
       { label: 'Sürdürülebilirlik', to: '/surdurulebilirlik' },
-      { label: 'Vegan', to: '/vegan' },
-      { label: 'Seriler', to: '/marka' },
-      { label: 'Mağazalar', to: '/magazalar' }
+      { label: 'Vegan', to: '/vegan' }
     ]
   },
   {
@@ -255,6 +259,7 @@ export const FOOTER_GROUPS: NavGroup[] = [
     children: [
       { label: 'İletişim', to: '/iletisim' },
       { label: 'Sık Sorulan Sorular', to: '/sss' },
+      { label: 'Beden Tablosu', to: '/beden-tablosu' },
       { label: 'Üyelik Sözleşmesi', to: '/uyelik-sozlesmesi' },
       { label: 'Çerez Politikası', to: '/cerez-politikasi' },
       { label: 'KVKK Aydınlatma Metni', to: '/kvkk-aydinlatma' },
@@ -265,11 +270,10 @@ export const FOOTER_GROUPS: NavGroup[] = [
 ]
 
 export const LEGAL_LINKS: NavLink[] = [
-  { label: 'Gizlilik Politikası', to: '/gizlilik-politikasi' },
-  { label: 'Kullanım Koşulları', to: '/kullanim-kosullari' },
-  { label: 'Mesafeli Satış Sözleşmesi', to: '/mesafeli-satis-sozlesmesi' },
-  { label: 'Ön Bilgilendirme Formu', to: '/on-bilgilendirme-formu' },
+  { label: 'KVKK Aydınlatma Metni', to: '/kvkk-aydinlatma' },
+  { label: 'Ödeme', to: '/bilgi/odeme' },
   { label: 'Üyelik Sözleşmesi', to: '/uyelik-sozlesmesi' },
+  { label: 'Çerez Politikası', to: '/cerez-politikasi' },
   { label: 'İşlem Rehberi', to: '/islem-rehberi' }
 ]
 
@@ -313,9 +317,9 @@ export const LEGAL_NAV: NavGroup[] = [
 ]
 
 export const ANNOUNCEMENTS: string[] = [
-  '1.500 TL üzeri siparişlerde kargo bedava',
-  'Yeni üyelere ilk siparişte %10 indirim',
-  '30 gün içinde ücretsiz iade'
+  '2500 TL ve üzeri alışverişlerde ücretsiz kargo',
+  'Yeni üyelere özel %15 indirim',
+  'Vade farksız 6 taksit!'
 ]
 
 export const ACCOUNT_LINKS: NavLink[] = [

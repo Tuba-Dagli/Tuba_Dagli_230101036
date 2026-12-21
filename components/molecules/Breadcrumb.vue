@@ -27,10 +27,18 @@ ol {
   line-height: 16px;
 }
 
+/* Orijinaldeki gibi öğeler arasında küçük ">" oku */
 li + li::before {
-  content: '/';
-  margin: 0 6px;
-  color: var(--c-muted);
+  content: '';
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 0 9px 1px 6px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  transform: rotate(45deg);
+  vertical-align: middle;
+  color: var(--c-text);
 }
 
 a {
@@ -43,6 +51,6 @@ a:hover {
 }
 
 span[aria-current] {
-  color: var(--c-muted);
+  color: #6c757d;
 }
 </style>

@@ -5,10 +5,12 @@ const legal = LEGAL_LINKS
 const toast = useToast()
 const open = ref<Record<string, boolean>>({})
 
-const socials: Array<{ label: string; href: string; icon: 'camera' | 'play' | 'chat' }> = [
-  { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'camera' },
-  { label: 'YouTube', href: 'https://www.youtube.com/', icon: 'play' },
-  { label: 'X', href: 'https://x.com/', icon: 'chat' }
+// Orijinal sitenin footer'ındaki resmî hesaplar
+const socials: Array<{ label: string; href: string; icon: 'facebook' | 'camera' | 'play' | 'chat' }> = [
+  { label: 'Facebook', href: 'https://www.facebook.com/VansEurope', icon: 'facebook' },
+  { label: 'Instagram', href: 'https://www.instagram.com/vans.turkiye/', icon: 'camera' },
+  { label: 'X', href: 'https://x.com/vans_europe', icon: 'chat' },
+  { label: 'YouTube', href: 'https://www.youtube.com/channel/UCnJ0mt5Cgx4ER_LhTijG_4A', icon: 'play' }
 ]
 
 // Demo: e-bülten kaydı hiçbir yere gönderilmez, yalnızca bildirim gösterilir.
@@ -40,6 +42,7 @@ function subscribe(email: string): void {
           </a>
         </li>
       </ul>
+      <NuxtLink to="/ulke-secimi" class="footer__location">Türkiye / Lokasyon Seç</NuxtLink>
       <NuxtLink to="/ulke-secimi" class="footer__country">
         <AppIcon name="globe" :size="18" />
         <span>TR</span>
@@ -51,6 +54,10 @@ function subscribe(email: string): void {
           <NuxtLink :to="link.to">{{ link.label }}</NuxtLink>
         </li>
       </ul>
+    </div>
+    <div class="footer__company">
+      <p>VF Ege Giyim Sanayi ve Ticaret Ltd. Şti. Akdeniz Mahallesi, Halit Ziya Bulvarı No: 1, The Mercer Kat:6 Daire: 35, 35210 Konak / İzmir</p>
+      <a href="https://www.rndecommerce.com" target="_blank" rel="noopener noreferrer">RND E-ticaret Fulfillment</a>
     </div>
   </footer>
 </template>
@@ -131,6 +138,33 @@ function subscribe(email: string): void {
   color: #f3f3f3;
   font-size: 14px;
   text-decoration: none;
+}
+
+.footer__location {
+  color: #f3f3f3;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer__company {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 16px var(--page-pad) 24px;
+  color: #cfcfcf;
+  font-size: 12px;
+  line-height: 18px;
+  border-top: 1px solid rgba(243, 243, 243, 0.15);
+}
+
+.footer__company p {
+  margin: 0;
+}
+
+.footer__company a {
+  color: #cfcfcf;
 }
 
 .footer__legal {

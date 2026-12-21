@@ -43,7 +43,8 @@ const PATHS: Record<IconName, string> = {
   logout: 'M14 4h5v16h-5 M10 8l-4 4 4 4 M6 12h10',
   package: 'M4 7l8-4 8 4v10l-8 4-8-4z M4 7l8 4 8-4 M12 11v10',
   cart: 'M2.5 4h2.2l2.4 10.6a1.2 1.2 0 0 0 1.2.9h9.1a1.2 1.2 0 0 0 1.2-.9l1.9-7.1H5.5 M9 18.5a1 1 0 1 0 0 2a1 1 0 1 0 0-2z M17 18.5a1 1 0 1 0 0 2a1 1 0 1 0 0-2z',
-  phone: 'M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z'
+  phone: 'M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z',
+  facebook: 'M14 21v-8h3l.5-3.5H14V7.5c0-1 .4-1.7 1.8-1.7H18V2.6c-.4 0-1.6-.2-2.9-.2-2.9 0-4.6 1.7-4.6 4.8v2.3H7.5V13h3v8z'
 }
 
 const filled = computed(() => props.name === 'heart-filled' || props.name === 'star')

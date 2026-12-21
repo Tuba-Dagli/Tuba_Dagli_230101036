@@ -26,13 +26,19 @@ function submit(): void {
       <button type="submit" aria-label="Kaydol"><AppIcon name="arrow-right" :size="20" /></button>
     </div>
     <AppCheckbox v-model="consent" class="newsletter__consent">
-      Kampanya ve duyurulardan e-posta ile haberdar olmak istiyorum.
+      Tarafıma pazarlama ve tanıtım amaçlı e-posta gönderilmesine izin veriyorum. Ticari elektronik ileti gönderimine ilişkin
+      <NuxtLink to="/kvkk-aydinlatma" class="newsletter__kvkk">KVKK Aydınlatma Metnine</NuxtLink> ulaşabilirsiniz.
     </AppCheckbox>
     <p v-if="error" class="newsletter__error" role="alert">{{ error }}</p>
   </form>
 </template>
 
 <style scoped>
+.newsletter__kvkk {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .newsletter__title {
   display: block;
   margin-bottom: 5px;

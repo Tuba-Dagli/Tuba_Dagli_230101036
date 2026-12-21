@@ -12,7 +12,7 @@ const submenu = ref<NavGroup | null>(null)
 const open = computed(() => ui.activeDrawer === 'menu')
 const groups = computed(() => tabs.find((tab) => tab.key === activeTab.value)?.groups ?? [])
 const footerLinks = computed(() =>
-  MENU_FOOTER_LINKS.map((link) => (link.to === '/hesabim' && !auth.isLoggedIn ? { label: 'Giriş Yap / Üye Ol', to: '/giris' } : link))
+  MENU_FOOTER_LINKS.map((link) => (link.to === '/hesabim' && !auth.isLoggedIn ? { label: 'Üyelik', to: '/giris' } : link))
 )
 
 function selectTab(key: string): void {
