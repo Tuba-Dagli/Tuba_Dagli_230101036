@@ -274,6 +274,16 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
   - Boş sepet orijinaldeki gibi yalnızca "Alışveriş sepetiniz boş!" yazısı ve "Alışverişe devam et" düğmesi oldu. Mahalle/ilçe olmayan misafir adresleri için kargo ve onay sayfalarındaki adres satırı düzeltildi.
 - **Kontrol:** Vitest 42/42 (2 yeni test), `nuxi typecheck`, `nuxt build` geçti. Tarayıcıda boş form gönderilince zorunlu alan hataları, geçersiz kimlik numarasında hata, Evet / ayrı fatura adresi seçeneklerinde ek alanlar görüldü; geçerli test verisiyle kargo adımına geçildi ve ödeme durumuna e-posta, adres ve maskeli kimlik doğru yazıldı. Firebase'de `guestOrders` kuralı öğrenci tarafından yayımlandı ve konsolda misafir siparişinin oluştuğu görüldü.
 
+### 31. Filtre paneli, ürün galerisi, bildirim ve sekme başlığı orijinal düzene
+- **İstek:** "filtreleme kısmını orijinaldekiyle aynı yap mouse görselin üzerinde olunca nasıl oluyor bunları da düzelt her üründe 4 görsel fln oluyordu onları düzelt orijinaldeki gibi yap …" (orijinal ve klonun yan yana ekran görüntüleriyle)
+- **İnceleme:** Asistan orijinal sitenin liste ve ürün sayfasını tarayıcıda yalnızca görüntüleyerek filtre çekmecesinin bölümlerini, ürün kartındaki görsel kaydırıcıyı ve ürün sayfası galerisini çıkardı.
+- **Çıktı:**
+  - Filtre: "Filtrele" her genişlikte soldan açılan çekmece oldu. Bölümler orijinal sırayla: Sıralama (Önerilen, Artan/Azalan Fiyat, Yeni Gelenler, Çok Satanlar, İndirime Göre …), Cinsiyet, Renk (Siyah, Beyaz, Mavi … renk aileleri), Ürün Tipi (Ayakkabı/Giyim/Aksesuar), Kategori (Çanta, Çorap, Şapka …), Stok Durumu, Beden kutuları ve iki uçlu fiyat çubuğu (`PriceRange` molekülü). Altta "Temizle" ve "Uygula (N)". API'ye `genders`, `group`, `kind`, `inStock` filtreleri, `bestseller` sıralaması ve yeni facet'ler eklendi; kullanılmayan `SortSelect` kaldırıldı.
+  - Ürün galerisi: tek fotoğraflı üründe sağdaki boşluk kalktı; fare görselin üzerindeyken görsel imleci izleyerek yerinde büyüyor. Görsellerin sürüklenince oluşan gri kopyası kapatıldı.
+  - Favori bildirimi orijinaldeki gibi sağ üstte yeşil kutu: "Ürün favorilere eklendi" + "Favoriler". Ana sayfadaki Kadın/Erkek/Çocuk kutularına koyu alt geçiş ve kalın yazı. Sekme başlığı "… • Vans Türkiye" (ana sayfada "Vans Türkiye • …"), simge "V".
+- **Yapılamayan:** Orijinaldeki gibi her üründe 4 fotoğraf. Veri dosyalarında ürün başına 1–2 fotoğraf var; geri kalanını toplu indirmek hedef siteden otomatik veri çekmek olacağından yapılmadı (bkz. README › Bilinen eksikler).
+- **Kontrol:** Vitest 45/45 (3 yeni test), `nuxi typecheck` geçti. Tarayıcıda filtre çekmecesi açılıp renk seçildi (liste 314'ten 18 ürüne indi, "Mavi" etiketi göründü); API'de cinsiyet + kategori + stok + çok satanlar birlikte denendi; ürün sayfasında yakınlaştırma ve favori bildirimi, ana sayfada kategori kutuları ekran görüntüsüyle kontrol edildi.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -301,6 +311,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "github ta saçma sapan dosyalar yok di mi …" | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
 | Nuxt sürümü | "orijinal misafir olarak ödeme ekranı böyle bunu düzelt firebase i başka nasıl kontrol edicez ya da kontrol etmemiz gereken başka ne var" | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
 | Nuxt sürümü | "benim şimdi sitem bitti di mi … hocanın istekleri doğrultusunda kaç alırım 100 üzerinden tüm kontrolleri sağla firebase git fln" | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
+| Nuxt sürümü | "filtreleme kısmını orijinaldekiyle aynı yap mouse görselin üzerinde olunca nasıl oluyor bunları da düzelt her üründe 4 görsel fln oluyordu onları düzelt orijinaldeki gibi yap hangisini seçeyim ödeve puan ver bir de" | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
 
 ## Öğrencinin kendi kayıtları
 

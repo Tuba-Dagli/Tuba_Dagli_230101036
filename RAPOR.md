@@ -2,7 +2,7 @@
 
 **Ders:** Web Programlama — Dönem Projesi · **Hedef site:** vans.com.tr · **Teknolojiler:** Nuxt 3, Vue 3, TypeScript, Pinia, Express, Firebase
 
-Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 42 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
+Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 45 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
 ## 1. Karşılaştığım zorluklar
 

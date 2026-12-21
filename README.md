@@ -107,14 +107,14 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 6 dosyada 42 test: katalog, doğrulama (kart, T.C. kimlik), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 6 dosyada 45 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ### API uç noktaları
 
 | Uç nokta | Açıklama |
 |---|---|
 | `GET /api/health` | Sağlık kontrolü |
-| `GET /api/products` | Liste. Filtreler: `q, category, brand, gender, type, color, size, minPrice, maxPrice, onSale, isNew, bestSeller, tag, ids`. Sıralama: `sort`. Sayfalama: `page`, `limit`. |
+| `GET /api/products` | Liste. Filtreler: `q, category, brand, gender, genders, group, kind, inStock, type, color, size, minPrice, maxPrice, onSale, isNew, bestSeller, tag, ids`. Sıralama: `sort` (`recommended, price-asc, price-desc, newest, bestseller, discount, rating`). Sayfalama: `page`, `limit`. Yanıttaki `facets`: cinsiyet, renk ailesi, ürün tipi, kategori, beden, stok ve fiyat aralığı. |
 | `GET /api/products/:id` | Ürün detayı (id veya slug) |
 | `GET /api/products/:id/variants` | Renk varyantları |
 | `GET /api/products/:id/similar` | Benzer ürünler |
@@ -177,7 +177,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 - **Alışveriş:**
   - `/` ana sayfa
   - `/koleksiyon/[slug]` orijinal sitedeki 106 liste sayfası (Kışa Hazır, Kadın › Kaykay, Outlet …)
-  - `/kategori/[slug]` liste: filtre, sıralama, "Daha Fazla Göster" ile sayfalama (`?sayfa=2`); mobilde filtre paneli
+  - `/kategori/[slug]` liste: orijinal sitedeki gibi soldan açılan "Filtrele" çekmecesi (Sıralama, Cinsiyet, Renk, Ürün Tipi, Kategori, Stok Durumu, Beden, iki uçlu fiyat çubuğu; altta "Temizle" ve "Uygula (N)"), "Daha Fazla Göster" ile sayfalama (`?sayfa=2`)
   - `/arama`
   - `/urun/[id]` detay: galeri, renk varyantları, beden, yorumlar, benzer ürünler
   - `/marka`, `/marka/[slug]` seriler
@@ -206,7 +206,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
   - `error.vue`: 404 ve genel hata
   - `[...slug].vue`: eşleşmeyen adres → 404
 - **Modal ve çekmeceler:**
-  - mini sepet, ana menü (mobil menü), mobil filtre paneli
+  - mini sepet, ana menü (mobil menü), filtre çekmecesi
   - adres modalı, giriş modalı, beden tablosu
   - hızlı bakış, arama paneli
   - bildirim (toast), çerez onayı
@@ -276,6 +276,8 @@ Atomic Design kuralları:
 - Mağaza haritası şematik bir SVG çizimidir. Gerçek harita servisi kullanılmaz.
 - Siparişlerin durumu değişmez ("Sipariş alındı" olarak kalır). İade talebi akışı yoktur.
 - Arama önerileri ürün adı, kategori ve seri adında arar; yazım hatalarını düzeltmez.
+- Orijinal sitede her ürünün 4–6 fotoğrafı var; veri dosyalarında ürün başına 1–2 fotoğraf bulunduğu için ürün sayfası galerisi bu fotoğrafları gösterir (tek fotoğraf tüm galeri genişliğini kaplar). Eksik fotoğrafları toplu indirmek hedef siteden otomatik veri çekmek (scraping) olacağı için yapılmadı.
+- Ürün adları sekme başlığında Türkçe büyük/küçük harf kurallarıyla yazılır; İngilizce kelimelerde "Kıds" gibi sonuçlar çıkabilir.
 - `npm run generate` yalnızca SSG sayfalarını (36 statik sayfa: bilgi tabanı ve sözleşmeler dahil) ve `200.html` / `404.html` yedeklerini HTML olarak üretir.
   - SSR sayfaları statik çıktıda tarayıcıda oluşturulur ve Express API'ye ihtiyaç duyar. Tam SSR için `npm run build` + `node .output/server/index.mjs` kullanılır.
 - Demo modunda veriler yalnızca o tarayıcıda saklanır; tarayıcı verisi silinince kaybolur.
