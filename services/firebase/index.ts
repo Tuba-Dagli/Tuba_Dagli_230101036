@@ -1,5 +1,5 @@
 // Firebase Authentication + Cloud Firestore uygulaması.
-// Koleksiyonlar: users/{uid}, carts/{uid}, favorites/{uid}, addresses/{id}, orders/{id}, reviews/{id}
+// Koleksiyonlar: users/{uid}, carts/{uid}, favorites/{uid}, addresses/{id}, orders/{id}, guestOrders/{id}, reviews/{id}
 // Güvenlik kuralları: firestore.rules (kullanıcı yalnızca kendi verisine erişir).
 import {
   createUserWithEmailAndPassword,
@@ -128,6 +128,12 @@ function createDataService(db: Firestore): UserDataService {
       guard(async () => {
         const order: Omit<Order, 'id'> = { ...input, status: 'alindi', createdAt: new Date().toISOString() }
         const created = await addDoc(collection(db, 'orders'), order)
+        return { ...order, id: created.id }
+      }),
+    createGuestOrder: (input) =>
+      guard(async () => {
+        const order: Omit<Order, 'id'> = { ...input, guest: true, status: 'alindi', createdAt: new Date().toISOString() }
+        const created = await addDoc(collection(db, 'guestOrders'), order)
         return { ...order, id: created.id }
       }),
 

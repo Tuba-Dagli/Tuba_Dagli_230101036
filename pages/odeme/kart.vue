@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // Ödeme 3. adım (CSR): kart formu → sipariş Firestore "orders" koleksiyonuna yazılır → onay sayfası
 import type { CardInput } from '~/types'
+import type { NewOrder } from '~/services/contracts'
 import { STANDARD_SHIPPING_FEE } from '~/utils/checkout'
 
 const auth = useAuthStore()
@@ -32,7 +33,9 @@ const total = computed(() => Math.round((cart.totals.subtotal + fee.value) * 100
 async function placeOrder(card: CardInput): Promise<void> {
   const user = auth.user
   const shipping = checkout.state.shippingAddress
-  if (!user || !shipping) {
+  // Misafir siparişinde kullanıcı yoktur; sipariş "guestOrders" koleksiyonuna yazılır
+  const guest = !auth.isLoggedIn && checkout.state.guest
+  if ((!user && !guest) || !shipping) {
     void navigateTo('/odeme/adres')
     return
   }
@@ -40,9 +43,10 @@ async function placeOrder(card: CardInput): Promise<void> {
   errorMessage.value = ''
   try {
     const address = { ...shipping, id: 'teslimat' }
-    const order = await useServices().data.createOrder({
-      uid: user.uid,
-      email: checkout.state.email || user.email,
+    const data = useServices().data
+    const input: NewOrder = {
+      uid: guest || !user ? 'misafir' : user.uid,
+      email: checkout.state.email || user?.email || '',
       items: cart.items.map((item) => ({ ...item })),
       shippingAddress: address,
       billingAddress: checkout.state.billingAddress ? { ...checkout.state.billingAddress, id: 'fatura' } : address,
@@ -52,8 +56,10 @@ async function placeOrder(card: CardInput): Promise<void> {
       discount: cart.totals.discount,
       shippingFee: fee.value,
       total: total.value
-    })
-    checkout.completeOrder(order.id)
+    }
+    const order = guest ? await data.createGuestOrder(input) : await data.createOrder(input)
+    if (guest) checkout.completeGuestOrder(order)
+    else checkout.completeOrder(order.id)
     cart.clear()
     toast.success('Siparişin alındı!')
     await navigateTo(`/siparis-onay/${order.id}`, { replace: true })

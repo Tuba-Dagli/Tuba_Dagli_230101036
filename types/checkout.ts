@@ -1,3 +1,4 @@
+import type { Order } from './order'
 import type { AddressInput } from './address'
 
 export type CheckoutStep = 'adres' | 'kargo' | 'kart'
@@ -9,6 +10,10 @@ export interface CheckoutState {
   billingAddress: AddressInput | null
   shippingOptionId: string
   lastOrderId: string | null
+  /** Üye olmadan (misafir olarak) ödeme yapılıyor mu */
+  guest: boolean
+  /** Misafir siparişinin özeti: onay sayfası bunu gösterir (misafir siparişi Firestore'dan geri okunamaz) */
+  guestOrder: Order | null
 }
 
 export interface CardInput {

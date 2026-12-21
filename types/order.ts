@@ -33,4 +33,6 @@ export interface Order {
   total: number
   status: OrderStatus
   createdAt: string
+  /** Üye olmadan verilen sipariş (Firestore "guestOrders" koleksiyonu) */
+  guest?: boolean
 }

@@ -238,6 +238,14 @@ export function createDemoServices(mediaBase: string): AppServices {
       write(db)
       return order
     },
+    async createGuestOrder(input) {
+      await wait(600)
+      const db = read()
+      const order: Order = { ...input, id: `VK${Math.floor(100000 + Math.random() * 899999)}`, guest: true, status: 'alindi', createdAt: new Date().toISOString() }
+      db.orders.push(order)
+      write(db)
+      return order
+    },
     listProductReviews: async (productId) => newestFirst(read().reviews.filter((item) => item.productId === productId)),
     listUserReviews: async (uid) => newestFirst(read().reviews.filter((item) => item.uid === uid)),
     async addReview(uid, authorName, input) {

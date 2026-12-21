@@ -42,6 +42,16 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
+    // guestOrders/{id} — üye olmadan verilen siparişler: herkes oluşturabilir, kimse okuyamaz/değiştiremez
+    match /guestOrders/{id} {
+      allow create: if request.resource.data.guest == true
+        && request.resource.data.uid == 'misafir'
+        && request.resource.data.email is string
+        && request.resource.data.total is number
+        && request.resource.data.items.size() > 0;
+      allow read, update, delete: if false;
+    }
+
     // reviews/{id} — herkes okur, yalnızca sahibi yazar/siler
     match /reviews/{id} {
       allow read: if true;

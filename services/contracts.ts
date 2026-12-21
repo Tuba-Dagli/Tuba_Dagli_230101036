@@ -37,6 +37,8 @@ export interface UserDataService {
   listOrders(uid: string): Promise<Order[]>
   getOrder(uid: string, id: string): Promise<Order | null>
   createOrder(order: NewOrder): Promise<Order>
+  /** Üye olmadan verilen sipariş: yalnızca yazılır, geri okunamaz (güvenlik kuralı) */
+  createGuestOrder(order: NewOrder): Promise<Order>
   listProductReviews(productId: string): Promise<Review[]>
   listUserReviews(uid: string): Promise<Review[]>
   addReview(uid: string, authorName: string, input: ReviewInput): Promise<Review>

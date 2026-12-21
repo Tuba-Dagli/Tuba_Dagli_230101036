@@ -1,11 +1,13 @@
 <script setup lang="ts">
-// Sipariş onayı (CSR, dinamik rota): oluşturulan siparişin özeti
+// Sipariş onayı (CSR, dinamik rota): oluşturulan siparişin özeti.
+// Üyenin siparişi Firestore'dan okunur; misafir siparişi ödeme sırasında saklanan özetten gösterilir.
 import type { Order } from '~/types'
 
-definePageMeta({ layout: 'checkout', middleware: ['auth'] })
+definePageMeta({ layout: 'checkout' })
 
 const route = useRoute()
 const auth = useAuthStore()
+const checkout = useCheckoutStore()
 const id = String(route.params.id)
 
 const order = ref<Order | null>(null)
@@ -13,8 +15,18 @@ const loading = ref(true)
 const errorMessage = ref('')
 
 async function load(): Promise<void> {
-  const uid = auth.user?.uid
-  if (!uid) return
+  await waitForAuthReady()
+  const guestOrder = checkout.state.guestOrder
+  if (guestOrder?.id === id) {
+    order.value = guestOrder
+    loading.value = false
+    return
+  }
+  const uid = auth.isLoggedIn ? auth.user?.uid : undefined
+  if (!uid) {
+    loading.value = false
+    return
+  }
   loading.value = true
   errorMessage.value = ''
   try {
@@ -46,6 +58,7 @@ useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
         <AppHeading :level="1" variant="page">Teşekkürler, siparişin alındı!</AppHeading>
         <p>Sipariş numaran <strong>{{ order.id }}</strong> · {{ dateText }}</p>
         <p class="confirm__muted">Bu bir demo siparişidir; ödeme alınmamıştır ve ürün gönderilmeyecektir.</p>
+        <p v-if="order.guest" class="confirm__muted">Misafir siparişi: bilgilendirmeler {{ order.email }} adresine gönderilir (demo).</p>
       </header>
       <div class="confirm__grid">
         <div class="confirm__box">
@@ -66,7 +79,7 @@ useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
         </div>
       </div>
       <div class="confirm__actions">
-        <AppButton :to="`/hesabim/siparislerim/${order.id}`" variant="outline">Sipariş detayı</AppButton>
+        <AppButton v-if="!order.guest" :to="`/hesabim/siparislerim/${order.id}`" variant="outline">Sipariş detayı</AppButton>
         <AppButton to="/">Alışverişe devam et</AppButton>
       </div>
     </template>
