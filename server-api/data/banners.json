@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hero-hediye-rehberi",
+    "placement": "home-hero",
+    "title": "Yılbaşı Hediye Rehberi",
+    "subtitle": "",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaLink": "/hediye-rehberi",
+    "image": "",
+    "theme": "dark",
+    "video": "/videos/hero/yilbasi-hediye-rehberi.mp4"
+  },
+  {
+    "id": "hero-sezon-indirimi",
+    "placement": "home-hero",
+    "title": "Seçili modellerde %30 indirim",
+    "subtitle": "",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaLink": "/koleksiyon/outlet",
+    "image": "/images/sezon-desk-0112.avif",
+    "theme": "dark"
+  },
+  {
+    "id": "hero-sza",
+    "placement": "home-hero",
+    "title": "SZA x VANS",
+    "subtitle": "",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaLink": "/koleksiyon/vansza",
+    "image": "/images/sza-desktop.avif",
+    "theme": "dark"
+  },
+  {
+    "id": "hero-pringle",
+    "placement": "home-hero",
+    "title": "Pringle of Scotland x Vans",
+    "subtitle": "",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaLink": "/koleksiyon/skate-koleksiyonu",
+    "image": "/images/HP-Hero-Banner_Desktop_1.avif",
+    "theme": "dark"
+  },
+  {
+    "id": "hero-music",
+    "placement": "home-hero",
+    "title": "Music T-Shirts",
+    "subtitle": "",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaLink": "/koleksiyon/music-t-shirts",
+    "image": "",
+    "theme": "dark",
+    "video": "/videos/hero/vans-muzik-koleksiyonu.mp4"
+  },
+  {
+    "id": "promo-kids",
+    "placement": "home-promo",
+    "title": "Kids Club",
+    "subtitle": "Küçükler için büyük konfor",
+    "ctaLabel": "Çocuk ürünleri",
+    "ctaLink": "/kategori/cocuk",
+    "image": "https://images.unsplash.com/photo-1781369068097-32ba353516ec?auto=format&fit=crop&w=1600&q=75",
+    "theme": "light"
+  },
+  {
+    "id": "promo-kareli",
+    "placement": "home-promo",
+    "title": "Kareli Koleksiyon",
+    "subtitle": "Damalı desenin yeni yorumu",
+    "ctaLabel": "Koleksiyona git",
+    "ctaLink": "/kampanya/kareli-koleksiyon",
+    "image": "https://images.unsplash.com/photo-1626379530580-6a58c5cf1d5e?auto=format&fit=crop&w=1600&q=75",
+    "theme": "dark"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "outlet",
+    "title": "Outlet",
+    "subtitle": "Seçili modellerde %30 indirim",
+    "badge": "İndirim",
+    "description": "Outlet: seçili modellerde %30 indirim.",
+    "banner": "/images/cok-satan-ayakkabilar/01-old-skool-ayakkabi-siyah-beyaz.avif",
+    "filter": {
+      "collection": "outlet"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  },
+  {
+    "slug": "yeni-gelenler",
+    "title": "Yeni Gelenler",
+    "subtitle": "Sezonun yeni ürünleri",
+    "badge": "Yeni",
+    "description": "Yeni Gelenler: sezonun yeni ürünleri.",
+    "banner": "/images/kisa-hazir/01-sk8-hi-gore-tex-insulated-siyah-gri.avif",
+    "filter": {
+      "collection": "yeni-gelenler"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  },
+  {
+    "slug": "cok-satanlar",
+    "title": "Çok Satanlar",
+    "subtitle": "En çok tercih edilenler",
+    "badge": "Popüler",
+    "description": "Çok Satanlar: en çok tercih edilenler.",
+    "banner": "/images/cok-satan-ayakkabilar/01-old-skool-ayakkabi-siyah-beyaz.avif",
+    "filter": {
+      "collection": "cok-satanlar"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  },
+  {
+    "slug": "kisa-hazir",
+    "title": "Kışa Hazır",
+    "subtitle": "MTE koleksiyonu",
+    "badge": "Sezon",
+    "description": "Kışa Hazır: mte koleksiyonu.",
+    "banner": "/images/kisa-hazir/01-sk8-hi-gore-tex-insulated-siyah-gri.avif",
+    "filter": {
+      "collection": "kisa-hazir"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  },
+  {
+    "slug": "vans-premium",
+    "title": "Vans Premium",
+    "subtitle": "Premium seri",
+    "badge": "Premium",
+    "description": "Vans Premium: premium seri.",
+    "banner": "/images/vans-premium/01-premium-authentic-reissue-44-siyah.avif",
+    "filter": {
+      "collection": "vans-premium"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  },
+  {
+    "slug": "ozel-koleksiyonlar",
+    "title": "Özel Koleksiyonlar",
+    "subtitle": "İş birlikleri",
+    "badge": "Koleksiyon",
+    "description": "Özel Koleksiyonlar: iş birlikleri.",
+    "banner": "/images/kpop-demon-hunters/01-cocuk-authentic-hi-2-0-zip.jpg",
+    "filter": {
+      "collection": "ozel-koleksiyonlar"
+    },
+    "startsAt": "2026-11-01",
+    "endsAt": "2027-01-31"
+  }
+]
