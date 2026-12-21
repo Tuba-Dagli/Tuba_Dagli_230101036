@@ -1,0 +1,43 @@
+{
+  "name": "vans-nuxt-klon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "api": "tsx server-api/index.ts",
+    "api:watch": "tsx watch server-api/index.ts",
+    "start": "concurrently -k -n api,web -c blue,green \"npm:api:watch\" \"npm:dev\"",
+    "typecheck": "nuxi typecheck && tsc -p server-api/tsconfig.json",
+    "test": "vitest run",
+    "seed:firebase": "tsx scripts/seed-firebase.ts",
+    "git:gecmis": "node scripts/git-gecmisi.mjs",
+    "github:yukle": "node scripts/github-yukle.mjs"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "firebase": "^11.3.0",
+    "nuxt": "^3.16.0",
+    "pinia": "^3.0.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.0",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "vue-tsc": "^2.2.0"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

@@ -1,0 +1,5 @@
+# Satır sonları depoda LF tutulur (Windows/macOS/Linux arasında tutarlılık)
+* text=auto eol=lf
+# Windows betikleri CRLF olmalıdır
+*.bat text eol=crlf
+*.cmd text eol=crlf
