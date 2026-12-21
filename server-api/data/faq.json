@@ -39,7 +39,7 @@
     "id": "sss-07",
     "category": "Kargo",
     "question": "Kargo ücreti ne kadar?",
-    "answer": "1.500 TL ve üzeri siparişlerde standart kargo ücretsizdir; altındaki siparişlerde seçtiğin kargo seçeneğinin ücreti uygulanır."
+    "answer": "2.500 TL ve üzeri siparişlerde standart kargo ücretsizdir; altındaki siparişlerde seçtiğin kargo seçeneğinin ücreti uygulanır."
   },
   {
     "id": "sss-08",
@@ -57,7 +57,7 @@
     "id": "sss-10",
     "category": "İade",
     "question": "İade süresi ne kadar?",
-    "answer": "Teslim aldığın tarihten itibaren 30 gün içinde kullanılmamış ürünleri iade edebilirsin."
+    "answer": "Teslim aldığın tarihten itibaren 14 gün içinde kullanılmamış ürünleri iade edebilirsin."
   },
   {
     "id": "sss-11",

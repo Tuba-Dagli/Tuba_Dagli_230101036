@@ -2,10 +2,10 @@
 import type { ShippingOption } from '~/types'
 
 /** Bu tutar ve üzerindeki siparişlerde standart kargo ücretsizdir */
-export const FREE_SHIPPING_LIMIT = 1500
-export const STANDARD_SHIPPING_FEE = 89.9
+export const FREE_SHIPPING_LIMIT = 2500
+export const STANDARD_SHIPPING_FEE = 79.9
 
-/** Standart kargo 1.500 TL ve üzerinde ücretsizdir; hızlı kargo her zaman ücretlidir, mağazadan teslim ücretsizdir. */
+/** Standart kargo 2.500 TL ve üzerinde ücretsizdir; hızlı kargo her zaman ücretlidir, mağazadan teslim ücretsizdir. */
 export function shippingFeeFor(subtotal: number, option: Pick<ShippingOption, 'id' | 'price'> | null | undefined): number {
   if (subtotal <= 0) return 0
   if (!option) return subtotal >= FREE_SHIPPING_LIMIT ? 0 : STANDARD_SHIPPING_FEE

@@ -49,7 +49,7 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
         <p v-if="!auth.isLoggedIn" class="cart-page__hint">Siparişini tamamlamak için giriş yapman istenecek.</p>
         <ul class="cart-page__trust">
           <li><AppIcon name="lock" :size="16" /> Güvenli ödeme (demo)</li>
-          <li><AppIcon name="return" :size="16" /> 30 gün ücretsiz iade</li>
+          <li><AppIcon name="return" :size="16" /> 14 gün içinde ücretsiz iade</li>
         </ul>
       </aside>
     </div>

@@ -2,11 +2,11 @@ import { describe, expect, it } from 'vitest'
 import { FREE_SHIPPING_LIMIT, formatCardNumber, formatExpiry, shippingFeeFor } from '../utils/checkout'
 
 describe('kargo ücreti', () => {
-  const standart = { id: 'standart', price: 89.9 }
-  const hizli = { id: 'hizli', price: 149.9 }
+  const standart = { id: 'standart', price: 79.9 }
+  const hizli = { id: 'hizli', price: 139.9 }
 
   it('eşik altındaki standart kargo ücretlidir', () => {
-    expect(shippingFeeFor(1000, standart)).toBe(89.9)
+    expect(shippingFeeFor(1000, standart)).toBe(79.9)
   })
 
   it('eşik ve üzerindeki standart kargo ücretsizdir', () => {
@@ -14,7 +14,7 @@ describe('kargo ücreti', () => {
   })
 
   it('hızlı kargo her zaman ücretlidir, boş sepette ücret yoktur', () => {
-    expect(shippingFeeFor(5000, hizli)).toBe(149.9)
+    expect(shippingFeeFor(5000, hizli)).toBe(139.9)
     expect(shippingFeeFor(0, hizli)).toBe(0)
   })
 })
