@@ -56,6 +56,16 @@ export const rules = {
     (value) =>
       /^\d{3}$/.test(asText(value)) || message,
 
+  tcKimlik:
+    (message = 'Geçerli bir T.C. kimlik numarası girin.'): ValidationRule =>
+    (value) =>
+      isValidTcKimlik(asText(value)) || message,
+
+  taxNumber:
+    (message = 'Vergi numarası 10 haneli olmalıdır.'): ValidationRule =>
+    (value) =>
+      /^\d{10}$/.test(asText(value)) || message,
+
   checked:
     (message = 'Devam etmek için onay vermelisiniz.'): ValidationRule =>
     (value) =>
@@ -87,4 +97,20 @@ export function isValidExpiry(input: string, now: Date = new Date()): boolean {
   if (month < 1 || month > 12) return false
   const lastMoment = new Date(year, month, 0, 23, 59, 59)
   return lastMoment >= now
+}
+
+/** T.C. kimlik numarası: 11 hane, ilk hane 0 olamaz, 10. ve 11. haneler resmi algoritmayla hesaplanır */
+export function isValidTcKimlik(input: string): boolean {
+  if (!/^[1-9]\d{10}$/.test(input)) return false
+  const d = input.split('').map(Number)
+  const odd = d[0]! + d[2]! + d[4]! + d[6]! + d[8]!
+  const even = d[1]! + d[3]! + d[5]! + d[7]!
+  const tenth = (((odd * 7 - even) % 10) + 10) % 10
+  const eleventh = d.slice(0, 10).reduce((sum, digit) => sum + digit, 0) % 10
+  return d[9] === tenth && d[10] === eleventh
+}
+
+/** "12345678950" → "123******50": siparişte kimlik numarasının tamamı saklanmaz */
+export function maskTcKimlik(input: string): string {
+  return input.length === 11 ? `${input.slice(0, 3)}******${input.slice(-2)}` : ''
 }

@@ -1,6 +1,6 @@
 // Çok adımlı ödeme akışının durumu (adres → kargo → kart). Sekme kapanana kadar sessionStorage'da tutulur.
 // guest: orijinal sitedeki "Misafir olarak ödeme" seçeneği — üye olmadan sipariş verilir.
-import type { AddressInput, CheckoutState, CheckoutStep, Order } from '~/types'
+import type { AddressInput, CheckoutState, CheckoutStep, InvoiceInfo, Order } from '~/types'
 
 const KEY = 'vk-checkout'
 
@@ -12,7 +12,8 @@ const emptyState = (): CheckoutState => ({
   shippingOptionId: 'standart',
   lastOrderId: null,
   guest: false,
-  guestOrder: null
+  guestOrder: null,
+  invoice: null
 })
 
 export const useCheckoutStore = defineStore('checkout', () => {
@@ -33,10 +34,11 @@ export const useCheckoutStore = defineStore('checkout', () => {
     state.value = { ...emptyState(), ...readStorage<Partial<CheckoutState>>(KEY, {}, 'session') }
   }
 
-  function setAddresses(email: string, shipping: AddressInput, billing: AddressInput | null): void {
+  function setAddresses(email: string, shipping: AddressInput, billing: AddressInput | null, invoice: InvoiceInfo | null = null): void {
     state.value = {
       ...state.value,
       email,
+      invoice,
       shippingAddress: shipping,
       billingSameAsShipping: billing === null,
       billingAddress: billing

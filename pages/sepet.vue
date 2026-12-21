@@ -31,9 +31,10 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
     <AppHeading :level="1" variant="page" class="cart-page__title">Sepet <span class="cart-page__count">({{ cart.count }} adet)</span></AppHeading>
 
     <div v-if="!cart.hydrated" class="state-center"><AppSpinner /></div>
-    <EmptyState v-else-if="cart.isEmpty" icon="cart" title="Alışveriş sepetiniz boş!" text="Beğendiğin ürünleri sepete ekleyerek alışverişe başlayabilirsin.">
-      <AppButton to="/">Alışverişe devam et</AppButton>
-    </EmptyState>
+    <div v-else-if="cart.isEmpty" class="cart-empty">
+      <p>Alışveriş sepetiniz boş!</p>
+      <AppButton to="/" size="lg" class="cart-empty__btn">Alışverişe devam et</AppButton>
+    </div>
 
     <div v-else class="cart-page__layout">
       <div>
@@ -78,6 +79,23 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
   padding-bottom: 12px;
   border-bottom: 1px solid var(--c-line);
   font-weight: 600;
+}
+
+.cart-empty {
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  padding: 112px 0 88px;
+}
+
+.cart-empty p {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.cart-empty__btn {
+  min-width: 275px;
+  text-transform: none;
 }
 
 .cart-page__count {

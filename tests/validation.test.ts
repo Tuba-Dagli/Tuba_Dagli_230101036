@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isValidCardNumber, isValidExpiry, rules } from '../utils/validation'
+import { isValidCardNumber, isValidExpiry, isValidTcKimlik, maskTcKimlik, rules } from '../utils/validation'
 
 describe('doğrulama kuralları', () => {
   it('e-posta biçimini kontrol eder', () => {
@@ -27,5 +27,18 @@ describe('doğrulama kuralları', () => {
     expect(isValidExpiry('12/26', now)).toBe(true)
     expect(isValidExpiry('11/26', now)).toBe(false)
     expect(isValidExpiry('13/30', now)).toBe(false)
+  })
+
+  it('T.C. kimlik numarasını resmi algoritmayla doğrular', () => {
+    expect(isValidTcKimlik('10000000146')).toBe(true)
+    expect(isValidTcKimlik('10000000147')).toBe(false)
+    expect(isValidTcKimlik('01234567890')).toBe(false)
+    expect(isValidTcKimlik('1234')).toBe(false)
+  })
+
+  it('kimlik numarasını maskeler, vergi numarası 10 hane ister', () => {
+    expect(maskTcKimlik('10000000146')).toBe('100******46')
+    expect(rules.taxNumber()('1234567890')).toBe(true)
+    expect(rules.taxNumber()('123')).not.toBe(true)
   })
 })

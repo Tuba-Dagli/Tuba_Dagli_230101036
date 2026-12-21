@@ -1,4 +1,4 @@
-import type { Order } from './order'
+import type { InvoiceInfo, Order } from './order'
 import type { AddressInput } from './address'
 
 export type CheckoutStep = 'adres' | 'kargo' | 'kart'
@@ -14,6 +14,8 @@ export interface CheckoutState {
   guest: boolean
   /** Misafir siparişinin özeti: onay sayfası bunu gösterir (misafir siparişi Firestore'dan geri okunamaz) */
   guestOrder: Order | null
+  /** Misafir ödemesindeki fatura bilgisi (bireysel / kurumsal) */
+  invoice: InvoiceInfo | null
 }
 
 export interface CardInput {
@@ -22,4 +24,12 @@ export interface CardInput {
   expiry: string
   cvc: string
   installments: number
+}
+
+/** Misafir adres formunun sonucu (components/organisms/GuestAddressForm.vue) */
+export interface GuestAddressResult {
+  email: string
+  shipping: AddressInput
+  billing: AddressInput | null
+  invoice: InvoiceInfo
 }

@@ -18,6 +18,16 @@ export interface PaymentSummary {
   installments: number
 }
 
+/** Fatura bilgisi (misafir ödemesindeki "Kurumsal Fatura" seçimi) */
+export interface InvoiceInfo {
+  corporate: boolean
+  /** Bireysel faturada maskeli T.C. kimlik numarası (ör. 123******50) */
+  tcKimlikMasked?: string
+  companyName?: string
+  taxOffice?: string
+  taxNumber?: string
+}
+
 export interface Order {
   id: string
   uid: string
@@ -35,4 +45,6 @@ export interface Order {
   createdAt: string
   /** Üye olmadan verilen sipariş (Firestore "guestOrders" koleksiyonu) */
   guest?: boolean
+  /** Misafir siparişinin fatura bilgisi */
+  invoice?: InvoiceInfo
 }

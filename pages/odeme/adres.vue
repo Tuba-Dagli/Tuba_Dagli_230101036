@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Ödeme 1. adım (CSR): teslimat adresi — kayıtlı adreslerden seç ya da yeni adres gir.
 // Misafir (üye olmadan) ödemede kayıtlı adres yoktur; e-posta ve adres formu doldurulur.
-import type { Address, AddressInput } from '~/types'
+import type { Address, AddressInput, GuestAddressResult } from '~/types'
 
 const auth = useAuthStore()
 const checkout = useCheckoutStore()
@@ -18,9 +18,6 @@ const saving = ref(false)
 
 // Misafir: üye girişi yapılmadan "Misafir olarak ödeme" seçildi
 const isGuest = computed(() => !auth.isLoggedIn && checkout.state.guest)
-const guestEmail = ref(checkout.state.email)
-const guestEmailError = ref('')
-
 async function load(): Promise<void> {
   const uid = auth.user?.uid
   if (!uid || isGuest.value) {
@@ -50,15 +47,14 @@ const toInput = (address: Address): AddressInput => {
 }
 
 function proceed(input: AddressInput): void {
-  checkout.setAddresses(isGuest.value ? guestEmail.value.trim() : (auth.user?.email ?? ''), input, null)
+  checkout.setAddresses(auth.user?.email ?? '', input, null)
   void navigateTo('/odeme/kargo')
 }
 
-function checkGuestEmail(): boolean {
-  const result = rules.email()(guestEmail.value)
-  const required = guestEmail.value.trim() ? true : 'E-posta adresi zorunludur.'
-  guestEmailError.value = required !== true ? required : result !== true ? result : ''
-  return !guestEmailError.value
+/** Misafir formu: e-posta, teslimat, (ayrıysa) fatura adresi ve fatura bilgisi birlikte gelir */
+function submitGuest(result: GuestAddressResult): void {
+  checkout.setAddresses(result.email, result.shipping, result.billing, result.invoice)
+  void navigateTo('/odeme/kargo')
 }
 
 function continueWithSelected(): void {
@@ -71,7 +67,6 @@ function continueWithSelected(): void {
 }
 
 async function submitNew(input: AddressInput): Promise<void> {
-  if (isGuest.value && !checkGuestEmail()) return
   const uid = auth.user?.uid
   if (saveToAccount.value && uid && !isGuest.value) {
     saving.value = true
@@ -93,15 +88,11 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
   <div class="step-layout">
     <section>
       <AppHeading :level="1" variant="page">Teslimat Adresi</AppHeading>
-      <template v-if="isGuest">
-        <p class="step__email">Misafir olarak devam ediyorsun. Sipariş bilgilendirmeleri aşağıdaki e-posta adresine gönderilir (demo). <NuxtLink to="/giris?redirect=%2Fodeme%2Fadres">Üye girişi yap</NuxtLink></p>
-        <FormField label="E-Posta" for-id="guest-email" :error="guestEmailError" required class="step__guest-email">
-          <AppInput id="guest-email" v-model="guestEmail" type="email" autocomplete="email" :invalid="Boolean(guestEmailError)" @blur="checkGuestEmail" />
-        </FormField>
-      </template>
+      <p v-if="isGuest" class="step__email">Misafir olarak devam ediyorsun. Sipariş bilgilendirmeleri gireceğin e-posta adresine gönderilir (demo). <NuxtLink to="/giris?redirect=%2Fodeme%2Fadres">Üye girişi yap</NuxtLink></p>
       <p v-else class="step__email">Sipariş bilgilendirmeleri <strong>{{ auth.user?.email }}</strong> adresine gönderilecek (demo).</p>
 
-      <div v-if="loading" class="state-center"><AppSpinner /></div>
+      <GuestAddressForm v-if="isGuest" :initial-email="checkout.state.email" :initial="checkout.state.shippingAddress" @submit="submitGuest" />
+      <div v-else-if="loading" class="state-center"><AppSpinner /></div>
       <ErrorState v-else-if="errorMessage" :message="errorMessage" @retry="load" />
       <template v-else>
         <div v-if="addresses.length" class="step__tabs" role="tablist">
@@ -129,7 +120,7 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
 
         <div v-else class="step__form">
           <AddressForm id-prefix="checkout-address" submit-label="Kargo Seçimine Geç" :loading="saving" :show-default="false" @submit="submitNew" />
-          <AppCheckbox v-if="!isGuest" v-model="saveToAccount" class="step__save">Bu adresi adreslerime kaydet</AppCheckbox>
+          <AppCheckbox v-model="saveToAccount" class="step__save">Bu adresi adreslerime kaydet</AppCheckbox>
         </div>
       </template>
     </section>
@@ -184,10 +175,6 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
 
 .step__save {
   margin-top: 12px;
-}
-
-.step__guest-email {
-  max-width: 480px;
 }
 
 @media (max-width: 1023px) {

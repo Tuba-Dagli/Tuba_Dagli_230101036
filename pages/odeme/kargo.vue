@@ -48,7 +48,7 @@ useSeoMeta({ title: 'Kargo Seçimi', robots: 'noindex' })
       <div v-if="address" class="step__address">
         <div>
           <p class="step__label">Teslimat adresi</p>
-          <p>{{ address.firstName }} {{ address.lastName }} — {{ address.line }}, {{ address.district }} / {{ address.city }}</p>
+          <p>{{ address.firstName }} {{ address.lastName }} — {{ address.line }}, {{ address.district ? `${address.district} / ` : '' }}{{ address.city }}</p>
         </div>
         <NuxtLink to="/odeme/adres">Değiştir</NuxtLink>
       </div>

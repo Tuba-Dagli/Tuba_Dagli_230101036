@@ -40,6 +40,13 @@ async function load(): Promise<void> {
 onMounted(load)
 
 const address = computed(() => order.value?.shippingAddress)
+// Misafir formunda mahalle/ilçe alanı yoktur: boş parçalar atlanır
+const placeText = computed(() => {
+  const value = address.value
+  if (!value) return ''
+  const local = [value.neighborhood, value.district].filter(Boolean).join(', ')
+  return local ? `${local} / ${value.city}` : value.city
+})
 const dateText = computed(() => (order.value ? formatDate(order.value.createdAt) : ''))
 
 useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
@@ -68,7 +75,7 @@ useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
         <div class="confirm__side">
           <div class="confirm__box">
             <h2>Teslimat</h2>
-            <p v-if="address">{{ address.firstName }} {{ address.lastName }}<br />{{ address.line }}<br />{{ address.neighborhood }}, {{ address.district }} / {{ address.city }}</p>
+            <p v-if="address">{{ address.firstName }} {{ address.lastName }}<br />{{ address.line }}<br />{{ placeText }}</p>
             <p class="confirm__muted">{{ order.shipping.name }} · {{ order.shipping.eta }}</p>
           </div>
           <div class="confirm__box">
