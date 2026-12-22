@@ -284,6 +284,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Yapılamayan:** Orijinaldeki gibi her üründe 4 fotoğraf. Veri dosyalarında ürün başına 1–2 fotoğraf var; geri kalanını toplu indirmek hedef siteden otomatik veri çekmek olacağından yapılmadı (bkz. README › Bilinen eksikler).
 - **Kontrol:** Vitest 45/45 (3 yeni test), `nuxi typecheck` geçti. Tarayıcıda filtre çekmecesi açılıp renk seçildi (liste 314'ten 18 ürüne indi, "Mavi" etiketi göründü); API'de cinsiyet + kategori + stok + çok satanlar birlikte denendi; ürün sayfasında yakınlaştırma ve favori bildirimi, ana sayfada kategori kutuları ekran görüntüsüyle kontrol edildi.
 
+### 32. Kayıt ekranı orijinal "Hesap Oluştur" formuna
+- **İstek:** "bu kayıt olma ekranı bunu ayarla" (orijinal kayıt formu ve hesap bilgileri sayfasının ekran görüntüleriyle)
+- **Çıktı:**
+  - `/kayit` orijinal sırayla yeniden kuruldu: "Hesap Oluştur" / "Kişisel Bilgileriniz" başlıkları; İsim, Soyad, Doğum tarihi (Gün/Ay/Yıl), E-Posta, Telefon (+90, 000-000-00-00 maskesi), Parola ve Yeni Parolayı Onayla (göz düğmesiyle göster/gizle); e-posta ve SMS ileti izinleri (isteğe bağlı), Üyelik Sözleşmesi + KVKK onayı (zorunlu); "Kayıt ol" düğmesi.
+  - Yeni moleküller: `BirthDateSelect`, `PhoneInput`, `PasswordInput`. Telefon maskesi `utils/format.ts` içinde `formatPhone` olarak ortaklaştırıldı (misafir adres formu da bunu kullanıyor). Doğum tarihi için `rules.birthDate` (gerçek gün + en az 13 yaş).
+  - Kayıtta girilen telefon, doğum tarihi ve SMS izni Firestore'daki `users/{uid}` profiline yazılıyor; `/hesabim` profil sayfası aynı alanları gösterip güncelliyor.
+- **Kontrol:** Vitest 47/47 (2 yeni test), `nuxi typecheck` geçti. Tarayıcıda boş form gönderildi (8 alan için hata mesajı çıktı), telefon maskesi, doğum tarihi seçimi ve parola göz düğmesi denendi. Gerçek bir hesap açılmadı.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -312,6 +320,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "orijinal misafir olarak ödeme ekranı böyle bunu düzelt firebase i başka nasıl kontrol edicez ya da kontrol etmemiz gereken başka ne var" | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
 | Nuxt sürümü | "benim şimdi sitem bitti di mi … hocanın istekleri doğrultusunda kaç alırım 100 üzerinden tüm kontrolleri sağla firebase git fln" | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
 | Nuxt sürümü | "filtreleme kısmını orijinaldekiyle aynı yap mouse görselin üzerinde olunca nasıl oluyor bunları da düzelt her üründe 4 görsel fln oluyordu onları düzelt orijinaldeki gibi yap hangisini seçeyim ödeve puan ver bir de" | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
+| Nuxt sürümü | "bu kayıt olma ekranı bunu ayarla" | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
 
 ## Öğrencinin kendi kayıtları
 

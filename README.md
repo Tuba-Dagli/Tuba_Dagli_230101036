@@ -107,7 +107,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 6 dosyada 45 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 6 dosyada 47 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ### API uç noktaları
 
@@ -189,7 +189,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
   - `/sepet`
   - `/odeme` (iç içe rota): `/odeme/adres` → `/odeme/kargo` → `/odeme/kart`
   - `/siparis-onay/[id]`
-- **Kimlik:** `/giris`, `/kayit`, `/sifremi-unuttum`
+- **Kimlik:** `/giris`, `/kayit` (orijinaldeki "Hesap Oluştur" formu: İsim, Soyad, Gün/Ay/Yıl doğum tarihi, E-Posta, +90 telefon, göz düğmeli parola alanları, e-posta/SMS izinleri ve sözleşme onayı), `/sifremi-unuttum`
 - **Hesap** (iç içe rota `/hesabim`):
   - profil
   - `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`
@@ -294,7 +294,7 @@ Atomic Design kuralları:
 
 ## Teslim kontrol listesi
 
-- [x] En az 15 sayfa (54); 4 layout; 19 atom, 30 molekül, 52 organizma
+- [x] En az 15 sayfa (54); 4 layout; 19 atom, 33 molekül, 52 organizma
 - [x] 6 Pinia store, 12 composable, 5 middleware, 12 dinamik ve 2 iç içe rota
 - [x] routeRules ile SSR (13), SSG (36), CSR (10)
 - [x] Express API'de 23 uç; filtre, sıralama ve sayfalama
