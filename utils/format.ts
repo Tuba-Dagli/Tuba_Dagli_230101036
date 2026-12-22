@@ -46,11 +46,22 @@ export function toAbsoluteUrl(path: string, base: string): string {
   return `${base.replace(/\/$/, '')}${path.startsWith('/') ? '' : '/'}${path}`
 }
 
-/** "OLD SKOOL ÇANTA (4-8 YAŞ)" → "Old Skool Çanta (4-8 Yaş)" (Türkçe büyük/küçük harf kurallarıyla) */
+// Türkçe harf içermeyen ama Türkçe olan, "I" harfi "ı" okunan kelimeler (ürün adlarında geçenler)
+const TURKISH_PLAIN_I = new Set(['AYAKKABI', 'SIRT', 'HIRKA', 'ALTI', 'ASILAN', 'KADIN', 'ATKI', 'FERMUARLI', 'FARMUARLI', 'KILIFI', 'AKSESUARI', 'KISA'])
+
+/**
+ * "ÇOCUK SKATE KIDS AYAKKABI (4-8 YAŞ)" → "Çocuk Skate Kids Ayakkabı (4-8 Yaş)".
+ * Türkçe kelimeler Türkçe kurala (I → ı), İngilizce seri adları İngilizce kurala (KIDS → Kids) göre yazılır;
+ * "II" gibi Roma rakamları olduğu gibi kalır.
+ */
 export function titleCase(text: string): string {
-  return text
-    .toLocaleLowerCase('tr')
-    .replace(/(^|[\s(/-])(\p{L})/gu, (_match, before: string, letter: string) => `${before}${letter.toLocaleUpperCase('tr')}`)
+  return text.replace(/\p{L}+/gu, (word) => {
+    if (/^[IVX]{2,}$/.test(word)) return word
+    const upper = word.toLocaleUpperCase('tr')
+    const locale = /[ÇĞİÖŞÜçğıöşü]/.test(word) || TURKISH_PLAIN_I.has(upper) ? 'tr' : 'en'
+    const lower = word.toLocaleLowerCase(locale)
+    return lower.charAt(0).toLocaleUpperCase(locale) + lower.slice(1)
+  })
 }
 
 /** "05321234567" → "532-123-45-67" (orijinal sitedeki 000-000-00-00 maskesi) */

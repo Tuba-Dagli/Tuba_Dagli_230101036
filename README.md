@@ -277,7 +277,6 @@ Atomic Design kuralları:
 - Siparişlerin durumu değişmez ("Sipariş alındı" olarak kalır). İade talebi akışı yoktur.
 - Arama önerileri ürün adı, kategori ve seri adında arar; yazım hatalarını düzeltmez.
 - Orijinal sitede her ürünün 4–6 fotoğrafı var; veri dosyalarında ürün başına 1–2 fotoğraf bulunduğu için ürün sayfası galerisi bu fotoğrafları gösterir (tek fotoğraf tüm galeri genişliğini kaplar). Eksik fotoğrafları toplu indirmek hedef siteden otomatik veri çekmek (scraping) olacağı için yapılmadı.
-- Ürün adları sekme başlığında Türkçe büyük/küçük harf kurallarıyla yazılır; İngilizce kelimelerde "Kıds" gibi sonuçlar çıkabilir.
 - `npm run generate` yalnızca SSG sayfalarını (36 statik sayfa: bilgi tabanı ve sözleşmeler dahil) ve `200.html` / `404.html` yedeklerini HTML olarak üretir.
   - SSR sayfaları statik çıktıda tarayıcıda oluşturulur ve Express API'ye ihtiyaç duyar. Tam SSR için `npm run build` + `node .output/server/index.mjs` kullanılır.
 - Demo modunda veriler yalnızca o tarayıcıda saklanır; tarayıcı verisi silinince kaybolur.

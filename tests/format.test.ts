@@ -20,9 +20,11 @@ describe('biçimlendirme yardımcıları', () => {
     expect(toAbsoluteUrl('https://x.dev/a.svg', 'http://localhost:3000')).toBe('https://x.dev/a.svg')
   })
 
-  it('ürün adını Türkçe kurallarla baş harfleri büyük yazar', () => {
+  it('ürün adını Türkçe ve İngilizce kelimelere göre baş harfleri büyük yazar', () => {
     expect(titleCase('OLD SKOOL CHECK SIRT ÇANTASI (4-8 YAŞ)')).toBe('Old Skool Check Sırt Çantası (4-8 Yaş)')
     expect(titleCase('OLD SKOOL İPLİK')).toBe('Old Skool İplik')
+    expect(titleCase('ÇOCUK SKATE KIDS ROWAN AYAKKABI (4-8 YAŞ)')).toBe('Çocuk Skate Kids Rowan Ayakkabı (4-8 Yaş)')
+    expect(titleCase('SK8-HI REISSUE II KADIN HIRKA')).toBe('Sk8-Hi Reissue II Kadın Hırka')
   })
 
   it('telefonu orijinal sitedeki 000-000-00-00 maskesine çevirir', () => {

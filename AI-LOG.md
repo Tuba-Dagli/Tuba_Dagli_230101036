@@ -292,6 +292,12 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
   - Kayıtta girilen telefon, doğum tarihi ve SMS izni Firestore'daki `users/{uid}` profiline yazılıyor; `/hesabim` profil sayfası aynı alanları gösterip güncelliyor.
 - **Kontrol:** Vitest 47/47 (2 yeni test), `nuxi typecheck` geçti. Tarayıcıda boş form gönderildi (8 alan için hata mesajı çıktı), telefon maskesi, doğum tarihi seçimi ve parola göz düğmesi denendi. Gerçek bir hesap açılmadı.
 
+### 33. Gereksinim belgesine göre son kontrol ve sekme başlığı düzeltmesi
+- **İstek:** "şu an ödev de eksik var mı sana gereksinimleri bir daha attım telif kısmı dışında her şeyi kontrol et", ardından "Evet, düzelt"
+- **Kontrol:** Gereksinim belgesinin her maddesi projede sayıldı: 54 sayfa, 4 layout, 19/33/52 bileşen, 6 store, 12 composable, 5 middleware, 25 API ucu, 7 Firestore koleksiyonu, 103 tip, 105 commit, 32 AI-LOG kaydı. Depo boş bir klasöre kopyalanıp `npm ci` ile sıfırdan kuruldu; testler ve `nuxt build` orada da geçti. `nuxt generate` hatasız; derlenmiş sitede tarayıcı konsolu temiz (hidrasyon hatası yok).
+- **Bulunan kusur:** Ürün sayfası sekme başlığında İngilizce kelimeler Türkçe kurala göre küçültülüyordu ("Kıds"). `titleCase` artık Türkçe kelimeleri Türkçe, İngilizce seri adlarını İngilizce kurala göre yazıyor ("Kids", "Sk8-Hi", "Ayakkabı"); Roma rakamları ("II") korunuyor. Bütün ürün adları taranıp yalnızca Türkçe kelimelerde "ı" kaldığı doğrulandı.
+- **Kontrol:** Vitest 47/47, `nuxi typecheck` geçti; tarayıcıda sekme başlığı görüldü.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -321,6 +327,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "benim şimdi sitem bitti di mi … hocanın istekleri doğrultusunda kaç alırım 100 üzerinden tüm kontrolleri sağla firebase git fln" | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
 | Nuxt sürümü | "filtreleme kısmını orijinaldekiyle aynı yap mouse görselin üzerinde olunca nasıl oluyor bunları da düzelt her üründe 4 görsel fln oluyordu onları düzelt orijinaldeki gibi yap hangisini seçeyim ödeve puan ver bir de" | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
 | Nuxt sürümü | "bu kayıt olma ekranı bunu ayarla" | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
+| Nuxt sürümü | "şu an ödev de eksik var mı sana gereksinimleri bir daha attım telif kısmı dışında her şeyi kontrol et" | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
 
 ## Öğrencinin kendi kayıtları
 
