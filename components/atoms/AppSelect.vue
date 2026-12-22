@@ -3,8 +3,8 @@
 import type { SelectOption } from '~/types'
 
 withDefaults(
-  defineProps<{ id?: string; options: SelectOption[]; placeholder?: string; invalid?: boolean; disabled?: boolean }>(),
-  { id: undefined, placeholder: '', invalid: false, disabled: false }
+  defineProps<{ id?: string; options: SelectOption[]; placeholder?: string; invalid?: boolean; disabled?: boolean; ariaLabel?: string }>(),
+  { id: undefined, placeholder: '', invalid: false, disabled: false, ariaLabel: undefined }
 )
 
 const model = defineModel<string>({ default: '' })
@@ -13,7 +13,7 @@ defineEmits<{ blur: [] }>()
 
 <template>
   <div class="select" :class="{ 'is-invalid': invalid }">
-    <select :id="id" v-model="model" :disabled="disabled" :aria-invalid="invalid || undefined" @blur="$emit('blur')">
+    <select :id="id" v-model="model" :disabled="disabled" :aria-label="ariaLabel" :aria-invalid="invalid || undefined" @blur="$emit('blur')">
       <option v-if="placeholder" value="" disabled>{{ placeholder }}</option>
       <option v-for="option in options" :key="option.value" :value="option.value" :disabled="option.disabled">
         {{ option.label }}

@@ -167,9 +167,10 @@ export function createDemoServices(mediaBase: string): AppServices {
         email: input.email,
         firstName: input.firstName,
         lastName: input.lastName,
-        phone: '',
-        birthDate: '',
+        phone: input.phone,
+        birthDate: input.birthDate,
         newsletter: input.newsletter,
+        smsConsent: input.smsConsent,
         createdAt: new Date().toISOString()
       }
       write(db)

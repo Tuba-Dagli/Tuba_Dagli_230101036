@@ -66,6 +66,20 @@ export const rules = {
     (value) =>
       /^\d{10}$/.test(asText(value)) || message,
 
+  birthDate:
+    (message = 'Geçerli bir doğum tarihi seçin (en az 13 yaş).', today: Date = new Date()): ValidationRule =>
+    (value) => {
+      const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(asText(value))
+      if (!match) return message
+      const [year, month, day] = [Number(match[1]), Number(match[2]), Number(match[3])]
+      const date = new Date(year, month - 1, day)
+      // 31 Şubat gibi var olmayan günler başka bir tarihe kayar; bunları reddet
+      if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) return message
+      let age = today.getFullYear() - year
+      if (today.getMonth() < month - 1 || (today.getMonth() === month - 1 && today.getDate() < day)) age -= 1
+      return (age >= 13 && age <= 120) || message
+    },
+
   checked:
     (message = 'Devam etmek için onay vermelisiniz.'): ValidationRule =>
     (value) =>

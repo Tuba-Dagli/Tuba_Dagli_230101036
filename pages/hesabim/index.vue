@@ -13,14 +13,17 @@ const blank = (): UserProfile => ({
   phone: '',
   birthDate: '',
   newsletter: false,
+  smsConsent: false,
   createdAt: new Date().toISOString()
 })
 
-const form = reactive<UserProfile>({ ...blank(), ...(authStore.profile ?? {}) })
+// Telefon formda 532-123-45-67 biçiminde gösterilir, Firestore'a yalnızca rakam yazılır
+const withMask = (profile: UserProfile): UserProfile => ({ ...profile, phone: formatPhone(profile.phone) })
+const form = reactive<UserProfile>(withMask({ ...blank(), ...(authStore.profile ?? {}) }))
 watch(
   () => authStore.profile,
   (profile) => {
-    if (profile) Object.assign(form, profile)
+    if (profile) Object.assign(form, withMask({ ...blank(), ...profile }))
   }
 )
 
@@ -28,19 +31,12 @@ const { validate, touch, errorOf } = useFormValidation(form, {
   firstName: [rules.required('Ad zorunludur.'), rules.minLength(2)],
   lastName: [rules.required('Soyad zorunludur.'), rules.minLength(2)],
   phone: [(value) => !value || rules.phone()(value)],
-  birthDate: [
-    (value) => {
-      if (!value) return true
-      const date = new Date(String(value))
-      const age = (Date.now() - date.getTime()) / (365.25 * 24 * 3600 * 1000)
-      return (!Number.isNaN(date.getTime()) && age >= 13 && age <= 120) || 'Geçerli bir doğum tarihi gir (en az 13 yaş).'
-    }
-  ]
+  birthDate: [(value) => !value || rules.birthDate()(value)]
 })
 
 async function submit(): Promise<void> {
   if (!validate()) return
-  await saveProfile({ ...form, firstName: form.firstName.trim(), lastName: form.lastName.trim() })
+  await saveProfile({ ...form, firstName: form.firstName.trim(), lastName: form.lastName.trim(), phone: form.phone.replace(/\D/g, '') })
 }
 </script>
 
@@ -59,12 +55,13 @@ async function submit(): Promise<void> {
         <AppInput id="profile-email" v-model="form.email" type="email" disabled />
       </FormField>
       <FormField label="Cep telefonu" for-id="profile-phone" :error="errorOf('phone')" hint="İsteğe bağlı">
-        <AppInput id="profile-phone" v-model="form.phone" type="tel" inputmode="tel" :invalid="!!errorOf('phone')" @blur="touch('phone')" />
+        <PhoneInput id="profile-phone" v-model="form.phone" :invalid="!!errorOf('phone')" @blur="touch('phone')" />
       </FormField>
       <FormField label="Doğum tarihi" for-id="profile-birth" :error="errorOf('birthDate')" hint="İsteğe bağlı">
-        <AppInput id="profile-birth" v-model="form.birthDate" type="date" :invalid="!!errorOf('birthDate')" @blur="touch('birthDate')" />
+        <BirthDateSelect id="profile-birth" v-model="form.birthDate" :invalid="!!errorOf('birthDate')" @blur="touch('birthDate')" />
       </FormField>
-      <AppCheckbox v-model="form.newsletter" class="profile__full">Kampanya e-postaları almak istiyorum.</AppCheckbox>
+      <AppCheckbox v-model="form.newsletter" class="profile__full">E-posta ile ticari elektronik ileti almak istiyorum.</AppCheckbox>
+      <AppCheckbox v-model="form.smsConsent" class="profile__full">SMS ile ticari elektronik ileti almak istiyorum.</AppCheckbox>
       <p v-if="errorMessage" class="profile__error profile__full" role="alert">{{ errorMessage }}</p>
       <div class="profile__full">
         <AppButton type="submit" :loading="loading">Bilgilerimi Kaydet</AppButton>

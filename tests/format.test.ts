@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { discountPercent, formatPrice, slugify, titleCase, toAbsoluteUrl } from '../utils/format'
+import { discountPercent, formatPhone, formatPrice, slugify, titleCase, toAbsoluteUrl } from '../utils/format'
 
 describe('biçimlendirme yardımcıları', () => {
   it('fiyatı Türkçe biçimde yazar', () => {
@@ -23,5 +23,10 @@ describe('biçimlendirme yardımcıları', () => {
   it('ürün adını Türkçe kurallarla baş harfleri büyük yazar', () => {
     expect(titleCase('OLD SKOOL CHECK SIRT ÇANTASI (4-8 YAŞ)')).toBe('Old Skool Check Sırt Çantası (4-8 Yaş)')
     expect(titleCase('OLD SKOOL İPLİK')).toBe('Old Skool İplik')
+  })
+
+  it('telefonu orijinal sitedeki 000-000-00-00 maskesine çevirir', () => {
+    expect(formatPhone('05321234567')).toBe('532-123-45-67')
+    expect(formatPhone('532 12')).toBe('532-12')
   })
 })

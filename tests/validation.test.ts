@@ -41,4 +41,13 @@ describe('doğrulama kuralları', () => {
     expect(rules.taxNumber()('1234567890')).toBe(true)
     expect(rules.taxNumber()('123')).not.toBe(true)
   })
+
+  it('doğum tarihini gerçek bir gün ve en az 13 yaş olarak doğrular', () => {
+    const today = new Date(2026, 11, 22)
+    expect(rules.birthDate(undefined, today)('2004-02-11')).toBe(true)
+    expect(rules.birthDate(undefined, today)('2013-12-22')).toBe(true)
+    expect(rules.birthDate(undefined, today)('2013-12-23')).not.toBe(true)
+    expect(rules.birthDate(undefined, today)('2001-02-31')).not.toBe(true)
+    expect(rules.birthDate(undefined, today)('')).not.toBe(true)
+  })
 })

@@ -25,11 +25,6 @@ const personRules = {
 }
 
 /** "5321234567" → "532-123-45-67" (orijinaldeki 000-000-00-00 maskesi) */
-function formatPhone(input: string): string {
-  const digits = input.replace(/\D/g, '').replace(/^0/, '').slice(0, 10)
-  return [digits.slice(0, 3), digits.slice(3, 6), digits.slice(6, 8), digits.slice(8, 10)].filter(Boolean).join('-')
-}
-
 const fromInitial = (value: AddressInput | null): PersonForm => ({
   title: value?.title ?? '',
   firstName: value?.firstName ?? '',
