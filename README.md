@@ -107,7 +107,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 6 dosyada 47 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 6 dosyada 48 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ### API uç noktaları
 
@@ -208,7 +208,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 - **Modal ve çekmeceler:**
   - mini sepet, ana menü (mobil menü), filtre çekmecesi
   - adres modalı, giriş modalı, beden tablosu
-  - hızlı bakış, arama paneli
+  - hızlı bakış, arama paneli (orijinaldeki gibi: "Trend Olanlar" etiketleri, üç model kartı, yardım bağlantıları; yazınca öneriler)
   - bildirim (toast), çerez onayı
 
 ## Gereksinim kontrol listesi
@@ -275,7 +275,7 @@ Atomic Design kuralları:
 - İletişim formu ve e-bülten hiçbir yere gönderilmez; yalnızca doğrulama ve bildirim gösterir.
 - Mağaza haritası şematik bir SVG çizimidir. Gerçek harita servisi kullanılmaz.
 - Siparişlerin durumu değişmez ("Sipariş alındı" olarak kalır). İade talebi akışı yoktur.
-- Arama önerileri ürün adı, kategori ve seri adında arar; yazım hatalarını düzeltmez.
+- Arama önerileri ürün adı, kategori ve seri adında arar; tire ile boşluğu aynı sayar ("knu-skool" = "knu skool"), yazım hatalarını düzeltmez.
 - Orijinal sitede her ürünün 4–6 fotoğrafı var; veri dosyalarında ürün başına 1–2 fotoğraf bulunduğu için ürün sayfası galerisi bu fotoğrafları gösterir (tek fotoğraf tüm galeri genişliğini kaplar). Eksik fotoğrafları toplu indirmek hedef siteden otomatik veri çekmek (scraping) olacağı için yapılmadı.
 - `npm run generate` yalnızca SSG sayfalarını (36 statik sayfa: bilgi tabanı ve sözleşmeler dahil) ve `200.html` / `404.html` yedeklerini HTML olarak üretir.
   - SSR sayfaları statik çıktıda tarayıcıda oluşturulur ve Express API'ye ihtiyaç duyar. Tam SSR için `npm run build` + `node .output/server/index.mjs` kullanılır.

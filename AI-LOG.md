@@ -298,6 +298,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bulunan kusur:** Ürün sayfası sekme başlığında İngilizce kelimeler Türkçe kurala göre küçültülüyordu ("Kıds"). `titleCase` artık Türkçe kelimeleri Türkçe, İngilizce seri adlarını İngilizce kurala göre yazıyor ("Kids", "Sk8-Hi", "Ayakkabı"); Roma rakamları ("II") korunuyor. Bütün ürün adları taranıp yalnızca Türkçe kelimelerde "ı" kaldığı doğrulandı.
 - **Kontrol:** Vitest 47/47, `nuxi typecheck` geçti; tarayıcıda sekme başlığı görüldü.
 
+### 34. Arama paneli orijinal düzene
+- **İstek:** "orijinalde arama kısmı bu böyle yap birebir aynı" (orijinal arama panelinin ekran görüntüsüyle)
+- **Çıktı:**
+  - Panel 760px genişliğe çıktı: gri "Ara" kutusu ve yanında kapatma düğmesi, "Trend Olanlar" etiketleri (slip-on, knu-skool, ayakkabılar, sk8-hi, vans premium), üç model kartı (Knu Skool, Authentic, Classic Slip-On), "Sorularınız mı var? Biz Hallederiz." altında dört yardım bağlantısı. Bağlantılar `utils/navigation.ts` içinde; görseller projede zaten bulunan `public/images/arama` dosyaları.
+  - Yazmaya başlayınca öneriler eskisi gibi çıkıyor, ürünler dört sütun. `SearchBar` molekülüne `box` görünümü, `BaseDrawer`'a `label` eklendi.
+- **Bulunan hatalar:** "knu-skool" araması 0 sonuç veriyordu (ürün adları boşluklu); API artık tire ile boşluğu aynı sayıyor. İlk denemede panel ve arama kutusu aynı `.search` sınıfını kullandığı için simge ile yazı alt alta düştü; panelin sınıfı `.search-panel` yapıldı.
+- **Kontrol:** Vitest 48/48 (1 yeni test), `npm run typecheck` geçti. Tarayıcıda masaüstü ve telefon genişliğinde bakıldı; 10 bağlantının hepsi 200 döndü, konsol temiz.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -328,6 +336,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "filtreleme kısmını orijinaldekiyle aynı yap mouse görselin üzerinde olunca nasıl oluyor bunları da düzelt her üründe 4 görsel fln oluyordu onları düzelt orijinaldeki gibi yap hangisini seçeyim ödeve puan ver bir de" | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
 | Nuxt sürümü | "bu kayıt olma ekranı bunu ayarla" | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
 | Nuxt sürümü | "şu an ödev de eksik var mı sana gereksinimleri bir daha attım telif kısmı dışında her şeyi kontrol et" | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
+| Nuxt sürümü | "orijinalde arama kısmı bu böyle yap birebir aynı" | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
 
 ## Öğrencinin kendi kayıtları
 
