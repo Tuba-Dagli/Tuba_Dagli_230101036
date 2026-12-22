@@ -22,6 +22,10 @@ export interface AuthService {
   register(input: RegisterInput): Promise<AuthUser>
   logout(): Promise<void>
   resetPassword(email: string): Promise<void>
+  /** Mevcut parola doğrulandıktan sonra yeni parola kaydedilir */
+  changePassword(current: string, next: string): Promise<void>
+  /** Üyelik iptali: parola doğrulanır, kullanıcı verisi (siparişler hariç) ve hesap silinir */
+  deleteAccount(password: string): Promise<void>
 }
 
 export interface UserDataService {

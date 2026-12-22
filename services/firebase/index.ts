@@ -2,11 +2,15 @@
 // Koleksiyonlar: users/{uid}, carts/{uid}, favorites/{uid}, addresses/{id}, orders/{id}, guestOrders/{id}, reviews/{id}
 // Güvenlik kuralları: firestore.rules (kullanıcı yalnızca kendi verisine erişir).
 import {
+  EmailAuthProvider,
   createUserWithEmailAndPassword,
+  deleteUser,
   onAuthStateChanged,
+  reauthenticateWithCredential,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signOut,
+  updatePassword,
   updateProfile,
   type Auth,
   type User
@@ -41,6 +45,29 @@ async function guard<T>(task: () => Promise<T>): Promise<T> {
   }
 }
 
+/** Hassas işlemlerden önce mevcut parolayı doğrular */
+async function reauthenticate(auth: Auth, password: string): Promise<User> {
+  const user = auth.currentUser
+  if (!user?.email) throw new Error('Bu işlem için yeniden giriş yapmalısın.')
+  try {
+    await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, password))
+  } catch (error) {
+    const code = typeof error === 'object' && error !== null && 'code' in error ? String(error.code) : ''
+    if (code === 'auth/invalid-credential' || code === 'auth/wrong-password') throw new Error('Mevcut parola hatalı.')
+    throw error
+  }
+  return user
+}
+
+/** Üyelik iptalinde kullanıcıya ait belgeler silinir; siparişler güvenlik kuralı gereği silinemez */
+async function deleteUserData(db: Firestore, uid: string): Promise<void> {
+  for (const name of ['addresses', 'reviews']) {
+    const snapshot = await getDocs(query(collection(db, name), where('uid', '==', uid)))
+    await Promise.all(snapshot.docs.map((item) => deleteDoc(item.ref)))
+  }
+  await Promise.all(['carts', 'favorites', 'users'].map((name) => deleteDoc(doc(db, name, uid))))
+}
+
 function createAuthService(auth: Auth, db: Firestore): AuthService {
   return {
     onChange: (callback) => onAuthStateChanged(auth, (user) => callback(user ? toAuthUser(user) : null)),
@@ -65,7 +92,14 @@ function createAuthService(auth: Auth, db: Firestore): AuthService {
         return { ...toAuthUser(credential.user), displayName }
       }),
     logout: () => guard(() => signOut(auth)),
-    resetPassword: (email) => guard(() => sendPasswordResetEmail(auth, email))
+    resetPassword: (email) => guard(() => sendPasswordResetEmail(auth, email)),
+    changePassword: (current, next) => guard(async () => updatePassword(await reauthenticate(auth, current), next)),
+    deleteAccount: (password) =>
+      guard(async () => {
+        const user = await reauthenticate(auth, password)
+        await deleteUserData(db, user.uid)
+        await deleteUser(user)
+      })
   }
 }
 

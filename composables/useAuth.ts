@@ -47,6 +47,25 @@ export function useAuth() {
 
   const resetPassword = (email: string) => run(() => useServices().auth.resetPassword(email.trim()))
 
+  const changePassword = (current: string, next: string) =>
+    run(async () => {
+      await useServices().auth.changePassword(current, next)
+      toast.success('Parolan değiştirildi.')
+      return true
+    })
+
+  const deleteAccount = (password: string) =>
+    run(async () => {
+      await useServices().auth.deleteAccount(password)
+      // Önce oturum kapatılır; boşalan sepet ve favoriler silinen hesaba yazılmaya çalışılmasın
+      store.setUser(null)
+      cart.clear()
+      favorites.clear()
+      toast.info('Üyeliğin iptal edildi.')
+      await navigateTo('/')
+      return true
+    })
+
   const saveProfile = (profile: UserProfile) =>
     run(async () => {
       await useServices().data.saveProfile(profile)
@@ -63,6 +82,8 @@ export function useAuth() {
     register,
     logout,
     resetPassword,
+    changePassword,
+    deleteAccount,
     saveProfile
   }
 }

@@ -188,6 +188,30 @@ export function createDemoServices(mediaBase: string): AppServices {
       if (!read().accounts.some((item) => item.email.toLowerCase() === email.toLowerCase())) {
         throw new Error('Bu e-posta adresiyle kayıtlı bir hesap bulunamadı.')
       }
+    },
+    async changePassword(current, next) {
+      await wait()
+      const db = read()
+      const account = db.accounts.find((item) => item.uid === window.localStorage.getItem(SESSION_KEY))
+      if (!account || account.password !== current) throw new Error('Mevcut parola hatalı.')
+      account.password = next
+      write(db)
+    },
+    async deleteAccount(password) {
+      await wait()
+      const db = read()
+      const account = db.accounts.find((item) => item.uid === window.localStorage.getItem(SESSION_KEY))
+      if (!account || account.password !== password) throw new Error('Mevcut parola hatalı.')
+      const { uid } = account
+      db.accounts = db.accounts.filter((item) => item.uid !== uid)
+      db.addresses = db.addresses.filter((item) => item.uid !== uid)
+      db.reviews = db.reviews.filter((item) => item.uid !== uid)
+      delete db.users[uid]
+      delete db.carts[uid]
+      delete db.favorites[uid]
+      write(db)
+      window.localStorage.removeItem(SESSION_KEY)
+      notify()
     }
   }
 
