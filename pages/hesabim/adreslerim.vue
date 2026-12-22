@@ -27,9 +27,10 @@ async function load(): Promise<void> {
 onMounted(load)
 watch(() => ui.addressesVersion, load)
 
-// Orijinaldeki gibi: kayıtlı adres yoksa doğrudan "Yeni adres ekleyin" formu açılır
-const adding = ref(false)
-const showForm = computed(() => adding.value || !addresses.value.length)
+// Orijinaldeki gibi önce liste gelir; "Yeni ekle" formu açar (?ekle=1: geri tuşu ve menü bağlantısı listeye döner)
+const route = useRoute()
+const adding = computed(() => route.query.ekle === '1')
+const closeForm = () => navigateTo('/hesabim/adreslerim', { replace: true })
 const saving = ref(false)
 
 async function add(input: AddressInput): Promise<void> {
@@ -40,7 +41,7 @@ async function add(input: AddressInput): Promise<void> {
     // İlk adres kendiliğinden varsayılan olur
     await useServices().data.saveAddress(uid, { ...input, isDefault: !addresses.value.length })
     toast.success('Adres eklendi.')
-    adding.value = false
+    await closeForm()
     await load()
   } catch (error) {
     toast.error(error instanceof Error ? error.message : 'Adres kaydedilemedi.')
@@ -72,13 +73,17 @@ useSeoMeta({ title: 'Adreslerim', robots: 'noindex' })
       <AppSkeleton v-for="index in 2" :key="index" height="170px" />
     </div>
     <ErrorState v-else-if="errorMessage" :message="errorMessage" @retry="load" />
-    <template v-else-if="showForm">
+    <template v-else-if="adding">
       <h1 class="account-title">Yeni adres ekleyin</h1>
-      <AddressForm id-prefix="account-address" :loading="saving" show-cancel @submit="add" @cancel="adding = false" />
+      <AddressForm id-prefix="account-address" :loading="saving" show-cancel @submit="add" @cancel="closeForm" />
     </template>
     <template v-else>
-      <h1 class="account-title">Adreslerim</h1>
-      <div class="addresses__grid">
+      <header class="addresses__head">
+        <h1 class="account-title">Adreslerim</h1>
+        <AppButton to="/hesabim/adreslerim?ekle=1" variant="secondary" class="addresses__add"><AppIcon name="clipboard-plus" :size="18" />Yeni ekle</AppButton>
+      </header>
+      <p v-if="!addresses.length" class="addresses__empty">Adres bulunmamaktadır</p>
+      <div v-else class="addresses__grid">
         <AddressCard
           v-for="address in addresses"
           :key="address.id"
@@ -88,7 +93,6 @@ useSeoMeta({ title: 'Adreslerim', robots: 'noindex' })
           @remove="remove(address)"
         />
       </div>
-      <AppButton class="addresses__add" @click="adding = true">Yeni adres ekleyin</AppButton>
     </template>
   </section>
 </template>
@@ -98,12 +102,34 @@ useSeoMeta({ title: 'Adreslerim', robots: 'noindex' })
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  max-width: 760px;
+}
+
+.addresses__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.addresses__head .account-title {
+  margin-bottom: 0;
 }
 
 .addresses__add {
-  min-width: 200px;
-  margin-top: 24px;
+  gap: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.addresses__empty {
+  padding: 13px 21px;
+  color: #fff;
+  background: #000;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
 }
 
 .is-removing {

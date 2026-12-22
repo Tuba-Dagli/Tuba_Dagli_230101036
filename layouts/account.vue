@@ -31,11 +31,12 @@
   gap: 44px;
   align-items: start;
   width: 100%;
-  padding: 16px clamp(24px, 5.2vw, 80px) 80px;
+  padding: 16px clamp(24px, 5.2vw, 80px) 0;
 }
 
 .account__main {
   min-width: 0;
+  padding-bottom: 80px;
   outline: none;
 }
 
@@ -43,7 +44,11 @@
   .account {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
-    padding: 16px var(--page-pad) 48px;
+    padding: 16px var(--page-pad) 0;
+  }
+
+  .account__main {
+    padding-bottom: 48px;
   }
 }
 </style>
