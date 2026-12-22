@@ -95,6 +95,9 @@ export function normalize(text: string): string {
     .trim()
 }
 
+/** Aramada tire ile boşluk aynı sayılır: "knu-skool" → "knu skool" */
+const searchText = (text: string): string => normalize(text).replace(/[-_/]+/g, ' ').trim()
+
 const slug = (text: string): string => normalize(text).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 // ------------------------------------------------------------------ sorgu ayrıştırma
@@ -220,7 +223,7 @@ export function getCategoryDetail(categorySlug: string): CategoryDetail | null {
 
 function searchable(product: Product): string {
   const brand = db.brands.find((item) => item.slug === product.brandSlug)?.name ?? ''
-  return normalize([product.name, product.typeLabel, product.color.name, brand, product.material, ...product.tags].join(' '))
+  return searchText([product.name, product.typeLabel, product.color.name, brand, product.material, ...product.tags].join(' '))
 }
 
 function matchesGender(product: Product, gender: Gender): boolean {
@@ -239,7 +242,7 @@ export function collectionOrder(collectionSlug: string): Map<string, number> {
 export function filterProducts(products: Product[], query: ProductQuery, skipPanel = false): Product[] {
   const categories = query.category ? new Set(categoryWithDescendants(query.category)) : null
   const inCollection = query.collection ? collectionOrder(query.collection) : null
-  const tokens = query.q ? normalize(query.q).split(/\s+/).filter(Boolean) : []
+  const tokens = query.q ? normalize(query.q).split(/\s+/).map(searchText).filter(Boolean) : []
   const colors = query.color?.map(slug)
   return products.filter((product) => {
     if (categories && !product.categorySlugs.some((item) => categories.has(item))) return false
@@ -408,16 +411,16 @@ export function getSimilar(product: Product, limit = 8): Product[] {
 }
 
 export function searchSuggestions(q: string, origin: string): SearchSuggestion[] {
-  const needle = normalize(q)
+  const needle = searchText(q)
   if (needle.length < 2) return []
   const suggestions: SearchSuggestion[] = []
   for (const category of db.categories) {
-    if (normalize(category.name).includes(needle)) {
+    if (searchText(category.name).includes(needle)) {
       suggestions.push({ type: 'category', label: category.name, to: `/kategori/${category.slug}` })
     }
   }
   for (const brand of db.brands) {
-    if (normalize(brand.name).includes(needle)) {
+    if (searchText(brand.name).includes(needle)) {
       const label = normalize(brand.name).includes('seri') ? brand.name : `${brand.name} serisi`
       suggestions.push({ type: 'brand', label, to: `/marka/${brand.slug}` })
     }

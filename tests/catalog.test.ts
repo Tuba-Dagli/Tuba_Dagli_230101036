@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { HttpError } from '../server-api/lib/errors'
-import { buildFacets, filterProducts, findProduct, listProducts, mediaPath, paginate, parseProductQuery, sortProducts } from '../server-api/lib/catalog'
+import { buildFacets, filterProducts, findProduct, listProducts, mediaPath, paginate, parseProductQuery, searchSuggestions, sortProducts } from '../server-api/lib/catalog'
 import { db } from '../server-api/lib/db'
 
 const ORIGIN = 'http://localhost:3001'
@@ -36,6 +36,13 @@ describe('filtreleme, sıralama, sayfalama', () => {
     const result = filterProducts(db.products, { category: 'cocuk' })
     expect(result.length).toBeGreaterThan(0)
     expect(result.every((p) => p.categorySlugs.some((slug) => slug.startsWith('cocuk')))).toBe(true)
+  })
+
+  it('aramada tire ile boşluğu aynı sayar', () => {
+    const hyphen = filterProducts(db.products, { q: 'knu-skool' })
+    expect(hyphen.length).toBeGreaterThan(0)
+    expect(hyphen).toEqual(filterProducts(db.products, { q: 'knu skool' }))
+    expect(searchSuggestions('knu-skool', '').some((item) => item.type === 'product')).toBe(true)
   })
 
   it('fiyat aralığı uygulanır', () => {
