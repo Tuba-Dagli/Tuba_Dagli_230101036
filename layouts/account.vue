@@ -27,11 +27,11 @@
 .account {
   display: grid;
   flex: 1;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 48px;
+  grid-template-columns: clamp(240px, 22.3vw, 342px) minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
   width: 100%;
-  padding-top: 32px;
-  padding-bottom: 64px;
+  padding: 16px clamp(24px, 5.2vw, 80px) 80px;
 }
 
 .account__main {
@@ -42,8 +42,8 @@
 @media (max-width: 1023px) {
   .account {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-    padding-top: 16px;
+    gap: 0;
+    padding: 16px var(--page-pad) 48px;
   }
 }
 </style>

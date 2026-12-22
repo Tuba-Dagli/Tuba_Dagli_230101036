@@ -39,7 +39,7 @@ useSeoMeta({ title: 'Yorumlarım', robots: 'noindex' })
 
 <template>
   <section>
-    <AppHeading :level="1" variant="page">Yorumlarım</AppHeading>
+    <h1 class="account-title">Yorumlarım</h1>
     <div v-if="loading" class="state-center"><AppSpinner /></div>
     <ErrorState v-else-if="errorMessage" :message="errorMessage" @retry="load" />
     <EmptyState v-else-if="!reviews.length" icon="chat" title="Henüz yorum yazmadın." text="Satın aldığın ürünlerin sayfasından değerlendirme yazabilirsin." />

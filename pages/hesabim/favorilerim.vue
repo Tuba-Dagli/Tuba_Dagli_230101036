@@ -5,13 +5,7 @@ useSeoMeta({ title: 'Favorilerim', robots: 'noindex' })
 
 <template>
   <section>
-    <AppHeading :level="1" variant="page" class="title">Favorilerim</AppHeading>
+    <h1 class="account-title">Favorilerim</h1>
     <FavoritesList />
   </section>
 </template>
-
-<style scoped>
-.title {
-  margin-bottom: 20px;
-}
-</style>

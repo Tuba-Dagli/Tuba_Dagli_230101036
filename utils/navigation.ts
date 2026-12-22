@@ -344,10 +344,13 @@ export const ANNOUNCEMENTS: string[] = [
   'Vade farksız 6 taksit!'
 ]
 
+// Hesap menüsü: orijinal sitedeki sıra (Çıkış Yap ve Masterpass AccountSidebar'da eklenir)
 export const ACCOUNT_LINKS: NavLink[] = [
-  { label: 'Profilim', to: '/hesabim' },
-  { label: 'Siparişlerim', to: '/hesabim/siparislerim' },
+  { label: 'Kullanıcı Bilgisi', to: '/hesabim' },
   { label: 'Adreslerim', to: '/hesabim/adreslerim' },
-  { label: 'Favorilerim', to: '/hesabim/favorilerim' },
-  { label: 'Yorumlarım', to: '/hesabim/yorumlarim' }
+  { label: 'Siparişler', to: '/hesabim/siparislerim' },
+  { label: 'İadeler', to: '/hesabim/iadeler' },
+  { label: 'Parola Değiştir', to: '/hesabim/parola-degistir' },
+  { label: 'Üyelik İptali', to: '/hesabim/uyelik-iptali' },
+  { label: 'Favorilerim', to: '/hesabim/favorilerim' }
 ]

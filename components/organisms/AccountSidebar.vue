@@ -1,6 +1,5 @@
 <script setup lang="ts">
-// Organism: hesap sayfaları menüsü
-const auth = useAuthStore()
+// Organism: hesap sayfaları menüsü (orijinal düzen: alt çizgili satırlar, seçili satır siyah)
 const { logout, loading } = useAuth()
 const route = useRoute()
 const links = ACCOUNT_LINKS
@@ -10,26 +9,31 @@ const isActive = (to: string): boolean => (to === '/hesabim' ? route.path === '/
 
 <template>
   <nav class="account-nav" aria-label="Hesap menüsü">
-    <p class="account-nav__hello">Merhaba, <strong>{{ auth.firstName || 'müşterimiz' }}</strong></p>
     <ul>
       <li v-for="link in links" :key="link.to">
         <NuxtLink :to="link.to" class="account-nav__link" :class="{ 'is-active': isActive(link.to) }">{{ link.label }}</NuxtLink>
       </li>
       <li>
-        <button type="button" class="account-nav__link account-nav__logout" :disabled="loading" @click="logout()">
-          <AppIcon name="logout" :size="18" /> Çıkış Yap
-        </button>
+        <button type="button" class="account-nav__link" :disabled="loading" @click="logout()">Çıkış Yap</button>
+      </li>
+      <li>
+        <NuxtLink to="/hesabim/masterpass" class="account-nav__link account-nav__masterpass" :class="{ 'is-active': isActive('/hesabim/masterpass') }">
+          Masterpass Hesabım
+          <span class="account-nav__brand" aria-hidden="true">
+            <svg viewBox="0 0 28 17" width="28" height="17">
+              <circle cx="8.5" cy="8.5" r="8.5" fill="#eb001b" />
+              <circle cx="19.5" cy="8.5" r="8.5" fill="#f79e1b" />
+              <path d="M14 2a8.5 8.5 0 0 1 0 13 8.5 8.5 0 0 1 0-13z" fill="#ff5f00" />
+            </svg>
+            <span>masterpass<small>by mastercard</small></span>
+          </span>
+        </NuxtLink>
       </li>
     </ul>
   </nav>
 </template>
 
 <style scoped>
-.account-nav__hello {
-  margin-bottom: 16px;
-  font-size: 16px;
-}
-
 ul {
   margin: 0;
   padding: 0;
@@ -40,24 +44,53 @@ ul {
 .account-nav__link {
   display: flex;
   align-items: center;
-  gap: 8px;
   width: 100%;
-  padding: 14px 0;
-  color: var(--c-text);
-  background: none;
+  min-height: 50px;
+  padding: 0 15px;
+  color: #000;
+  background: #fff;
   border: 0;
   border-bottom: 1px solid var(--c-line);
   font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
   text-align: left;
   text-decoration: none;
-}
-
-.account-nav__link.is-active {
-  font-weight: 700;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .account-nav__link:hover {
-  text-decoration: underline;
+  background: #e5e5e5;
+}
+
+.account-nav__link.is-active {
+  color: #fff;
+  background: #000;
+}
+
+.account-nav__masterpass {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  min-height: 70px;
+  font-weight: 400;
+}
+
+.account-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 9px;
+}
+
+.account-nav__brand small {
+  display: block;
+  font-size: 6px;
+  line-height: 7px;
 }
 
 @media (max-width: 1023px) {
@@ -70,14 +103,14 @@ ul {
   }
 
   .account-nav__link {
-    padding: 8px 14px;
-    white-space: nowrap;
+    min-height: 40px;
+    padding: 0 14px;
     border: 0.8px solid var(--c-line);
+    white-space: nowrap;
   }
 
-  .account-nav__link.is-active {
-    color: #fff;
-    background: var(--c-dark);
+  .account-nav__brand {
+    display: none;
   }
 }
 </style>

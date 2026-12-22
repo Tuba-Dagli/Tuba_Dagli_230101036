@@ -50,9 +50,7 @@ onMounted(() => {
   <div class="favorites">
     <ProductGrid v-if="loading" :products="[]" loading :skeletons="4" :columns="4" />
     <ErrorState v-else-if="errorMessage" :message="errorMessage" @retry="load([...favorites.ids])" />
-    <EmptyState v-else-if="!products.length" icon="heart" title="Favori listen boş." text="Beğendiğin ürünlerdeki kalp simgesine dokunarak buraya ekleyebilirsin.">
-      <AppButton to="/koleksiyon/cok-satanlar">Çok satanlara göz at</AppButton>
-    </EmptyState>
+    <p v-else-if="!products.length" class="favorites__empty">Favori listenizde ürün bulunmamaktadır.</p>
     <template v-else>
       <p class="favorites__count">{{ products.length }} ürün</p>
       <ProductGrid :products="products" :columns="4" />
@@ -61,6 +59,12 @@ onMounted(() => {
 </template>
 
 <style scoped>
+.favorites__empty {
+  color: #6b6b6b;
+  font-size: 14px;
+  line-height: 20px;
+}
+
 .favorites__count {
   margin-bottom: 16px;
   color: var(--c-muted-2);
