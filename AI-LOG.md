@@ -317,6 +317,12 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bulunan hatalar:** Menüde üzerine gelinen satır siyah oluyordu, orijinaldeki gibi açık gri yapıldı. Kayıt formu, ekran görüntüsü %125 ölçekli olduğu için fazla büyük çizilmişti; ölçüler düzeltildi.
 - **Kontrol:** Vitest 51/51 (3 yeni test), `npm run typecheck` ve `nuxt build` geçti. Derlenmiş site demo modunda denendi: adres ekleme, parola değiştirme (yanlış ve doğru parola), üyelik iptali; masaüstü ve telefon genişliği. Parola değiştirme ve üyelik iptali gerçek Firebase hesabında denenmedi.
 
+### 36. Adreslerim ilk ekranı
+
+- **Amaç:** Adreslerim açılınca doğrudan formun değil, orijinaldeki gibi önce listenin gelmesi.
+- **Çıktı:** Başlığın sağında "Yeni ekle" düğmesi, adres yoksa siyah "Adres bulunmamaktadır" kutusu. Form `?ekle=1` adresiyle açılır; geri tuşu, "İptal et" ve menü bağlantısı listeye döner. Hesap menüsü footer'a kadar iner.
+- **Kontrol:** Testler, tip kontrolü ve derleme geçti; derlenmiş site demo modunda masaüstü ve telefon genişliğinde denendi.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -349,6 +355,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "şu an ödev de eksik var mı sana gereksinimleri bir daha attım telif kısmı dışında her şeyi kontrol et" | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
 | Nuxt sürümü | "orijinalde arama kısmı bu böyle yap birebir aynı" | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
 | Nuxt sürümü | "orijinal kısım böyle yap adreslerim adres ekle kısmı bunlar orijinal halleri birebir aynısını yap" | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
+| Nuxt sürümü | "adreslerim ilk tıklandığında böyle yeni adres ekleye tıklayınca seninki yaptığın sayfa açılacak" | Adreslerim önce listeyi gösteriyor, form "Yeni ekle" ile açılıyor (kayıt 36) |
 
 ## Öğrencinin kendi kayıtları
 

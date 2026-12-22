@@ -192,7 +192,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 - **Kimlik:** `/giris`, `/kayit` (orijinaldeki "Hesap Oluştur" formu: İsim, Soyad, Gün/Ay/Yıl doğum tarihi, E-Posta, +90 telefon, göz düğmeli parola alanları, e-posta/SMS izinleri ve sözleşme onayı), `/sifremi-unuttum`
 - **Hesap** (iç içe rota `/hesabim`, menü sırası orijinaldeki gibi):
   - `/hesabim` Kullanıcı Bilgisi
-  - `/hesabim/adreslerim`: kayıtlı adresler ve sayfa içindeki "Yeni adres ekleyin" formu; düzenleme adres penceresinde
+  - `/hesabim/adreslerim`: kayıtlı adresler; "Yeni ekle" sayfa içindeki formu açar (`?ekle=1`); düzenleme adres penceresinde
   - `/hesabim/siparislerim` (Güncel / Geçmiş), `/hesabim/siparislerim/[id]`
   - `/hesabim/iadeler`: yalnızca boş durum; projede iade talebi oluşturulmaz
   - `/hesabim/parola-degistir`: mevcut parola doğrulanır, sonra yenisi kaydedilir
