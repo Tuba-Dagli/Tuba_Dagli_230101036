@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { discountPercent, formatPhone, formatPrice, slugify, titleCase, toAbsoluteUrl } from '../utils/format'
+import { addressRegion, discountPercent, formatPhone, formatPrice, slugify, titleCase, toAbsoluteUrl } from '../utils/format'
 
 describe('biçimlendirme yardımcıları', () => {
   it('fiyatı Türkçe biçimde yazar', () => {
@@ -30,5 +30,10 @@ describe('biçimlendirme yardımcıları', () => {
   it('telefonu orijinal sitedeki 000-000-00-00 maskesine çevirir', () => {
     expect(formatPhone('05321234567')).toBe('532-123-45-67')
     expect(formatPhone('532 12')).toBe('532-12')
+  })
+
+  it('adres bölgesinde boş mahalle ve ilçeyi atlar', () => {
+    expect(addressRegion({ neighborhood: 'Moda', district: 'Kadıköy', city: 'İstanbul' })).toBe('Moda, Kadıköy / İstanbul')
+    expect(addressRegion({ neighborhood: '', district: '', city: 'Bursa' })).toBe('Bursa')
   })
 })

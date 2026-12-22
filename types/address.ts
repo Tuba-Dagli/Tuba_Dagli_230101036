@@ -1,3 +1,5 @@
+import type { InvoiceInfo } from './order'
+
 export interface Address {
   id: string
   uid: string
@@ -11,6 +13,8 @@ export interface Address {
   line: string
   postalCode: string
   isDefault: boolean
+  /** Adres formundaki TC Kimlik (maskeli) / Kurumsal Fatura bilgisi */
+  invoice?: InvoiceInfo
 }
 
 export type AddressInput = Omit<Address, 'id' | 'uid'>

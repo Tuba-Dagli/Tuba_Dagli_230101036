@@ -47,7 +47,7 @@ const toInput = (address: Address): AddressInput => {
 }
 
 function proceed(input: AddressInput): void {
-  checkout.setAddresses(auth.user?.email ?? '', input, null)
+  checkout.setAddresses(auth.user?.email ?? '', input, null, input.invoice)
   void navigateTo('/odeme/kargo')
 }
 
@@ -119,7 +119,7 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
         </div>
 
         <div v-else class="step__form">
-          <AddressForm id-prefix="checkout-address" submit-label="Kargo Seçimine Geç" :loading="saving" :show-default="false" @submit="submitNew" />
+          <AddressForm id-prefix="checkout-address" submit-label="Kargo Seçimine Geç" :loading="saving" @submit="submitNew" />
           <AppCheckbox v-model="saveToAccount" class="step__save">Bu adresi adreslerime kaydet</AppCheckbox>
         </div>
       </template>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: adres ekleme/düzenleme modalı (Firestore "addresses" koleksiyonuna yazar)
+// Organism: adres ekleme/düzenleme penceresi (Firestore "addresses" koleksiyonuna yazar)
 import type { AddressInput } from '~/types'
 
 const ui = useUiStore()
@@ -42,7 +42,7 @@ async function save(input: AddressInput): Promise<void> {
 <template>
   <BaseModal :open="open" :title="editing ? 'Adresi Düzenle' : 'Yeni Adres Ekle'" width="640px" @close="ui.closeModal()">
     <p v-if="errorMessage" class="address-modal__error" role="alert">{{ errorMessage }}</p>
-    <AddressForm id-prefix="address-modal" :initial="initial" :loading="saving" show-cancel @submit="save" @cancel="ui.closeModal()" />
+    <AddressForm id-prefix="address-modal" :initial="initial" :loading="saving" show-default show-cancel @submit="save" @cancel="ui.closeModal()" />
   </BaseModal>
 </template>
 

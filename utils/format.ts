@@ -69,3 +69,9 @@ export function formatPhone(input: string): string {
   const digits = input.replace(/\D/g, '').replace(/^0/, '').slice(0, 10)
   return [digits.slice(0, 3), digits.slice(3, 6), digits.slice(6, 8), digits.slice(8, 10)].filter(Boolean).join('-')
 }
+
+/** Adresin mahalle/ilçe/il satırı; boş kısımlar atlanır: "Moda, Kadıköy / İstanbul" ya da "İstanbul" */
+export function addressRegion(address: { neighborhood: string; district: string; city: string }): string {
+  const local = [address.neighborhood, address.district].filter(Boolean).join(', ')
+  return local ? `${local} / ${address.city}` : address.city
+}

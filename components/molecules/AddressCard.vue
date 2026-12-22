@@ -2,12 +2,15 @@
 // Molecule: adres kartı (seçilebilir, düzenlenebilir)
 import type { Address } from '~/types'
 
-withDefaults(defineProps<{ address: Address; selectable?: boolean; selected?: boolean; editable?: boolean }>(), {
+const props = withDefaults(defineProps<{ address: Address; selectable?: boolean; selected?: boolean; editable?: boolean }>(), {
   selectable: false,
   selected: false,
   editable: true
 })
 defineEmits<{ select: []; edit: []; remove: [] }>()
+
+const region = computed(() => addressRegion(props.address))
+const phone = computed(() => formatPhone(props.address.phone))
 </script>
 
 <template>
@@ -18,8 +21,8 @@ defineEmits<{ select: []; edit: []; remove: [] }>()
     </header>
     <p>{{ address.firstName }} {{ address.lastName }}</p>
     <p>{{ address.line }}</p>
-    <p>{{ address.neighborhood }}, {{ address.district }} / {{ address.city }} {{ address.postalCode }}</p>
-    <p>{{ address.phone }}</p>
+    <p>{{ region }} {{ address.postalCode }}</p>
+    <p>{{ phone }}</p>
     <footer v-if="editable" class="address__actions">
       <button type="button" @click.stop="$emit('edit')"><AppIcon name="edit" :size="16" /> Düzenle</button>
       <button type="button" @click.stop="$emit('remove')"><AppIcon name="trash" :size="16" /> Sil</button>

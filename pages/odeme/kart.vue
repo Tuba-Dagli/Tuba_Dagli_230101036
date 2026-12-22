@@ -56,7 +56,7 @@ async function placeOrder(card: CardInput): Promise<void> {
       discount: cart.totals.discount,
       shippingFee: fee.value,
       total: total.value,
-      ...(guest && checkout.state.invoice ? { invoice: { ...checkout.state.invoice } } : {})
+      ...(checkout.state.invoice ? { invoice: { ...checkout.state.invoice } } : {})
     }
     const order = guest ? await data.createGuestOrder(input) : await data.createOrder(input)
     if (guest) checkout.completeGuestOrder(order)

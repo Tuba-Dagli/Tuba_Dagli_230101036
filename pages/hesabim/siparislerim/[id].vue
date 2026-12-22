@@ -29,6 +29,7 @@ const meta = computed(() =>
   order.value
     ? {
         date: formatDate(order.value.createdAt),
+        region: addressRegion(order.value.shippingAddress),
         status: ORDER_STATUS_LABELS[order.value.status] ?? order.value.status,
         installments: order.value.payment.installments === 1 ? 'Tek çekim' : `${order.value.payment.installments} taksit`
       }
@@ -39,7 +40,7 @@ useSeoMeta({ title: () => `Sipariş ${id}`, robots: 'noindex' })
 
 <template>
   <section>
-    <NuxtLink to="/hesabim/siparislerim" class="order__back"><AppIcon name="chevron-left" :size="16" /> Siparişlerim</NuxtLink>
+    <NuxtLink to="/hesabim/siparislerim" class="order__back"><AppIcon name="chevron-left" :size="16" /> Siparişler</NuxtLink>
     <div v-if="loading" class="state-center"><AppSpinner /></div>
     <ErrorState v-else-if="errorMessage" :message="errorMessage" @retry="load" />
     <EmptyState v-else-if="!order || !meta" icon="package" :title="`${id} numaralı sipariş bulunamadı.`">
@@ -62,7 +63,7 @@ useSeoMeta({ title: () => `Sipariş ${id}`, robots: 'noindex' })
             <p>
               {{ order.shippingAddress.firstName }} {{ order.shippingAddress.lastName }}<br />
               {{ order.shippingAddress.line }}<br />
-              {{ order.shippingAddress.neighborhood }}, {{ order.shippingAddress.district }} / {{ order.shippingAddress.city }}<br />
+              {{ meta.region }}<br />
               {{ order.shippingAddress.phone }}
             </p>
           </div>
