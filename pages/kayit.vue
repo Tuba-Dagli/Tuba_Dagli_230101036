@@ -113,7 +113,7 @@ useSeoMeta({ title: 'Hesap Oluştur', description: 'Ücretsiz üye ol, siparişl
 
 <style scoped>
 .register-page {
-  width: min(525px, 100%);
+  width: min(420px, 100%);
   padding: 24px 0 56px;
   background: #fff;
 }
@@ -127,12 +127,12 @@ useSeoMeta({ title: 'Hesap Oluştur', description: 'Ücretsiz üye ol, siparişl
 
 .register-page__title {
   margin-bottom: 36px;
-  font-size: 28px;
+  font-size: 22px;
 }
 
 .register-page__subtitle {
   margin-bottom: 20px;
-  font-size: 24px;
+  font-size: 20px;
 }
 
 .register :deep(.field__label) {
@@ -145,24 +145,15 @@ useSeoMeta({ title: 'Hesap Oluştur', description: 'Ücretsiz üye ol, siparişl
 }
 
 .register :deep(.input) {
-  height: 55px;
   border-radius: 4px;
-}
-
-.register :deep(select) {
-  height: 55px;
-}
-
-.register :deep(.phone__prefix) {
-  height: 55px;
 }
 
 .register__consents {
   display: grid;
   gap: 24px;
   margin: 24px 0 48px;
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 15px;
+  line-height: 20px;
 }
 
 .register a {
