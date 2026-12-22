@@ -2,11 +2,11 @@
 
 **Ders:** Web Programlama — Dönem Projesi · **Hedef site:** vans.com.tr · **Teknolojiler:** Nuxt 3, Vue 3, TypeScript, Pinia, Express, Firebase
 
-Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 48 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
+Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 51 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
 ## 1. Karşılaştığım zorluklar
 
-**Kapsam.** Zorunlu sayfa listesine sitenin kendi sayfalarını da ekleyince 54 sayfa dosyası oldu. Mini sepet, filtre paneli, adres penceresi, giriş penceresi, hızlı önizleme ve bildirimleri ayrı ayrı yapmam gerekti. Hepsini masaüstü, tablet ve telefon genişliğinde tek tek denedim.
+**Kapsam.** Zorunlu sayfa listesine sitenin kendi sayfalarını da ekleyince 58 sayfa dosyası oldu. Mini sepet, filtre paneli, adres penceresi, giriş penceresi, hızlı önizleme ve bildirimleri ayrı ayrı yapmam gerekti. Hepsini masaüstü, tablet ve telefon genişliğinde tek tek denedim.
 
 **Orijinal siteye benzetmek.** İlk sürümde görseller ve sayfa düzeni orijinale benzemiyordu. Hocamız sitenin görsellerini kullanmamıza izin verince ürünleri, görselleri, videoları ve metinleri orijinal siteye göre veri dosyalarında topladım. Bunları elle kopyalamak yerine JSON dosyalarına çeviren bir betik kullandım; 527 ürün, 106 liste sayfası, spor sayfaları, hediye rehberi ve bilgi tabanı tek komutla aktarıldı. Sonra her sayfayı orijinaliyle yan yana açıp duyuru şeridi, menü, footer, kargo kuralları, ürün sayfasındaki bölümler ve sepetteki "Misafir olarak ödeme" seçeneği gibi farkları düzelttim.
 

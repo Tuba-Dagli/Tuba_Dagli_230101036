@@ -107,7 +107,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 6 dosyada 48 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 7 dosyada 51 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, hesap işlemleri (parola değiştirme, üyelik iptali), URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ### API uç noktaları
 
@@ -172,7 +172,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 | Hesap | `account` layout'u (sol menü + içerik) | `/hesabim/**` |
 | Sepet ve ödeme | `checkout` layout'u (yalnızca logolu sade başlık + adım göstergesi + site footer'ı) | `/sepet`, `/odeme/**`, `/siparis-onay/**` |
 
-## Sayfalar (54 dosya)
+## Sayfalar (58 dosya)
 
 - **Alışveriş:**
   - `/` ana sayfa
@@ -190,12 +190,16 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
   - `/odeme` (iç içe rota): `/odeme/adres` → `/odeme/kargo` → `/odeme/kart`
   - `/siparis-onay/[id]`
 - **Kimlik:** `/giris`, `/kayit` (orijinaldeki "Hesap Oluştur" formu: İsim, Soyad, Gün/Ay/Yıl doğum tarihi, E-Posta, +90 telefon, göz düğmeli parola alanları, e-posta/SMS izinleri ve sözleşme onayı), `/sifremi-unuttum`
-- **Hesap** (iç içe rota `/hesabim`):
-  - profil
-  - `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`
-  - `/hesabim/adreslerim`
+- **Hesap** (iç içe rota `/hesabim`, menü sırası orijinaldeki gibi):
+  - `/hesabim` Kullanıcı Bilgisi
+  - `/hesabim/adreslerim`: kayıtlı adresler ve sayfa içindeki "Yeni adres ekleyin" formu; düzenleme adres penceresinde
+  - `/hesabim/siparislerim` (Güncel / Geçmiş), `/hesabim/siparislerim/[id]`
+  - `/hesabim/iadeler`: yalnızca boş durum; projede iade talebi oluşturulmaz
+  - `/hesabim/parola-degistir`: mevcut parola doğrulanır, sonra yenisi kaydedilir
+  - `/hesabim/uyelik-iptali`: parola doğrulanır; profil, sepet, favoriler, adresler, yorumlar ve hesap silinir (siparişler güvenlik kuralı gereği kalır)
   - `/hesabim/favorilerim`
-  - `/hesabim/yorumlarim`
+  - `/hesabim/masterpass`: yalnızca bilgi satırı; gerçek Masterpass bağlantısı yoktur
+  - `/hesabim/yorumlarim`: orijinal menüde olmadığı için Siparişler sayfasındaki "Ürün yorumlarım" bağlantısından açılır
   - ayrıca `/favoriler`
 - **Statik:**
   - Bilgi tabanı (sol menülü yardım alanı): `/bilgi/[slug]`, `/sss`, `/iletisim`, `/teslimat-ve-kargo`, `/iade-ve-degisim`, `/kampanya-kosullari`, `/beden-tablosu`, `/islem-rehberi`
@@ -215,7 +219,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 
 | Gereksinim | Asgari | Projede |
 |---|---|---|
-| Sayfa | 15 | 54 sayfa dosyası |
+| Sayfa | 15 | 58 sayfa dosyası |
 | Layout | 4 | `default`, `account`, `auth`, `checkout` |
 | Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 30 / 52 |
 | Composable | 6 | 12 (`composables/`) |
@@ -293,7 +297,7 @@ Atomic Design kuralları:
 
 ## Teslim kontrol listesi
 
-- [x] En az 15 sayfa (54); 4 layout; 19 atom, 33 molekül, 52 organizma
+- [x] En az 15 sayfa (58); 4 layout; 19 atom, 33 molekül, 52 organizma
 - [x] 6 Pinia store, 12 composable, 5 middleware, 12 dinamik ve 2 iç içe rota
 - [x] routeRules ile SSR (13), SSG (36), CSR (10)
 - [x] Express API'de 23 uç; filtre, sıralama ve sayfalama

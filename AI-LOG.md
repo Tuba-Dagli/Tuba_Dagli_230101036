@@ -306,6 +306,17 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bulunan hatalar:** "knu-skool" araması 0 sonuç veriyordu (ürün adları boşluklu); API artık tire ile boşluğu aynı sayıyor. İlk denemede panel ve arama kutusu aynı `.search` sınıfını kullandığı için simge ile yazı alt alta düştü; panelin sınıfı `.search-panel` yapıldı.
 - **Kontrol:** Vitest 48/48 (1 yeni test), `npm run typecheck` geçti. Tarayıcıda masaüstü ve telefon genişliğinde bakıldı; 10 bağlantının hepsi 200 döndü, konsol temiz.
 
+### 35. Hesabım bölümü orijinal düzene
+
+- **Amaç:** Öğrencinin gönderdiği 8 ekran görüntüsüne göre hesap sayfalarını ve adres ekleme formunu orijinale eşitlemek.
+- **Çıktı:**
+  - Sol menü orijinal sırada ve siyah seçili satırla yeniden yazıldı; Kullanıcı Bilgisi, Adreslerim, Siparişler ve Favorilerim düzenlendi.
+  - Yeni sayfalar: İadeler, Parola Değiştir, Üyelik İptali, Masterpass Hesabım (İadeler ve Masterpass yalnızca bilgi gösterir).
+  - `AddressForm` orijinal alanlarla yazıldı: E-Posta (kilitli), Türkiye, Şehir, Adres, +90 telefon, TC Kimlik, Kurumsal Fatura. TC kimlik numarası yalnızca maskeli saklanır. Aynı form adres penceresinde ve üye ödemesinde de kullanılıyor.
+  - Servis sözleşmesine `changePassword` ve `deleteAccount` eklendi; ikisi de önce mevcut parolayı doğrular.
+- **Bulunan hatalar:** Menüde üzerine gelinen satır siyah oluyordu, orijinaldeki gibi açık gri yapıldı. Kayıt formu, ekran görüntüsü %125 ölçekli olduğu için fazla büyük çizilmişti; ölçüler düzeltildi.
+- **Kontrol:** Vitest 51/51 (3 yeni test), `npm run typecheck` ve `nuxt build` geçti. Derlenmiş site demo modunda denendi: adres ekleme, parola değiştirme (yanlış ve doğru parola), üyelik iptali; masaüstü ve telefon genişliği. Parola değiştirme ve üyelik iptali gerçek Firebase hesabında denenmedi.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -337,6 +348,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "bu kayıt olma ekranı bunu ayarla" | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
 | Nuxt sürümü | "şu an ödev de eksik var mı sana gereksinimleri bir daha attım telif kısmı dışında her şeyi kontrol et" | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
 | Nuxt sürümü | "orijinalde arama kısmı bu böyle yap birebir aynı" | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
+| Nuxt sürümü | "orijinal kısım böyle yap adreslerim adres ekle kısmı bunlar orijinal halleri birebir aynısını yap" | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
 
 ## Öğrencinin kendi kayıtları
 
