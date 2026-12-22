@@ -216,6 +216,28 @@ export const MENU_FOOTER_LINKS: NavLink[] = [
   { label: 'Yardım', to: '/sss' }
 ]
 
+// Arama paneli (kutu boşken): Trend Olanlar etiketleri, üç model kartı ve yardım bağlantıları
+export const SEARCH_TRENDS: NavLink[] = [
+  { label: 'slip-on', to: '/koleksiyon/slip-on' },
+  { label: 'knu-skool', to: '/koleksiyon/knu-skool' },
+  { label: 'ayakkabılar', to: '/koleksiyon/ayakkabilar' },
+  { label: 'sk8-hi', to: '/koleksiyon/sk8-hi' },
+  { label: 'vans premium', to: '/koleksiyon/vans-premium' }
+]
+
+export const SEARCH_CARDS: Array<NavLink & { image: string }> = [
+  { label: 'Knu Skool', to: '/koleksiyon/knu-skool', image: '/images/arama/search-first-banner.png' },
+  { label: 'Authentic', to: '/koleksiyon/authentic', image: '/images/arama/search-second-banner.png' },
+  { label: 'Classic Slip-On', to: '/koleksiyon/slip-on', image: '/images/arama/search-third-banner.png' }
+]
+
+export const SEARCH_HELP_LINKS: NavLink[] = [
+  { label: 'Sipariş Takibi', to: '/siparis-takibi' },
+  { label: 'Sık Sorulan Sorular', to: '/sss' },
+  { label: 'Hediye Kartları', to: '/bilgi/hediye-cekleri' },
+  { label: 'Mağazalar', to: '/magazalar' }
+]
+
 // Footer: hedef sitedeki beş başlık (Alışveriş, Spor, Markamız, Sipariş, Destek) ve aynı bağlantı mantığı
 export const FOOTER_GROUPS: NavGroup[] = [
   {

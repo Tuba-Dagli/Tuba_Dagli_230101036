@@ -1,9 +1,10 @@
 <script setup lang="ts">
-// Molecule: arama kutusu (simge + giriş + temizle)
-withDefaults(defineProps<{ placeholder?: string; loading?: boolean; inputId?: string }>(), {
+// Molecule: arama kutusu (simge + giriş + temizle); "line" alt çizgili (arama sayfası), "box" gri kutu (arama paneli)
+withDefaults(defineProps<{ placeholder?: string; loading?: boolean; inputId?: string; variant?: 'line' | 'box' }>(), {
   placeholder: 'Ürün, kategori veya seri ara',
   loading: false,
-  inputId: 'site-search'
+  inputId: 'site-search',
+  variant: 'line'
 })
 
 const query = defineModel<string>({ default: '' })
@@ -20,7 +21,7 @@ defineExpose({ focus: () => input.value?.focus() })
 </script>
 
 <template>
-  <form class="search" role="search" @submit.prevent="emit('submit', query.trim())">
+  <form class="search" :class="`search--${variant}`" role="search" @submit.prevent="emit('submit', query.trim())">
     <AppIcon name="search" :size="22" />
     <label class="visually-hidden" :for="inputId">Ara</label>
     <input :id="inputId" ref="input" v-model="query" type="search" :placeholder="placeholder" autocomplete="off" enterkeyhint="search" />
@@ -37,7 +38,16 @@ defineExpose({ focus: () => input.value?.focus() })
   align-items: center;
   gap: 12px;
   height: 48px;
+}
+
+.search--line {
   border-bottom: 1px solid var(--c-dark);
+}
+
+.search--box {
+  height: 56px;
+  padding: 0 16px;
+  background: var(--c-surface-2);
 }
 
 input {

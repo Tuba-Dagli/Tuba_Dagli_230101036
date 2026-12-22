@@ -1,7 +1,8 @@
 <script setup lang="ts">
 // Molecule: yan çekmece kabuğu (mini sepet, menü, arama, hızlı bakış, mobil filtre)
-const props = withDefaults(defineProps<{ open: boolean; title?: string; side?: 'left' | 'right'; width?: string }>(), {
+const props = withDefaults(defineProps<{ open: boolean; title?: string; label?: string; side?: 'left' | 'right'; width?: string }>(), {
   title: '',
+  label: '',
   side: 'right',
   width: '400px'
 })
@@ -26,7 +27,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
       :style="{ width: `min(${width}, 100vw)` }"
       role="dialog"
       aria-modal="true"
-      :aria-label="title || 'Panel'"
+      :aria-label="title || label || 'Panel'"
     >
       <header v-if="title || $slots.header" class="drawer__head">
         <slot name="header"><h2 class="drawer__title">{{ title }}</h2></slot>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-// Organism: arama paneli — yazdıkça öneriler (gecikmeli istek), popüler aramalar, arama sayfasına geçiş
+// Organism: arama paneli (orijinal düzen). Kutu boşken Trend Olanlar etiketleri, üç model kartı ve yardım
+// bağlantıları; yazdıkça öneriler (gecikmeli istek); Enter arama sayfasını açar.
 import type { ApiResponse, SearchSuggestion } from '~/types'
 
 const ui = useUiStore()
@@ -14,7 +15,7 @@ const loading = ref(false)
 const failed = ref(false)
 const searchBar = ref<{ focus: () => void } | null>(null)
 
-const POPULAR = ['Ledge Low', 'kareli', 'Ramp Hi', 'sırt çantası', 'bere', 'platform']
+const isEmpty = computed(() => query.value.trim().length < 2)
 
 let requestId = 0
 watch(debounced, async (value) => {
@@ -37,7 +38,10 @@ watch(debounced, async (value) => {
 })
 
 watch(open, async (value) => {
-  if (!value) return
+  if (!value) {
+    query.value = ''
+    return
+  }
   await nextTick()
   searchBar.value?.focus()
 })
@@ -55,25 +59,44 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
 </script>
 
 <template>
-  <BaseDrawer :open="open" title="Ara" width="480px" @close="ui.closeDrawer()">
-    <div class="search">
-      <SearchBar ref="searchBar" v-model="query" :loading="loading" @submit="submit" />
+  <BaseDrawer :open="open" label="Arama" width="760px" @close="ui.closeDrawer()">
+    <div class="search-panel">
+      <div class="search__top">
+        <SearchBar ref="searchBar" v-model="query" class="search__bar" variant="box" placeholder="Ara" :loading="loading" @submit="submit" />
+        <button type="button" class="search__close" aria-label="Aramayı kapat" @click="ui.closeDrawer()"><AppIcon name="close" :size="24" /></button>
+      </div>
 
-      <section v-if="query.trim().length < 2" class="search__block">
-        <h3 class="search__title">Popüler aramalar</h3>
+      <div v-if="isEmpty">
+        <h3 class="search__title">Trend Olanlar</h3>
         <ul class="search__chips">
-          <li v-for="term in POPULAR" :key="term">
-            <button type="button" class="search__chip" @click="submit(term)">{{ term }}</button>
+          <li v-for="trend in SEARCH_TRENDS" :key="trend.to">
+            <NuxtLink :to="trend.to" class="search__chip" @click="ui.closeDrawer()">{{ trend.label }}</NuxtLink>
           </li>
         </ul>
-      </section>
+
+        <ul class="search__cards">
+          <li v-for="card in SEARCH_CARDS" :key="card.to">
+            <NuxtLink :to="card.to" class="search__card" @click="ui.closeDrawer()">
+              <AppImage :src="card.image" alt="" ratio="2 / 3" />
+              <span class="search__card-label">{{ card.label }}</span>
+            </NuxtLink>
+          </li>
+        </ul>
+
+        <h3 class="search__title search__title--help">Sorularınız mı var? Biz Hallederiz.</h3>
+        <ul class="search__help">
+          <li v-for="link in SEARCH_HELP_LINKS" :key="link.to">
+            <NuxtLink :to="link.to" @click="ui.closeDrawer()">{{ link.label }}</NuxtLink>
+          </li>
+        </ul>
+      </div>
 
       <p v-else-if="failed" class="search__info">Öneriler yüklenemedi. Aramak için Enter'a basabilirsin.</p>
       <div v-else-if="loading && !suggestions.length" class="search__info"><AppSpinner :size="22" /></div>
       <p v-else-if="!suggestions.length" class="search__info">"{{ query }}" için öneri bulunamadı. Enter ile tüm sonuçları ara.</p>
 
       <template v-else>
-        <section v-if="links.length" class="search__block">
+        <section v-if="links.length">
           <h3 class="search__title">Kategoriler ve seriler</h3>
           <ul class="search__links">
             <li v-for="item in links" :key="item.to">
@@ -81,7 +104,7 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
             </li>
           </ul>
         </section>
-        <section v-if="products.length" class="search__block">
+        <section v-if="products.length">
           <h3 class="search__title">Ürünler</h3>
           <ul class="search__products">
             <li v-for="item in products" :key="item.to">
@@ -99,40 +122,123 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
 </template>
 
 <style scoped>
-.search {
+.search-panel {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  padding: 0 24px 24px;
+  gap: 16px;
+  padding: 0 16px 24px;
+}
+
+/* Kutu ve kapatma düğmesi kaydırırken üstte kalır */
+.search__top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  background: #fff;
+}
+
+.search__bar {
+  flex: 1;
+  min-width: 0;
+}
+
+.search__close {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: var(--c-text);
+  background: none;
+  border: 0;
 }
 
 .search__title {
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   color: var(--c-muted);
   font-size: 12px;
   font-weight: 600;
-  text-transform: uppercase;
+  line-height: 16px;
+}
+
+.search__title--help {
+  margin-top: 24px;
+}
+
+.search__chips,
+.search__cards,
+.search__help {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .search__chips {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
 }
 
 .search__chip {
-  padding: 8px 14px;
+  display: block;
+  padding: 0 16px;
+  color: var(--c-text);
   background: var(--c-surface-2);
-  border: 0;
-  border-radius: 20px;
-  font-size: 14px;
+  font-size: 12px;
+  line-height: 31px;
+  text-decoration: none;
 }
 
 .search__chip:hover {
   background: var(--c-line);
+}
+
+/* Üç model kartı: altta koyu geçiş üzerinde altı çizili beyaz ad */
+.search__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 24px;
+}
+
+.search__card {
+  position: relative;
+  display: block;
+  color: #fff;
+}
+
+.search__card::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(33, 33, 33, 0.95), rgba(33, 33, 33, 0.6) 15%, transparent 38%);
+  content: '';
+}
+
+.search__card-label {
+  position: absolute;
+  bottom: 32px;
+  left: 16px;
+  z-index: 1;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.search__help a {
+  color: var(--c-text);
+  font-size: 16px;
+  line-height: 20.5px;
+  text-decoration: none;
+}
+
+.search__help a:hover {
+  text-decoration: underline;
 }
 
 .search__info {
@@ -162,8 +268,8 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
 
 .search__products {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 8px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -176,5 +282,17 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
   color: var(--c-text);
   font-size: 14px;
   text-decoration: none;
+}
+
+@media (max-width: 575px) {
+  .search__products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search__card-label {
+    bottom: 16px;
+    left: 8px;
+    font-size: 13px;
+  }
 }
 </style>
