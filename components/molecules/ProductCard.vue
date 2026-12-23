@@ -6,11 +6,12 @@
 import type { Product } from '~/types'
 
 const props = withDefaults(
-  defineProps<{ product: Product; favorite?: boolean; showQuickView?: boolean; eager?: boolean; compact?: boolean }>(),
+  defineProps<{ product: Product; favorite?: boolean; showQuickView?: boolean; eager?: boolean; priority?: boolean; compact?: boolean }>(),
   {
     favorite: false,
     showQuickView: true,
     eager: false,
+    priority: false,
     compact: false
   }
 )
@@ -39,7 +40,7 @@ const features = computed(() => props.product.features.join(', '))
   <article class="card" :class="{ 'card--compact': compact }">
     <div class="card__media">
       <NuxtLink :to="to" class="card__image-link" :aria-label="product.name">
-        <AppImage :src="images[imageIndex] ?? ''" :alt="product.name" :eager="eager" />
+        <AppImage :src="images[imageIndex] ?? ''" :alt="product.name" :eager="eager" :priority="priority" />
       </NuxtLink>
 
       <button
@@ -85,7 +86,7 @@ const features = computed(() => props.product.features.join(', '))
 <style scoped>
 .card {
   min-width: 0;
-  color: #262424;
+  color: var(--c-text);
 }
 
 .card__media {
@@ -169,7 +170,7 @@ const features = computed(() => props.product.features.join(', '))
 
 .card__badge {
   margin: 0 0 4px;
-  color: #7f593b;
+  color: var(--c-badge);
   font-size: 12px;
   font-weight: 500;
   line-height: 15.36px;
@@ -194,14 +195,14 @@ const features = computed(() => props.product.features.join(', '))
 
 .card__features {
   margin: 0 0 4px;
-  color: #707070;
+  color: var(--c-muted);
   font-size: 12px;
   line-height: 15.36px;
 }
 
 .card__colors {
   margin: 0 0 8px;
-  color: #525252;
+  color: var(--c-muted-2);
   font-size: 12px;
   line-height: 15px;
 }
@@ -214,11 +215,11 @@ const features = computed(() => props.product.features.join(', '))
 
 .card__old-price {
   margin-right: 8px;
-  color: #525252;
+  color: var(--c-muted-2);
 }
 
 .card__sale-price {
-  color: #d51920;
+  color: var(--c-sale);
 }
 
 .card__name a:focus-visible,
@@ -242,7 +243,7 @@ const features = computed(() => props.product.features.join(', '))
 }
 
 .card--compact .card__price {
-  color: #333;
+  color: var(--c-text);
   font-size: clamp(0.9rem, 0.85vw, 1rem);
 }
 

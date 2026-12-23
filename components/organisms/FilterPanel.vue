@@ -134,7 +134,7 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
 
 .filters__item {
   padding: 6px 0;
-  color: #262424;
+  color: var(--c-text);
   background: none;
   border: 0;
   font-size: 14px;
@@ -168,22 +168,22 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
   gap: 10px;
   width: 100%;
   padding: 6px 8px;
-  color: #262424;
-  background: #f8f9fa;
+  color: var(--c-text);
+  background: var(--c-surface-2);
   border: 1px solid transparent;
   font-size: 14px;
   text-align: left;
 }
 
 .filters__color.is-selected {
-  border-color: #262424;
+  border-color: var(--c-text);
   font-weight: 600;
 }
 
 .filters__dot {
   width: 20px;
   height: 20px;
-  border: 1px solid #d6d6d6;
+  border: 1px solid var(--c-line);
   border-radius: 50%;
   flex-shrink: 0;
 }
@@ -200,20 +200,20 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
 .filters__sizes button {
   width: 100%;
   height: 40px;
-  color: #262424;
-  background: #fff;
-  border: 1px solid #b3b3b3;
+  color: var(--c-text);
+  background: var(--c-bg);
+  border: 1px solid var(--c-line-strong);
   border-radius: 2px;
   font-size: 12px;
 }
 
 .filters__sizes button:hover {
-  border-color: #262424;
+  border-color: var(--c-text);
 }
 
 .filters__sizes button.is-selected {
   color: #fff;
-  background: #262424;
-  border-color: #262424;
+  background: var(--c-dark);
+  border-color: var(--c-text);
 }
 </style>

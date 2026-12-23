@@ -81,12 +81,12 @@ const openNow = computed(() => {
 .shop-card__dot {
   width: 8px;
   height: 8px;
-  background: var(--c-success);
+  background: #2e7d32;
   border-radius: 50%;
 }
 
 .shop-card__dot.is-closed {
-  background: var(--c-sale);
+  background: var(--c-sale-bg);
 }
 
 .shop-card__actions {

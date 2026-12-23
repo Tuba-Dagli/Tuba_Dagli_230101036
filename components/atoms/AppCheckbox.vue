@@ -40,7 +40,7 @@ input {
   width: 18px;
   height: 18px;
   margin-top: 1px;
-  background: #fff;
+  background: var(--c-bg);
   border: 1px solid var(--c-muted);
 }
 

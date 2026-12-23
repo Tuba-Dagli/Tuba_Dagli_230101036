@@ -11,8 +11,8 @@ defineProps<{ title: string }>()
 .section-title {
   margin: 0;
   padding: clamp(17.6px, 1.6vw, 24px) clamp(12.8px, 1.6vw, 24px) clamp(9.6px, 1vw, 14.4px);
-  color: #222;
-  background: #fff;
+  color: var(--c-text);
+  background: var(--c-bg);
   font-family: var(--font-display);
   font-size: clamp(17.9px, 1.4vw, 22.4px);
   font-weight: 700;

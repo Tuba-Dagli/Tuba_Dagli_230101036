@@ -222,8 +222,8 @@ const accordions = computed(() => [
 .gift-card__title,
 .gift-acc__title { font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; }
 .gift {
-  background: #fff;
-  color: #262424;
+  background: var(--c-bg);
+  color: var(--c-text);
 }
 
 /* HERO: ekran yüksekliği − üst bar (64px); video yüklenene kadar koyu kırmızı zemin */
@@ -326,7 +326,7 @@ const accordions = computed(() => [
 .gift-meet__text { padding-left: 24px; }
 .gift-meet__title {
   margin: 0 0 24px;
-  color: #d51920;
+  color: var(--c-sale);
   font-size: 40px;
   font-weight: 500;
   line-height: 40px;
@@ -341,7 +341,7 @@ const accordions = computed(() => [
   font-weight: 500;
   line-height: 30.72px;
 }
-.gift-meet__list a { color: #262424; text-decoration: none; }
+.gift-meet__list a { color: var(--c-text); text-decoration: none; }
 .gift-meet__list a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .gift-meet__media { display: block; width: 100%; }
 .gift-meet__media img { display: block; width: 100%; height: auto; }
@@ -359,7 +359,7 @@ const accordions = computed(() => [
   grid-template-columns: 1fr 1fr;
   gap: 4px;
   margin-bottom: 4px;
-  background: #fff;
+  background: var(--c-bg);
   scroll-margin-top: 64px;
 }
 .gift-family--right .gift-family__media { order: 2; }
@@ -428,7 +428,7 @@ const accordions = computed(() => [
   box-sizing: border-box;
   margin: 0 auto;
   padding: 64px 24px 40px;
-  background: #fff;
+  background: var(--c-bg);
 }
 .gift-acc + .gift-acc { padding-top: 0; }
 .gift-acc__title {
@@ -437,9 +437,9 @@ const accordions = computed(() => [
   font-size: 32px;
   font-weight: 500;
   line-height: 32px;
-  color: #2a2a2a;
+  color: var(--c-text);
 }
-.gift-acc__item { border-bottom: 1px solid #d9d9d9; }
+.gift-acc__item { border-bottom: 1px solid var(--c-line); }
 .gift-acc__head { margin: 0; font-size: inherit; }
 .gift-acc__btn {
   width: 100%;
@@ -450,7 +450,7 @@ const accordions = computed(() => [
   padding: 16px 0;
   background: none;
   border: 0;
-  color: #262424;
+  color: var(--c-text);
   font: inherit;
   font-size: 16px;
   font-weight: 400;
@@ -482,7 +482,7 @@ const accordions = computed(() => [
   padding-bottom: 16px;
   font-size: 16px;
   line-height: 24px;
-  color: #262424;
+  color: var(--c-text);
 }
 .gift-acc__panel a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .gift-acc__panel a:hover { text-decoration: none; }

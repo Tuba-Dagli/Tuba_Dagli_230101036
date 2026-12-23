@@ -61,7 +61,7 @@ useSeoMeta({ title: 'Siparişler', robots: 'noindex' })
 
 .orders__tabs button {
   padding: 0;
-  color: #000;
+  color: var(--c-ink);
   background: none;
   border: 0;
   font-size: 15px;

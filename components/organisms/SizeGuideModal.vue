@@ -46,7 +46,7 @@ const CLOTHES = ADULT_CLOTHES.rows
 
 .size-guide__tabs button {
   padding: 8px 16px;
-  background: #fff;
+  background: var(--c-bg);
   border: 0.8px solid var(--c-line);
   font-size: 14px;
 }
@@ -54,7 +54,7 @@ const CLOTHES = ADULT_CLOTHES.rows
 .size-guide__tabs button.is-active {
   color: #fff;
   background: var(--c-dark);
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 
 .size-guide__table {

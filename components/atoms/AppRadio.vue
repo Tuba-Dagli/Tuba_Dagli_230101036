@@ -40,7 +40,7 @@ input {
 }
 
 .is-checked .radio__dot {
-  border: 5px solid var(--c-dark);
+  border: 5px solid var(--c-text);
 }
 
 input:focus-visible + .radio__dot {

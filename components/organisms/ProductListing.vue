@@ -209,7 +209,7 @@ const chips = computed<ActiveChip[]>(() => {
   gap: 24px;
   margin-top: 12px;
   padding: 12px 0;
-  background: #fff;
+  background: var(--c-bg);
   transition: top 0.3s ease;
   scroll-margin-top: calc(var(--header-h) + 8px);
 }
@@ -285,25 +285,25 @@ const chips = computed<ActiveChip[]>(() => {
 .listing__drawer-clear,
 .listing__drawer-apply {
   height: 48px;
-  border: 1px solid #262424;
+  border: 1px solid var(--c-text);
   font-size: 16px;
   font-weight: 600;
 }
 
 .listing__drawer-clear {
-  color: #262424;
-  background: #fff;
+  color: var(--c-text);
+  background: var(--c-bg);
 }
 
 .listing__drawer-clear:disabled {
-  color: #9a9a9a;
-  border-color: #d6d6d6;
+  color: var(--c-disabled-text);
+  border-color: var(--c-line);
   cursor: not-allowed;
 }
 
 .listing__drawer-apply {
   color: #fff;
-  background: #262424;
+  background: var(--c-dark);
 }
 
 @media (max-width: 575px) {

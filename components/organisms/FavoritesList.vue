@@ -60,7 +60,7 @@ onMounted(() => {
 
 <style scoped>
 .favorites__empty {
-  color: #6b6b6b;
+  color: var(--c-muted);
   font-size: 14px;
   line-height: 20px;
 }

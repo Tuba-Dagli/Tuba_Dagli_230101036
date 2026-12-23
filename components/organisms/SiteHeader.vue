@@ -43,6 +43,7 @@ watch(
 
 const solid = computed(() => !props.overlay || scrolled.value)
 const cartBadge = computed(() => (cart.count > 99 ? '99+' : String(cart.count)))
+const themeLabel = computed(() => (ui.theme === 'dark' ? 'Açık temaya geç' : 'Karanlık temaya geç'))
 const accountTo = computed(() => (auth.isLoggedIn ? '/hesabim' : '/giris'))
 const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstName})` : 'Giriş yap'))
 </script>
@@ -60,6 +61,9 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
           @click="ui.openDrawer('menu')"
         >
           <AppIcon name="menu" />
+        </button>
+        <button type="button" class="icon-btn header__theme" :aria-label="themeLabel" :title="themeLabel" @click="ui.toggleTheme()">
+          <AppIcon :name="ui.theme === 'dark' ? 'sun' : 'moon'" :size="22" />
         </button>
       </div>
 
@@ -93,7 +97,7 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
   top: 0;
   z-index: var(--z-header);
   color: var(--c-ink);
-  background: #fff;
+  background: var(--c-bg);
   transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -107,7 +111,7 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
 
 .header--overlay.header--solid {
   color: var(--c-ink);
-  background: #fff;
+  background: var(--c-bg);
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
 }
 
@@ -124,7 +128,9 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
 }
 
 .header__left {
+  display: flex;
   justify-self: start;
+  gap: 8px;
 }
 
 .header__right {
@@ -148,7 +154,7 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
 }
 
 .icon-btn:hover {
-  background: #f0f0f0;
+  background: var(--c-surface-2);
 }
 
 .header--overlay:not(.header--solid) .icon-btn:hover {
@@ -163,7 +169,7 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
   height: 16px;
   padding: 0 4px;
   color: #fff;
-  background: #000;
+  background: var(--c-black);
   border-radius: 9px;
   font-size: 11px;
   font-weight: 700;
@@ -194,6 +200,10 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
 
   .header__left {
     order: 2;
+  }
+
+  .header__theme {
+    order: -1;
   }
 
   .header__right .icon-btn--badge {

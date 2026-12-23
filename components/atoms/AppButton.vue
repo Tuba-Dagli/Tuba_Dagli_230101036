@@ -71,28 +71,28 @@ const classes = computed(() => [
 }
 
 .btn--primary {
-  color: #fff;
-  background: var(--c-dark);
-  border-color: var(--c-dark);
+  color: var(--c-btn-text);
+  background: var(--c-btn);
+  border-color: var(--c-btn);
 }
 
 .btn--primary:hover:not(:disabled) {
-  background: #000;
+  background: var(--c-btn-hover);
 }
 
 .btn--secondary {
-  color: var(--c-dark);
-  background: #fff;
-  border-color: var(--c-dark);
+  color: var(--c-text);
+  background: var(--c-bg);
+  border-color: var(--c-text);
 }
 
 .btn--secondary:hover:not(:disabled) {
-  color: #fff;
-  background: var(--c-dark);
+  color: var(--c-btn-text);
+  background: var(--c-btn);
 }
 
 .btn--outline {
-  color: var(--c-dark);
+  color: var(--c-text);
   background: transparent;
   border-color: var(--c-line);
 }

@@ -95,8 +95,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 <style scoped>
 .athletes {
   padding: clamp(28.8px, 3vw, 44.8px) 0 clamp(32px, 3.4vw, 51.2px);
-  color: #111;
-  background: #fff;
+  color: var(--c-ink);
+  background: var(--c-bg);
 }
 
 .athletes__bar {
@@ -127,21 +127,21 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
   width: 40px;
   height: 40px;
   padding: 0;
-  color: #111;
-  background: #fff;
-  border: 1px solid #111;
+  color: var(--c-ink);
+  background: var(--c-bg);
+  border: 1px solid var(--c-ink);
   border-radius: 50%;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
 .athletes__arrow:not(:disabled):hover {
-  color: #fff;
-  background: #111;
+  color: var(--c-bg);
+  background: var(--c-ink);
 }
 
 .athletes__arrow:disabled {
-  color: #b5b5b5;
-  border-color: #d5d5d5;
+  color: var(--c-disabled-text);
+  border-color: var(--c-line);
   cursor: default;
 }
 

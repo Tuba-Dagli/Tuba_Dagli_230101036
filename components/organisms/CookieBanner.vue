@@ -29,7 +29,7 @@ const ui = useUiStore()
   gap: 12px;
   width: min(420px, calc(100vw - 24px));
   padding: 20px;
-  background: #fff;
+  background: var(--c-bg);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
 }
 

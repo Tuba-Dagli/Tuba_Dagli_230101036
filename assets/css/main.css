@@ -1,22 +1,80 @@
 /* Genel stiller ve tasarım değişkenleri.
    Değerler hedef sitenin 1920px masaüstü ölçümlerinden alınmıştır (README > Tasarım ölçüleri). */
 
-:root {
+/* Renkler. Açık tema varsayılandır; .theme-light, karanlık temada da açık kalması gereken bölümler içindir
+   (kendi dokulu/renkli zemini olan Hakkımızda ve Sürdürülebilirlik sayfaları). */
+:root,
+.theme-light {
+  color-scheme: light;
+  --c-bg: #fff;
   --c-text: #262424;
   --c-ink: #111;
   --c-muted: #707070;
   --c-muted-2: #525252;
   --c-line: #d9d9d9;
+  --c-line-strong: #b3b3b3;
   --c-input: #ced4da;
   --c-surface: #f7f6f3;
   --c-surface-2: #f2f2f2;
+  --c-hover: #e5e5e5;
+  --c-disabled: #e9ecef;
+  --c-disabled-text: #b5b5b5;
+  --c-media: #f7f6f3;
+  --c-skeleton: #eeece8;
+  /* Üzerinde beyaz yazı bulunan koyu yüzeyler */
   --c-dark: #262424;
+  --c-black: #000;
+  --c-footer: #262424;
+  /* Ana düğme */
+  --c-btn: #262424;
+  --c-btn-hover: #000;
+  --c-btn-text: #fff;
   --c-sale: #d51920;
+  --c-sale-bg: #d51920;
   --c-badge: #7f593b;
   --c-success: #2e7d32;
+  --c-success-bg: #edf7ee;
+  --c-error-bg: #fdecec;
   --c-link: #1a5fb4;
-  --c-white: #fff;
+}
 
+/* Karanlık tema: <html data-theme="dark"> (stores/ui.ts > toggleTheme, ilk boyama nuxt.config.ts'teki betikle) */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --c-bg: #161515;
+  --c-text: #f1efec;
+  --c-ink: #f7f7f7;
+  --c-muted: #a8a5a2;
+  --c-muted-2: #c2bfbc;
+  --c-line: #3b3939;
+  --c-line-strong: #6f6c6c;
+  --c-input: #4d4a4a;
+  --c-surface: #1f1e1d;
+  --c-surface-2: #252423;
+  --c-hover: #2e2d2c;
+  --c-disabled: #2b2a2a;
+  --c-disabled-text: #7d7a78;
+  --c-media: #e9e7e3;
+  --c-skeleton: #2b2a29;
+  --c-dark: #3a3838;
+  --c-black: #3a3838;
+  --c-footer: #0e0d0d;
+  --c-btn: #f1efec;
+  --c-btn-hover: #fff;
+  --c-btn-text: #161515;
+  --c-sale: #ff7b7b;
+  --c-badge: #d3ab8b;
+  --c-success: #7cc486;
+  --c-success-bg: #1d2e20;
+  --c-error-bg: #3a1f20;
+  --c-link: #8ab4f8;
+}
+
+.theme-light {
+  color: var(--c-text);
+}
+
+:root {
   --font-body: Arial, Helvetica, sans-serif;
   --font-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
 
@@ -45,7 +103,7 @@ html {
 body {
   margin: 0;
   color: var(--c-text);
-  background: var(--c-white);
+  background: var(--c-bg);
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.4;

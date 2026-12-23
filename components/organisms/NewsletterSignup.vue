@@ -92,9 +92,9 @@ watch(consent, (value) => {
   flex-direction: column;
   align-items: center;
   padding: clamp(38.4px, 4.2vw, 62.4px) 16px clamp(32px, 2.8vw, 40px);
-  color: #222;
+  color: var(--c-text);
   text-align: center;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .nl__title {
@@ -140,26 +140,26 @@ watch(consent, (value) => {
   height: 44px;
   margin-top: 19.2px;
   padding: 0 12px;
-  color: #222;
-  background: #fff;
-  border: 1px solid #8f8f8f;
+  color: var(--c-text);
+  background: var(--c-bg);
+  border: 1px solid var(--c-line-strong);
   border-radius: 0;
   font: inherit;
   font-size: 13.4px;
 }
 
 .nl__input::placeholder {
-  color: #6b6b6b;
+  color: var(--c-muted);
 }
 
 .nl__input:focus {
-  border-color: #222;
+  border-color: var(--c-text);
   outline: none;
-  box-shadow: 0 0 0 1px #222;
+  box-shadow: 0 0 0 1px var(--c-text);
 }
 
 .nl__input.has-error {
-  border-color: #c4002f;
+  border-color: var(--c-sale);
 }
 
 .nl__consent {
@@ -176,11 +176,11 @@ watch(consent, (value) => {
   width: 16px;
   height: 16px;
   margin: 0;
-  accent-color: #222;
+  accent-color: var(--c-text);
 }
 
 .nl__consent.has-error .nl__checkbox {
-  outline: 2px solid #c4002f;
+  outline: 2px solid var(--c-sale);
   outline-offset: 1px;
 }
 
@@ -201,11 +201,11 @@ watch(consent, (value) => {
 }
 
 .nl__message.is-error {
-  color: #c4002f;
+  color: var(--c-sale);
 }
 
 .nl__message.is-success {
-  color: #4f7a5b;
+  color: var(--c-success);
   font-weight: 600;
 }
 
@@ -215,7 +215,7 @@ watch(consent, (value) => {
   margin-top: 22.4px;
   padding: 0 24px;
   color: #fff;
-  background: #2b2b2b;
+  background: var(--c-dark);
   border: 0;
   border-radius: 2px;
   font: inherit;
@@ -225,13 +225,13 @@ watch(consent, (value) => {
 }
 
 .nl__button:hover {
-  background: #000;
+  background: var(--c-black);
 }
 
 .nl__button:focus-visible,
 .nl__kvkk:focus-visible,
 .nl__checkbox:focus-visible {
-  outline: 2px solid #222;
+  outline: 2px solid var(--c-text);
   outline-offset: 3px;
 }
 </style>

@@ -127,6 +127,8 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'theme-color', content: '#262424' }
       ],
+      // Kayıtlı karanlık tema ilk boyamadan önce uygulanır; sayfa açılırken beyaz parlama olmaz
+      script: [{ innerHTML: "try{if((localStorage.getItem('vk-theme')||'').includes('dark'))document.documentElement.dataset.theme='dark'}catch(e){}" }],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
       ]

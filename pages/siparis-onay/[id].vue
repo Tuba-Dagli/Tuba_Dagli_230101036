@@ -108,7 +108,7 @@ useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
   width: 64px;
   height: 64px;
   color: #fff;
-  background: var(--c-success);
+  background: #2e7d32;
   border-radius: 50%;
 }
 

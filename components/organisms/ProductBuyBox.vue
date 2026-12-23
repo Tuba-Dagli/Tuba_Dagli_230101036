@@ -237,7 +237,7 @@ onBeforeUnmount(() => observer?.disconnect())
     justify-content: space-between;
     gap: 12px;
     padding: 10px 16px;
-    background: #fff;
+    background: var(--c-bg);
     box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
   }
 

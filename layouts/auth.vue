@@ -26,7 +26,7 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .auth-layout__head {
@@ -35,7 +35,7 @@
   align-items: center;
   height: var(--header-h);
   padding: 0 var(--page-pad);
-  background: #fff;
+  background: var(--c-bg);
   border-bottom: 1px solid var(--c-line);
 }
 

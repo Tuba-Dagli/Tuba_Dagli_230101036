@@ -43,8 +43,8 @@ const phone = computed(() => formatPhone(props.address.phone))
 }
 
 .address.is-selected {
-  border-color: var(--c-dark);
-  box-shadow: inset 0 0 0 1px var(--c-dark);
+  border-color: var(--c-text);
+  box-shadow: inset 0 0 0 1px var(--c-text);
 }
 
 .address__head {

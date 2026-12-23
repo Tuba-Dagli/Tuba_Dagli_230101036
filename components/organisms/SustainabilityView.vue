@@ -109,7 +109,7 @@ const onError = (src: string): void => {
 </script>
 
 <template>
-  <div class="eco">
+  <div class="eco theme-light">
     <!-- Hero -->
     <section id="lp-sustain-shop" class="eco__hero">
       <img v-if="!failed.has(IMG('hero.avif'))" class="eco__hero-img" :src="IMG('hero.avif')" alt="Elinde sörf tahtasıyla kayalıklarda yürüyen kişi" @error="onError(IMG('hero.avif'))" />

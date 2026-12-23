@@ -65,7 +65,7 @@ defineProps<{ steps: Array<{ key: string; label: string }>; current: string; com
 .is-current .steps__index {
   color: #fff;
   background: var(--c-dark);
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 
 .is-current .steps__label {

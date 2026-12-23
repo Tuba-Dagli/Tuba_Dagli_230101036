@@ -25,6 +25,6 @@ defineProps<{ sections: ContentSection[] }>()
 
 <style scoped>
 .content-sections {
-  background: #fff;
+  background: var(--c-bg);
 }
 </style>

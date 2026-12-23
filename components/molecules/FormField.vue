@@ -24,7 +24,7 @@ withDefaults(defineProps<{ label: string; forId: string; error?: string; hint?: 
 }
 
 .field__label {
-  color: #767676;
+  color: var(--c-muted);
   font-size: 14px;
   font-weight: 500;
   line-height: 24px;

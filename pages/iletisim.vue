@@ -94,7 +94,7 @@ usePageSeo({ title: 'İletişim', description: 'Sorularını ve taleplerini ilet
 .contact__sent {
   padding: 12px;
   color: var(--c-success);
-  background: #edf7ee;
+  background: var(--c-success-bg);
   font-size: 14px;
 }
 

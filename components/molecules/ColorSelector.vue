@@ -39,6 +39,6 @@ defineProps<{ variants: Array<Pick<Product, 'id' | 'slug' | 'color' | 'images'>>
 
 .colors__item.is-current,
 .colors__item:hover {
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 </style>

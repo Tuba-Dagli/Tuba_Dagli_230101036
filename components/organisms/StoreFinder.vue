@@ -249,8 +249,8 @@ const LABELS = [
   grid-template-columns: 380px minmax(0, 1fr);
   height: calc(100vh - 64px);
   min-height: 600px;
-  color: #111;
-  background: #fff;
+  color: var(--c-ink);
+  background: var(--c-bg);
 }
 
 .stores__panel {
@@ -261,7 +261,7 @@ const LABELS = [
 
 .stores__head {
   padding: 20px 20px 0;
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid var(--c-line);
 }
 
 .stores__title {
@@ -275,7 +275,7 @@ const LABELS = [
 .stores__label {
   display: block;
   margin-bottom: 6px;
-  color: #6b6b6b;
+  color: var(--c-muted);
   font-size: 11px;
   line-height: 14px;
   letter-spacing: 0.44px;
@@ -286,9 +286,9 @@ const LABELS = [
   width: 100%;
   height: 44px;
   padding: 0 12px;
-  color: #111;
-  background: #fff;
-  border: 0.8px solid #cfcfcf;
+  color: var(--c-ink);
+  background: var(--c-bg);
+  border: 0.8px solid var(--c-line);
   font: inherit;
   font-size: 14px;
 }
@@ -300,7 +300,7 @@ const LABELS = [
 
 .stores__input:focus,
 .stores__select:focus {
-  border-color: #111;
+  border-color: var(--c-ink);
   outline: none;
 }
 
@@ -327,7 +327,7 @@ const LABELS = [
   width: 18px;
   height: 18px;
   fill: none;
-  stroke: #111;
+  stroke: var(--c-ink);
   stroke-width: 2;
   transform: translateY(-50%);
   pointer-events: none;
@@ -337,7 +337,7 @@ const LABELS = [
   width: 59px;
   height: 44px;
   color: #fff;
-  background: #111;
+  background: var(--c-black);
   border: 0;
   font: inherit;
   font-size: 13px;
@@ -347,7 +347,7 @@ const LABELS = [
 }
 
 .stores__search-btn:hover {
-  background: #262626;
+  background: var(--c-dark);
 }
 
 .stores__meta {
@@ -359,7 +359,7 @@ const LABELS = [
 
 .stores__count {
   margin: 0;
-  color: #6b6b6b;
+  color: var(--c-muted);
   font-size: 11px;
   line-height: 14px;
   letter-spacing: 0.66px;
@@ -370,7 +370,7 @@ const LABELS = [
   align-items: center;
   gap: 8px;
   padding: 0;
-  color: #111;
+  color: var(--c-ink);
   background: none;
   border: 0;
   font: inherit;
@@ -414,11 +414,11 @@ const LABELS = [
 
 .stores__card {
   padding: 18px 16px;
-  background: #f2f2f2;
+  background: var(--c-surface-2);
 }
 
 .stores__card.is-selected {
-  box-shadow: inset 0 0 0 2px #111;
+  box-shadow: inset 0 0 0 2px var(--c-ink);
 }
 
 .stores__name {
@@ -436,7 +436,7 @@ const LABELS = [
 
 .stores__email {
   margin: 0 0 12px;
-  color: #1a5fb4;
+  color: var(--c-link);
   font-size: 13px;
   line-height: 16.64px;
   text-decoration: underline;
@@ -471,7 +471,7 @@ const LABELS = [
 
 .stores__route {
   padding: 0;
-  color: #111;
+  color: var(--c-ink);
   background: none;
   border: 0;
   font: inherit;
@@ -490,7 +490,7 @@ const LABELS = [
   height: 36px;
   padding: 0 18px;
   color: #fff;
-  background: #111;
+  background: var(--c-black);
   border: 0;
   font: inherit;
   font-size: 12px;
@@ -499,12 +499,12 @@ const LABELS = [
 }
 
 .stores__page-btn:hover {
-  background: #262626;
+  background: var(--c-dark);
 }
 
 .stores__empty {
   padding: 20px 10px;
-  color: #555;
+  color: var(--c-muted-2);
 }
 
 /* Harita */
@@ -604,7 +604,7 @@ const LABELS = [
   display: flex;
   flex-direction: column;
   gap: 1px;
-  background: #ddd;
+  background: var(--c-hover);
 }
 
 .stores__search-btn:focus-visible,

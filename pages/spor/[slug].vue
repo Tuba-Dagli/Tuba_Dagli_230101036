@@ -51,7 +51,7 @@ usePageSeo(() => ({
 .sport__header {
   min-height: 40vh;
   padding: 40px 22.4px 51.2px;
-  color: #111;
+  color: var(--c-ink);
 }
 
 .sport__title {

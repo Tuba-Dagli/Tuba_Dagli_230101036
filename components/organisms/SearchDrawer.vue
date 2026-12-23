@@ -138,7 +138,7 @@ const links = computed(() => suggestions.value.filter((item) => item.type !== 'p
   align-items: center;
   gap: 16px;
   padding-top: 24px;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .search__bar {

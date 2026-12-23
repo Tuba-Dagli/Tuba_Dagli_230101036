@@ -129,7 +129,7 @@ watch(size, () => {
 }
 
 .quick__thumbs button.is-active {
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 
 .quick__name {
@@ -168,8 +168,8 @@ watch(size, () => {
   width: 50px;
   height: 50px;
   padding: 0;
-  background: #fff;
-  border: 0.8px solid var(--c-dark);
+  background: var(--c-bg);
+  border: 0.8px solid var(--c-text);
 }
 
 .quick__more {

@@ -76,7 +76,7 @@ watch(() => route.fullPath, () => {
 .mini-cart__bar span {
   display: block;
   height: 100%;
-  background: var(--c-dark);
+  background: var(--c-text);
   transition: width 0.3s ease;
 }
 

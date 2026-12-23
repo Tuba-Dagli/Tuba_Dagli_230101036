@@ -32,7 +32,7 @@ defineProps<{ section: LinkCardsSection }>()
 
 <style scoped>
 .link-cards {
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .link-cards__links {
@@ -41,11 +41,11 @@ defineProps<{ section: LinkCardsSection }>()
   align-items: flex-start;
   gap: 16px;
   padding: clamp(24px, 2.4vw, 40px) clamp(12px, 1.6vw, 24px);
-  background: #f2f2f2;
+  background: var(--c-surface-2);
 }
 
 .link-cards__link {
-  color: #111;
+  color: var(--c-ink);
   font-family: var(--font-display);
   font-size: clamp(24px, 2.6vw, 40px);
   font-weight: 500;
@@ -148,7 +148,7 @@ defineProps<{ section: LinkCardsSection }>()
 
 .link-cards__link:focus-visible,
 .link-card:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 3px;
 }
 

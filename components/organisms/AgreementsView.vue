@@ -102,8 +102,8 @@ function scrollTo(target: string): void {
   grid-template-columns: 240px minmax(0, 1fr);
   gap: 40px;
   padding: 32px 80px 64px;
-  color: #222;
-  background: #fff;
+  color: var(--c-text);
+  background: var(--c-bg);
 }
 
 /* Sol menü */
@@ -126,7 +126,7 @@ function scrollTo(target: string): void {
 .legal__nav-link {
   display: block;
   padding: 6.4px 10.4px;
-  color: #303030;
+  color: var(--c-text);
   font-size: 16px;
   line-height: 1.15;
   text-decoration: none;
@@ -139,7 +139,7 @@ function scrollTo(target: string): void {
 
 .legal__nav-link.is-active {
   color: #fff;
-  background: #000;
+  background: var(--c-black);
   font-weight: 500;
   text-decoration: none;
 }
@@ -148,13 +148,13 @@ function scrollTo(target: string): void {
 .legal__content {
   min-width: 0;
   font-size: 13px;
-  color: #262424;
+  color: var(--c-text);
   line-height: 1.5;
 }
 
 .legal__title {
   margin: 0 0 24px;
-  color: #262424;
+  color: var(--c-text);
   font-size: clamp(24px, 1.5vw + 8px, 30px);
   font-weight: 500;
 }
@@ -287,7 +287,7 @@ function scrollTo(target: string): void {
 .legal__jump-link {
   display: block;
   margin-bottom: 8px;
-  color: #111;
+  color: var(--c-ink);
   font-size: 18.6px;
   font-weight: 600;
   text-decoration: none;
@@ -301,7 +301,7 @@ function scrollTo(target: string): void {
 .legal__hr {
   margin: 16px 0;
   border: 0;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--c-line);
 }
 
 /* Tablolar */
@@ -323,14 +323,14 @@ function scrollTo(target: string): void {
 .legal__table th,
 .legal__table td {
   padding: 11.2px 9.6px;
-  border: 1px solid #333;
+  border: 1px solid var(--c-muted-2);
   text-align: left;
   vertical-align: middle;
 }
 
 .legal__table-wrap.is-narrow th,
 .legal__table-wrap.is-narrow td {
-  border-color: #ccc;
+  border-color: var(--c-line);
 }
 
 .legal__table th {
@@ -358,14 +358,14 @@ function scrollTo(target: string): void {
 
 .legal__pending {
   padding: 9.6px 11.2px;
-  color: #555;
-  background: #f3f3f3;
+  color: var(--c-muted-2);
+  background: var(--c-surface-2);
 }
 
 .legal__nav-link:focus-visible,
 :deep(.legal__link:focus-visible),
 .legal__jump-link:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 2px;
 }
 

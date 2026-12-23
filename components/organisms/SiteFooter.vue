@@ -72,7 +72,7 @@ function subscribe(email: string): void {
 <style scoped>
 .footer {
   color: #f3f3f3;
-  background: var(--c-dark);
+  background: var(--c-footer);
 }
 
 .footer__main {

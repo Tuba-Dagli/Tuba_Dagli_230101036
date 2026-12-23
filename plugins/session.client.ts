@@ -25,6 +25,7 @@ export default defineNuxtPlugin((nuxtApp) => {
     favorites.merge(readStorage<string[]>(FAVORITES_KEY, []))
     checkout.hydrate()
     ui.hydrateConsent()
+    ui.hydrateTheme()
     catalog.hydrateRecent()
     cart.markHydrated()
   }

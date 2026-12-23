@@ -30,7 +30,7 @@ defineEmits<{ blur: [] }>()
 .textarea {
   width: 100%;
   padding: 10px 12px;
-  color: #495057;
+  color: var(--c-muted-2);
   border: 0.8px solid var(--c-input);
   border-radius: 0;
   font-size: 14px;
@@ -39,7 +39,7 @@ defineEmits<{ blur: [] }>()
 }
 
 .textarea:focus {
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
   outline: none;
 }
 

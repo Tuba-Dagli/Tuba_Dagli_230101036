@@ -1,9 +1,11 @@
 <script setup lang="ts">
 // Atom: oranı korunan görsel; yüklenemezse nötr bir yer tutucu gösterir
-withDefaults(defineProps<{ src: string; alt: string; ratio?: string; fit?: 'cover' | 'contain'; eager?: boolean }>(), {
+withDefaults(defineProps<{ src: string; alt: string; ratio?: string; fit?: 'cover' | 'contain'; eager?: boolean; priority?: boolean }>(), {
   ratio: '4 / 5',
   fit: 'cover',
-  eager: false
+  eager: false,
+  // priority: sayfanın en büyük ilk görseli; tarayıcı önce bunu indirir
+  priority: false
 })
 
 const failed = ref(false)
@@ -11,7 +13,7 @@ const failed = ref(false)
 
 <template>
   <span class="image" :style="{ aspectRatio: ratio }">
-    <img v-if="!failed" :src="src" :alt="alt" :loading="eager ? 'eager' : 'lazy'" draggable="false" :style="{ objectFit: fit }" @error="failed = true" />
+    <img v-if="!failed" :src="src" :alt="alt" :loading="eager || priority ? 'eager' : 'lazy'" :fetchpriority="priority ? 'high' : undefined" draggable="false" :style="{ objectFit: fit }" @error="failed = true" />
     <span v-else class="image__fallback" role="img" :aria-label="alt">{{ alt }}</span>
   </span>
 </template>
@@ -22,7 +24,7 @@ const failed = ref(false)
   display: block;
   width: 100%;
   overflow: hidden;
-  background: var(--c-surface);
+  background: var(--c-media);
 }
 
 img {
@@ -36,7 +38,7 @@ img {
   display: grid;
   place-items: center;
   padding: 12px;
-  color: var(--c-muted);
+  color: #707070;
   font-size: 12px;
   text-align: center;
 }

@@ -47,7 +47,7 @@ useSeoMeta({ title: 'Şifremi Unuttum', description: 'Parolanı sıfırlamak iç
 .auth-card {
   width: min(440px, 100%);
   padding: 32px;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .auth-card__lead {
@@ -64,7 +64,7 @@ useSeoMeta({ title: 'Şifremi Unuttum', description: 'Parolanı sıfırlamak iç
 .reset__alert {
   padding: 10px 12px;
   color: var(--c-sale);
-  background: #fdecec;
+  background: var(--c-error-bg);
   font-size: 14px;
 }
 

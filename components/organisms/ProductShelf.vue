@@ -68,8 +68,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 <style scoped>
 .shelf {
   padding: clamp(22.4px, 2.4vw, 35.2px) 0 clamp(28.8px, 3vw, 44.8px);
-  color: #111;
-  background: #f2f2f2;
+  color: var(--c-ink);
+  background: var(--c-surface-2);
 }
 
 .shelf__bar {
@@ -104,21 +104,21 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
   width: 40px;
   height: 40px;
   padding: 0;
-  color: #111;
+  color: var(--c-ink);
   background: transparent;
-  border: 1px solid #111;
+  border: 1px solid var(--c-ink);
   border-radius: 50%;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
 .shelf__arrow:not(:disabled):hover {
-  color: #fff;
-  background: #111;
+  color: var(--c-bg);
+  background: var(--c-ink);
 }
 
 .shelf__arrow:disabled {
-  color: #b5b5b5;
-  border-color: #cfcfcf;
+  color: var(--c-disabled-text);
+  border-color: var(--c-line);
   cursor: default;
 }
 
@@ -145,7 +145,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
 .shelf__arrow:focus-visible,
 .shelf__track:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 3px;
 }
 

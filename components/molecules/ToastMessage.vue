@@ -39,7 +39,7 @@ defineEmits<{ dismiss: [] }>()
 }
 
 .toast--error {
-  background: var(--c-sale);
+  background: var(--c-sale-bg);
 }
 
 .toast__icon {

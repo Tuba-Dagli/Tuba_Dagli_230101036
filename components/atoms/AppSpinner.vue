@@ -13,7 +13,7 @@ withDefaults(defineProps<{ size?: number; label?: string }>(), { size: 28, label
 .spinner {
   display: inline-block;
   border: 2px solid var(--c-line);
-  border-top-color: var(--c-dark);
+  border-top-color: var(--c-text);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }

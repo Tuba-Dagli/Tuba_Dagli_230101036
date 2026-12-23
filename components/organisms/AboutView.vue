@@ -69,7 +69,7 @@ const hide = (file: string | undefined): void => {
 </script>
 
 <template>
-  <div class="about" aria-labelledby="about-title">
+  <div class="about theme-light" aria-labelledby="about-title">
     <h1 id="about-title" class="about__title">{{ ABOUT_TITLE }}</h1>
     <p class="about__tagline">{{ ABOUT_TAGLINE }}</p>
 

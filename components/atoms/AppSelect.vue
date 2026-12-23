@@ -34,7 +34,7 @@ select {
   height: 44px;
   padding: 0 36px 0 12px;
   color: var(--c-ink);
-  background: #fff;
+  background: var(--c-bg);
   border: 0.8px solid var(--c-input);
   border-radius: 0;
   font-size: 14px;
@@ -43,7 +43,7 @@ select {
 }
 
 select:focus {
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
   outline: none;
 }
 

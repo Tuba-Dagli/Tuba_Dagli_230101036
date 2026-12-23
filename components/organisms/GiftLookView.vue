@@ -150,7 +150,7 @@ const scrollToShelf = (): void => document.getElementById('look-shelf')?.scrollI
 <style scoped>
 
 /* Ölçüler orijinal vans.com.tr/hediye-rehberi/N sayfasından (1920px genişlikte, CSS piksel) */
-.look { background: #fff; color: #262424; }
+.look { background: var(--c-bg); color: var(--c-text); }
 
 .look__top {
   display: grid;
@@ -213,10 +213,10 @@ const scrollToShelf = (): void => document.getElementById('look-shelf')?.scrollI
   width: 256px;
   display: flex;
   flex-direction: column;
-  background: #ebe9e6;
+  background: var(--c-surface-2);
   border-radius: 8px;
   overflow: hidden;
-  color: #262424;
+  color: var(--c-text);
   font-family: inherit;
   text-decoration: none;
 }
@@ -228,8 +228,8 @@ const scrollToShelf = (): void => document.getElementById('look-shelf')?.scrollI
 .look__pop-name { display: block; margin-bottom: 4px; font-size: 16px; font-weight: 500; line-height: 24px; text-transform: uppercase; }
 .look__pop:hover .look__pop-name { text-decoration: underline; }
 .look__pop-price { display: flex; gap: 8px; font-size: 14px; line-height: 20px; }
-.look__pop-price s { color: #6b6b6b; }
-.look__pop-price .is-sale { color: #d40000; }
+.look__pop-price s { color: var(--c-muted); }
+.look__pop-price .is-sale { color: var(--c-sale); }
 
 /* Şerit */
 .look-shelf { padding: 0 24px 80px; }
@@ -279,8 +279,8 @@ const scrollToShelf = (): void => document.getElementById('look-shelf')?.scrollI
   display: grid;
   place-items: center;
   border: 0;
-  background: #fff;
-  color: #222;
+  background: var(--c-bg);
+  color: var(--c-text);
   cursor: pointer;
   z-index: 2;
 }

@@ -51,6 +51,6 @@ a:hover {
 }
 
 span[aria-current] {
-  color: #6c757d;
+  color: var(--c-muted);
 }
 </style>

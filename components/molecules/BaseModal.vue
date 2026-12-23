@@ -38,7 +38,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 .modal__panel {
   max-height: calc(100vh - 32px);
   overflow-y: auto;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .modal__head {
@@ -48,7 +48,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
   align-items: center;
   justify-content: space-between;
   padding: 20px 24px 12px;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .modal__title {

@@ -13,6 +13,6 @@ useSeoMeta({ title: 'İadeler', robots: 'noindex' })
 <style scoped>
 .returns__empty {
   padding: 24px;
-  color: #495057;
+  color: var(--c-muted-2);
 }
 </style>

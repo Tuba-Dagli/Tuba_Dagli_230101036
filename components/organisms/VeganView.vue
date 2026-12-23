@@ -29,8 +29,8 @@ const HERO = '/images/vegan/vegan-hero.avif'
 
 <style scoped>
 .vegan {
-  color: #111;
-  background: #fff;
+  color: var(--c-ink);
+  background: var(--c-bg);
 }
 
 .vegan__hero {
@@ -69,5 +69,9 @@ const HERO = '/images/vegan/vegan-hero.avif'
   .vegan__text {
     font-size: 12.8px;
   }
+}
+
+[data-theme='dark'] .vegan__title {
+  color: var(--c-sale);
 }
 </style>

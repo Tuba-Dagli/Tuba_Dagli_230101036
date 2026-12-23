@@ -53,7 +53,7 @@ const steps = STEPS.map((key) => ({ key, label: ORDER_STATUS_LABELS[key] ?? key 
 }
 
 .timeline li.is-done::before {
-  background: var(--c-dark);
+  background: var(--c-text);
 }
 
 .timeline__dot {
@@ -61,7 +61,7 @@ const steps = STEPS.map((key) => ({ key, label: ORDER_STATUS_LABELS[key] ?? key 
   z-index: 1;
   width: 16px;
   height: 16px;
-  background: #fff;
+  background: var(--c-bg);
   border: 2px solid var(--c-line);
   border-radius: 50%;
 }
@@ -71,8 +71,8 @@ const steps = STEPS.map((key) => ({ key, label: ORDER_STATUS_LABELS[key] ?? key 
 }
 
 .is-done .timeline__dot {
-  background: var(--c-dark);
-  border-color: var(--c-dark);
+  background: var(--c-text);
+  border-color: var(--c-text);
 }
 
 .is-current span:last-child {

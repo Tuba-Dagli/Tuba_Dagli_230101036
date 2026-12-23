@@ -50,8 +50,8 @@ defineEmits<{ blur: [] }>()
 .input {
   width: 100%;
   padding: 0 12px;
-  color: #495057;
-  background: #fff;
+  color: var(--c-muted-2);
+  background: var(--c-bg);
   border: 0.8px solid var(--c-input);
   border-radius: 0;
   font-size: 14px;
@@ -68,7 +68,7 @@ defineEmits<{ blur: [] }>()
 }
 
 .input:focus {
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 
 .input.is-invalid {

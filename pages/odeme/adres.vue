@@ -150,7 +150,7 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
 
 .step__tabs button {
   padding: 10px 16px;
-  background: #fff;
+  background: var(--c-bg);
   border: 0.8px solid var(--c-line);
   font-size: 14px;
 }
@@ -158,7 +158,7 @@ useSeoMeta({ title: 'Teslimat Adresi', robots: 'noindex' })
 .step__tabs button.is-active {
   color: #fff;
   background: var(--c-dark);
-  border-color: var(--c-dark);
+  border-color: var(--c-text);
 }
 
 .step__addresses {

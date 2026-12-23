@@ -363,8 +363,8 @@ watch(
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 24px 72px;
-  color: #262424;
-  background: #fff;
+  color: var(--c-text);
+  background: var(--c-bg);
 }
 
 /* Breadcrumb */
@@ -378,7 +378,7 @@ watch(
 }
 
 .help__crumb {
-  color: #262424;
+  color: var(--c-text);
   text-decoration: none;
 }
 
@@ -388,7 +388,7 @@ watch(
 }
 
 .help__crumb-sep {
-  color: #444;
+  color: var(--c-muted-2);
 }
 
 .help__layout {
@@ -421,7 +421,7 @@ watch(
   align-items: center;
   gap: 6.4px;
   padding: 6px 0;
-  color: #262424;
+  color: var(--c-text);
   background: none;
   border: 0;
   font: inherit;
@@ -438,12 +438,12 @@ watch(
 }
 
 .help__nav-link:hover .help__nav-text {
-  border-bottom-color: #222;
+  border-bottom-color: var(--c-text);
 }
 
 .help__nav-link.is-active .help__nav-text {
   font-weight: 800;
-  border-bottom-color: #222;
+  border-bottom-color: var(--c-text);
 }
 
 .help__chev {
@@ -495,7 +495,7 @@ watch(
 }
 
 .help__para--muted {
-  color: #555;
+  color: var(--c-muted-2);
 }
 
 .help__h2 {
@@ -524,8 +524,8 @@ watch(
   gap: 8px;
   min-height: 180.8px;
   padding: 25.6px 19.2px;
-  color: #222;
-  background: #eee;
+  color: var(--c-text);
+  background: var(--c-surface-2);
   text-align: center;
   text-decoration: none;
 }
@@ -539,7 +539,7 @@ watch(
   width: 32px;
   height: 32px;
   fill: none;
-  stroke: #111;
+  stroke: var(--c-ink);
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -557,7 +557,7 @@ watch(
 
 /* Açılır bölümler */
 .help__acc {
-  border-bottom: 1px solid #e3e3e3;
+  border-bottom: 1px solid var(--c-line);
 }
 
 .help__acc-head {
@@ -567,7 +567,7 @@ watch(
   gap: 16px;
   width: 100%;
   padding: 20.8px 0;
-  color: #222;
+  color: var(--c-text);
   background: none;
   border: 0;
   font: inherit;
@@ -578,7 +578,7 @@ watch(
 }
 
 .help__acc-head:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 2px;
 }
 
@@ -667,13 +667,13 @@ watch(
   flex-direction: column;
   gap: 2px;
   padding: 9.6px 0;
-  color: #222;
-  border-bottom: 1px solid #e3e3e3;
+  color: var(--c-text);
+  border-bottom: 1px solid var(--c-line);
   text-decoration: none;
 }
 
 .help__kb-page {
-  color: #666;
+  color: var(--c-muted);
   font-size: 10.9px;
 }
 
@@ -697,8 +697,8 @@ watch(
   min-width: 0;
   height: 48px;
   padding: 0 16px;
-  color: #222;
-  border: 1px solid #bbb;
+  color: var(--c-text);
+  border: 1px solid var(--c-line-strong);
   border-right: 0;
   border-radius: 3px 0 0 3px;
   font: inherit;
@@ -706,11 +706,11 @@ watch(
 }
 
 .help__kb-input::placeholder {
-  color: #bbb;
+  color: var(--c-disabled-text);
 }
 
 .help__kb-input:focus {
-  border-color: #111;
+  border-color: var(--c-ink);
   outline: none;
 }
 
@@ -721,14 +721,14 @@ watch(
   width: 53.6px;
   height: 48px;
   color: #fff;
-  background: #262626;
+  background: var(--c-dark);
   border: 0;
   border-radius: 0 3px 3px 0;
   cursor: pointer;
 }
 
 .help__kb-btn:hover {
-  background: #000;
+  background: var(--c-black);
 }
 
 .help__kb-btn svg {
@@ -752,8 +752,8 @@ watch(
   justify-content: space-between;
   min-height: 66px;
   padding: 0;
-  color: #262424;
-  border-bottom: 1px solid #e3e3e3;
+  color: var(--c-text);
+  border-bottom: 1px solid var(--c-line);
   font-size: 16px;
   font-weight: 400;
   text-decoration: none;
@@ -816,7 +816,7 @@ watch(
 }
 
 .help__measure-link {
-  color: #222;
+  color: var(--c-text);
   font-size: 11.5px;
   font-weight: 700;
   text-decoration: underline;
@@ -849,24 +849,24 @@ watch(
   height: 56px;
   padding: 6.4px 9.6px;
   color: #fff;
-  background: #000;
-  border: 1px solid #333;
+  background: var(--c-black);
+  border: 1px solid var(--c-muted-2);
   font-weight: 700;
 }
 
 .help__table td {
   height: 56px;
   padding: 6.4px 9.6px;
-  border: 1px solid #d8d8d8;
+  border: 1px solid var(--c-line);
 }
 
 .help__table tbody tr:nth-child(even) td {
-  background: #f7f7f7;
+  background: var(--c-surface-2);
 }
 
 .help__table-note {
   margin: 9.6px 0 0;
-  color: #555;
+  color: var(--c-muted-2);
   font-size: 12.2px;
 }
 
@@ -875,7 +875,7 @@ watch(
   max-width: 993.6px;
   margin-top: 32px;
   padding-top: 24px;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--c-line);
 }
 
 .help__size-faq-title {
@@ -921,7 +921,7 @@ watch(
 .help__topic:focus-visible,
 :deep(.help__inline-link:focus-visible),
 .help__measure-link:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 2px;
 }
 

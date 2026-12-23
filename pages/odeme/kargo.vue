@@ -122,8 +122,8 @@ useSeoMeta({ title: 'Kargo Seçimi', robots: 'noindex' })
 }
 
 .step__option.is-selected {
-  border-color: var(--c-dark);
-  box-shadow: inset 0 0 0 1px var(--c-dark);
+  border-color: var(--c-text);
+  box-shadow: inset 0 0 0 1px var(--c-text);
 }
 
 .step__option-name {

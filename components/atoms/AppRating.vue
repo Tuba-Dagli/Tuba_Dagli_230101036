@@ -32,7 +32,7 @@ const stars = computed(() =>
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  color: var(--c-dark);
+  color: var(--c-text);
 }
 
 .rating__value {

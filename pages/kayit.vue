@@ -115,7 +115,7 @@ useSeoMeta({ title: 'Hesap Oluştur', description: 'Ücretsiz üye ol, siparişl
 .register-page {
   width: min(420px, 100%);
   padding: 24px 0 56px;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .register-page__title,
@@ -171,7 +171,7 @@ useSeoMeta({ title: 'Hesap Oluştur', description: 'Ücretsiz üye ol, siparişl
   margin-bottom: 16px;
   padding: 10px 12px;
   color: var(--c-sale);
-  background: #fdecec;
+  background: var(--c-error-bg);
   font-size: 14px;
 }
 

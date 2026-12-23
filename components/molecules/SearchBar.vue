@@ -41,7 +41,7 @@ defineExpose({ focus: () => input.value?.focus() })
 }
 
 .search--line {
-  border-bottom: 1px solid var(--c-dark);
+  border-bottom: 1px solid var(--c-text);
 }
 
 .search--box {

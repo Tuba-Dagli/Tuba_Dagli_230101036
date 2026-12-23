@@ -40,5 +40,5 @@ export interface SelectOption {
 export type IconName =
   | 'menu' | 'search' | 'user' | 'heart' | 'heart-filled' | 'bag' | 'close' | 'chevron-left' | 'chevron-right'
   | 'chevron-down' | 'chevron-up' | 'plus' | 'minus' | 'filter' | 'check' | 'truck' | 'return' | 'store' | 'star'
-  | 'trash' | 'edit' | 'pin' | 'info' | 'clipboard-plus' | 'arrow-right' | 'lock' | 'eye' | 'eye-off' | 'globe' | 'mail' | 'clock'
+  | 'trash' | 'edit' | 'pin' | 'info' | 'clipboard-plus' | 'sun' | 'moon' | 'arrow-right' | 'lock' | 'eye' | 'eye-off' | 'globe' | 'mail' | 'clock'
   | 'camera' | 'play' | 'chat' | 'link' | 'gift' | 'logout' | 'package' | 'cart' | 'phone' | 'facebook' | 'instagram' | 'x' | 'youtube'

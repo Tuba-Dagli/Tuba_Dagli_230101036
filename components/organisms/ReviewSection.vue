@@ -190,13 +190,13 @@ async function submit(): Promise<void> {
 
 .reviews__stars button {
   padding: 2px;
-  color: #c9c9c9;
+  color: var(--c-disabled-text);
   background: none;
   border: 0;
 }
 
 .reviews__stars button.is-on {
-  color: var(--c-dark);
+  color: var(--c-text);
 }
 
 .reviews__error {

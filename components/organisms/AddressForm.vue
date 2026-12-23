@@ -188,18 +188,18 @@ function cancel(): void {
 
 .address-form :deep(.input),
 .address-form :deep(select) {
-  color: #495057;
+  color: var(--c-muted-2);
   border-radius: 4px;
   font-size: 15px;
 }
 
 .address-form :deep(.input:disabled) {
-  background: #e9ecef;
+  background: var(--c-disabled);
 }
 
 .address-form :deep(select:disabled) {
-  color: #a9adb1;
-  background: #f3f4f6;
+  color: var(--c-disabled-text);
+  background: var(--c-disabled);
   opacity: 1;
 }
 

@@ -20,7 +20,7 @@ withDefaults(defineProps<{ width?: string; height?: string; ratio?: string; vari
 <style scoped>
 .skeleton {
   display: block;
-  background: linear-gradient(90deg, #eeece8 0%, #f7f6f3 50%, #eeece8 100%) 0 0 / 800px 100%;
+  background: linear-gradient(90deg, var(--c-skeleton) 0%, var(--c-surface) 50%, var(--c-skeleton) 100%) 0 0 / 800px 100%;
   animation: shimmer 1.2s linear infinite;
 }
 

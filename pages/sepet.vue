@@ -126,13 +126,13 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
 
 .cart-page__bar {
   height: 4px;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .cart-page__bar span {
   display: block;
   height: 100%;
-  background: var(--c-dark);
+  background: var(--c-text);
 }
 
 .cart-page__items {
@@ -149,7 +149,7 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
   gap: 12px 48px;
   padding: 16px var(--page-pad);
   color: #fff;
-  background: #000;
+  background: var(--c-black);
   font-size: 14px;
   line-height: 20px;
 }
@@ -180,7 +180,7 @@ useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
   gap: 4px;
   padding: 8px 12px;
   color: var(--c-text);
-  background: #fff;
+  background: var(--c-bg);
   border: 1px solid var(--c-text);
   font-size: 14px;
   text-decoration: none;

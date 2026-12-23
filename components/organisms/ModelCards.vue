@@ -63,7 +63,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 <style scoped>
 .models {
   padding: 0 clamp(9.6px, 1vw, 14.4px) clamp(22.4px, 2.4vw, 35.2px);
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .models__viewport {
@@ -93,7 +93,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
 .models__link {
   display: block;
-  color: #222;
+  color: var(--c-text);
   text-decoration: none;
 }
 
@@ -127,7 +127,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 .models__title span {
   display: inline-block;
   padding-bottom: 2.4px;
-  background: linear-gradient(#111, #111) left bottom / 0 1.5px no-repeat;
+  background: linear-gradient(var(--c-black), var(--c-black)) left bottom / 0 1.5px no-repeat;
   transition: background-size 0.25s ease;
 }
 
@@ -137,7 +137,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 }
 
 .models__link:focus-visible {
-  outline: 2px solid #111;
+  outline: 2px solid var(--c-ink);
   outline-offset: 3px;
 }
 

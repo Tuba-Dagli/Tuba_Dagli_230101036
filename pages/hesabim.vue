@@ -18,7 +18,7 @@ useSeoMeta({ title: 'Hesabım', robots: 'noindex' })
 
 .account-page :deep(.account-title) {
   margin-bottom: 28px;
-  color: #000;
+  color: var(--c-ink);
   font-size: 22px;
   font-weight: 700;
   line-height: 28px;
@@ -52,8 +52,8 @@ useSeoMeta({ title: 'Hesabım', robots: 'noindex' })
 
 .account-page :deep(.input:disabled),
 .account-page :deep(.birth select:disabled) {
-  color: #495057;
-  background: #e9ecef;
+  color: var(--c-muted-2);
+  background: var(--c-disabled);
   opacity: 1;
 }
 
@@ -65,7 +65,7 @@ useSeoMeta({ title: 'Hesabım', robots: 'noindex' })
   margin-bottom: 16px;
   padding: 10px 12px;
   color: var(--c-sale);
-  background: #fdecec;
+  background: var(--c-error-bg);
   font-size: 14px;
 }
 

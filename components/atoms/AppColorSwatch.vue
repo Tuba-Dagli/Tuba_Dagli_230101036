@@ -34,12 +34,12 @@ defineEmits<{ toggle: [] }>()
   flex: none;
   border: 1px solid var(--c-line);
   border-radius: 50%;
-  box-shadow: inset 0 0 0 2px #fff;
+  box-shadow: inset 0 0 0 2px var(--c-bg);
 }
 
 .is-selected .swatch__color {
-  border-color: var(--c-dark);
-  box-shadow: inset 0 0 0 2px #fff, 0 0 0 1px var(--c-dark);
+  border-color: var(--c-text);
+  box-shadow: inset 0 0 0 2px var(--c-bg), 0 0 0 1px var(--c-text);
 }
 
 .is-selected .swatch__label {

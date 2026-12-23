@@ -25,7 +25,7 @@ const open = defineModel<boolean>('open', { default: true })
   justify-content: space-between;
   width: 100%;
   padding: 18px 0;
-  color: #262424;
+  color: var(--c-text);
   background: none;
   border: 0;
   font-size: 16px;

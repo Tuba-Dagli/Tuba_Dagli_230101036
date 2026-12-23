@@ -47,8 +47,8 @@ ul {
   width: 100%;
   min-height: 50px;
   padding: 0 15px;
-  color: #000;
-  background: #fff;
+  color: var(--c-ink);
+  background: var(--c-bg);
   border: 0;
   border-bottom: 1px solid var(--c-line);
   font-size: 15px;
@@ -60,12 +60,12 @@ ul {
 }
 
 .account-nav__link:hover {
-  background: #e5e5e5;
+  background: var(--c-hover);
 }
 
 .account-nav__link.is-active {
   color: #fff;
-  background: #000;
+  background: var(--c-black);
 }
 
 .account-nav__masterpass {

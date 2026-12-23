@@ -30,7 +30,7 @@
   align-items: center;
   height: 48px;
   padding: 0 var(--page-pad);
-  background: #fff;
+  background: var(--c-bg);
   border-bottom: 1px solid var(--c-line);
 }
 

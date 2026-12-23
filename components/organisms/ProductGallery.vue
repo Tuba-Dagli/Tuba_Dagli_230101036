@@ -66,7 +66,7 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
         @click="zoomIndex = index"
       >
         <span class="gallery__zoom" :style="hoverIndex === index ? { transformOrigin: origin } : undefined">
-          <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" :ratio="images.length === 1 ? '4 / 3' : '1 / 1'" fit="contain" :eager="index < 2" />
+          <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" :ratio="images.length === 1 ? '4 / 3' : '1 / 1'" fit="contain" :eager="index < 2" :priority="index === 0" />
         </span>
       </button>
     </div>
@@ -148,7 +148,7 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
   z-index: var(--z-modal);
   display: grid;
   place-items: center;
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .zoom img {
@@ -165,7 +165,7 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
   width: 52px;
   height: 52px;
   padding: 0;
-  background: #fff;
+  background: var(--c-bg);
   border: 0;
 }
 
@@ -226,7 +226,7 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
   }
 
   .gallery__dots span.is-active {
-    background: var(--c-dark);
+    background: var(--c-text);
   }
 }
 </style>

@@ -126,7 +126,7 @@ async function submit(): Promise<void> {
 }
 
 .phone.is-locked :deep(.input) {
-  background: #fff;
+  background: var(--c-bg);
 }
 
 .profile__save {

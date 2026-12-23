@@ -93,7 +93,7 @@ function commit(): void {
   right: 0;
   left: 0;
   height: 2px;
-  background: #d6d6d6;
+  background: var(--c-line);
   transform: translateY(-50%);
 }
 
@@ -101,7 +101,7 @@ function commit(): void {
   position: absolute;
   top: 0;
   bottom: 0;
-  background: #262424;
+  background: var(--c-text);
 }
 
 .price-range input {
@@ -117,8 +117,8 @@ function commit(): void {
 .price-range input::-webkit-slider-thumb {
   width: 18px;
   height: 18px;
-  background: #fff;
-  border: 2px solid #262424;
+  background: var(--c-bg);
+  border: 2px solid var(--c-text);
   border-radius: 50%;
   pointer-events: auto;
   cursor: pointer;
@@ -128,15 +128,15 @@ function commit(): void {
 .price-range input::-moz-range-thumb {
   width: 14px;
   height: 14px;
-  background: #fff;
-  border: 2px solid #262424;
+  background: var(--c-bg);
+  border: 2px solid var(--c-text);
   border-radius: 50%;
   pointer-events: auto;
   cursor: pointer;
 }
 
 .price-range input:focus-visible::-webkit-slider-thumb {
-  outline: 2px solid #262424;
+  outline: 2px solid var(--c-text);
   outline-offset: 2px;
 }
 </style>

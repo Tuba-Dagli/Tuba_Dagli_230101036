@@ -49,8 +49,8 @@ defineEmits<{ prev: []; next: [] }>()
   width: 40px;
   height: 40px;
   padding: 0;
-  background: #fff;
-  border: 1px solid var(--c-dark);
+  background: var(--c-bg);
+  border: 1px solid var(--c-text);
   border-radius: 50%;
 }
 

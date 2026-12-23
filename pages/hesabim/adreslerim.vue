@@ -125,7 +125,7 @@ useSeoMeta({ title: 'Adreslerim', robots: 'noindex' })
 .addresses__empty {
   padding: 13px 21px;
   color: #fff;
-  background: #000;
+  background: var(--c-black);
   border-radius: 4px;
   font-size: 15px;
   font-weight: 700;

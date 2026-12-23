@@ -107,7 +107,7 @@ useSeoMeta({ title: 'Ödeme', robots: 'noindex' })
   margin-bottom: 16px;
   padding: 10px 12px;
   color: var(--c-sale);
-  background: #fdecec;
+  background: var(--c-error-bg);
   font-size: 14px;
 }
 

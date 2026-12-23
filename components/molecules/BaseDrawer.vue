@@ -54,7 +54,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
   z-index: calc(var(--z-drawer) + 1);
   display: flex;
   flex-direction: column;
-  background: #fff;
+  background: var(--c-bg);
   box-shadow: var(--shadow-drawer);
 }
 
@@ -75,7 +75,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 }
 
 .drawer__title {
-  color: #000;
+  color: var(--c-ink);
   font-size: 20px;
   font-weight: 500;
   line-height: 26px;
