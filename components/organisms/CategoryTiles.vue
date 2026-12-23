@@ -3,10 +3,12 @@
 // Ana sayfada Kadın / Erkek / Çocuk kategorileri, spor sayfalarında yeni ürünler için kullanılır.
 import type { TileItem } from '~/types'
 
-withDefaults(defineProps<{ items: TileItem[]; title?: string; showTitle?: boolean; ratio?: string }>(), {
+withDefaults(defineProps<{ items: TileItem[]; title?: string; showTitle?: boolean; ratio?: string; priority?: boolean }>(), {
   title: 'Kategoriler',
   showTitle: false,
-  ratio: '5 / 7'
+  ratio: '5 / 7',
+  // priority: ilk kutu telefonda ilk ekranda göründüğü için öncelikli yüklenir
+  priority: false
 })
 </script>
 
@@ -14,9 +16,9 @@ withDefaults(defineProps<{ items: TileItem[]; title?: string; showTitle?: boolea
   <section class="tiles" :class="{ 'tiles--titled': showTitle }" :aria-label="title">
     <h2 :class="showTitle ? 'tiles__title' : 'visually-hidden'">{{ title }}</h2>
     <ul class="tiles__list">
-      <li v-for="item in items" :key="item.to">
+      <li v-for="(item, index) in items" :key="item.to">
         <NuxtLink :to="item.to" class="tiles__card">
-          <AppImage :src="item.image" :alt="item.label" :ratio="ratio" />
+          <AppImage :src="item.image" :alt="item.label" :ratio="ratio" :priority="priority && index === 0" />
           <span class="tiles__name">{{ item.label }}</span>
         </NuxtLink>
       </li>

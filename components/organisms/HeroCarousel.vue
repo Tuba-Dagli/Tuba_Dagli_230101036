@@ -13,6 +13,11 @@ const hasVideo = computed(() => props.slides.some((slide) => Boolean(slide.video
 
 const active = ref(0)
 const playing = ref(true)
+// İlk açılışı hızlandırmak için videolar ve gizli slaytların görselleri sayfa yüklendikten sonra indirilir
+const mediaReady = ref(false)
+const allowMedia = (): void => {
+  mediaReady.value = true
+}
 let timer: ReturnType<typeof setInterval> | undefined
 
 const go = (index: number): void => {
@@ -43,8 +48,13 @@ function select(index: number): void {
 onMounted(() => {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) playing.value = false
   start()
+  if (document.readyState === 'complete') allowMedia()
+  else window.addEventListener('load', allowMedia, { once: true })
 })
-onBeforeUnmount(stop)
+onBeforeUnmount(() => {
+  stop()
+  window.removeEventListener('load', allowMedia)
+})
 
 // Dokunmatik kaydırma
 let touchX = 0
@@ -82,12 +92,20 @@ const onTouchEnd = (event: TouchEvent): void => {
         v-if="slide.video"
         class="hero__img"
         :src="slide.video"
-        :poster="slide.image"
+        :poster="index === 0 || mediaReady ? slide.image : undefined"
+        :priority="index === 0 && !band"
         :label="slide.title"
-        :playing="playing && index === active"
-        :lazy="band || index !== 0"
+        :playing="mediaReady && playing && index === active"
+        lazy
       />
-      <img v-else class="hero__img" :src="slide.image" :alt="slide.title" :loading="index === 0 && !band ? 'eager' : 'lazy'" />
+      <img
+        v-else-if="index === 0 || mediaReady"
+        class="hero__img"
+        :src="slide.image"
+        :alt="slide.title"
+        :loading="index === 0 && !band ? 'eager' : 'lazy'"
+        :fetchpriority="index === 0 && !band ? 'high' : undefined"
+      />
       <div class="hero__shade" aria-hidden="true"></div>
       <div class="hero__caption">
         <component :is="index === 0 && !band ? 'h1' : 'h2'" class="hero__title">{{ slide.title }}</component>

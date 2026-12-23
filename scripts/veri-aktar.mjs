@@ -442,12 +442,13 @@ for (const page of contentPages)
     for (const id of section.productIds ?? []) if (!known.has(id)) throw new Error(`${page.slug}: ürün bulunamadı (${id})`)
 
 // ---- ana sayfa slaytları (kaynaktaki HeroSection.vue dosyasındaki sırayla) ----
+// Videolu slaytların görseli, videonun ilk karesidir (video inene kadar kapak olarak görünür)
 const HERO_SLIDES = [
-  ['hero-hediye-rehberi', 'Yılbaşı Hediye Rehberi', null, '/videos/hero/yilbasi-hediye-rehberi.mp4', 'hediye-rehberi'],
+  ['hero-hediye-rehberi', 'Yılbaşı Hediye Rehberi', '/images/hero-yilbasi-hediye-rehberi.webp', '/videos/hero/yilbasi-hediye-rehberi.mp4', 'hediye-rehberi'],
   ['hero-sezon-indirimi', "Seçili modellerde %40'a varan indirim", '/images/sezon-desk-0112.avif', null, 'outlet'],
   ['hero-sza', 'SZA x VANS', '/images/sza-desktop.avif', null, 'vansza'],
   ['hero-pringle', 'Pringle of Scotland x Vans', '/images/HP-Hero-Banner_Desktop_1.avif', null, 'skate-koleksiyonu'],
-  ['hero-music', 'Music T-Shirts', null, '/videos/hero/vans-muzik-koleksiyonu.mp4', 'music-t-shirts']
+  ['hero-music', 'Music T-Shirts', '/images/hero-vans-muzik-koleksiyonu.webp', '/videos/hero/vans-muzik-koleksiyonu.mp4', 'music-t-shirts']
 ]
 const heroBanners = HERO_SLIDES.map(([id, title, image, video, view]) => ({
   id,

@@ -29,7 +29,7 @@ usePageSeo({
     </div>
     <template v-else>
       <HeroCarousel :slides="data.hero" />
-      <CategoryTiles :items="data.tiles" title="Kategoriler" />
+      <CategoryTiles :items="data.tiles" title="Kategoriler" priority />
     </template>
   </div>
 </template>

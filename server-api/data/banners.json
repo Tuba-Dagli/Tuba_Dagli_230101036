@@ -6,7 +6,7 @@
     "subtitle": "",
     "ctaLabel": "Alışverişe Başla",
     "ctaLink": "/hediye-rehberi",
-    "image": "",
+    "image": "/images/hero-yilbasi-hediye-rehberi.webp",
     "theme": "dark",
     "video": "/videos/hero/yilbasi-hediye-rehberi.mp4"
   },
@@ -47,7 +47,7 @@
     "subtitle": "",
     "ctaLabel": "Alışverişe Başla",
     "ctaLink": "/koleksiyon/music-t-shirts",
-    "image": "",
+    "image": "/images/hero-vans-muzik-koleksiyonu.webp",
     "theme": "dark",
     "video": "/videos/hero/vans-muzik-koleksiyonu.mp4"
   },

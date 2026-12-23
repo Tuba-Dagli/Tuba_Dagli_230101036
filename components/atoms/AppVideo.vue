@@ -5,13 +5,15 @@
 // - "Hareketi azalt" tercihi açık olan kullanıcılarda video otomatik başlamaz.
 // Olaylar: state (oynuyor mu), progress (0..1), ended (loop kapalıyken video bitince)
 const props = withDefaults(
-  defineProps<{ src: string; poster?: string; label?: string; playing?: boolean; lazy?: boolean; loop?: boolean }>(),
+  defineProps<{ src: string; poster?: string; label?: string; playing?: boolean; lazy?: boolean; loop?: boolean; priority?: boolean }>(),
   {
     poster: '',
     label: '',
     playing: true,
     lazy: false,
-    loop: true
+    loop: true,
+    // priority: kapak görseli sayfanın ilk ekranındaysa önce indirilir
+    priority: false
   }
 )
 const emit = defineEmits<{ state: [playing: boolean]; progress: [value: number]; ended: [] }>()
@@ -70,7 +72,7 @@ watch(
 
 <template>
   <div class="video" :aria-label="label || undefined" :role="label ? 'img' : undefined">
-    <img v-if="poster" class="video__poster" :src="poster" alt="" aria-hidden="true" />
+    <img v-if="poster" class="video__poster" :src="poster" alt="" :fetchpriority="priority ? 'high' : undefined" aria-hidden="true" />
     <video
       v-show="!failed"
       ref="el"

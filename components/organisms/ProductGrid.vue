@@ -23,6 +23,7 @@ const { isFavorite, toggleFavorite } = useFavorites()
           :product="product"
           :favorite="isFavorite(product.id)"
           :eager="index < 4"
+          :priority="index < 2"
           @toggle-favorite="toggleFavorite(product.id, product.name)"
           @quick-view="ui.openQuickView(product.id)"
         />

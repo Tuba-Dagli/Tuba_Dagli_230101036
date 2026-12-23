@@ -70,9 +70,16 @@ const CSR_ROUTES = [
 // Nitro tarafından API'ye aktarılır (proxy). Böylece tarayıcıda CORS gerekmez ve SSR de aynı adresi kullanır.
 const API_ORIGIN = process.env.API_ORIGIN || 'http://localhost:3001'
 
-type RouteRule = { ssr?: boolean; prerender?: boolean; proxy?: string }
+type RouteRule = { ssr?: boolean; prerender?: boolean; proxy?: string; headers?: Record<string, string> }
+
+// Yayında görsel ve videolar tarayıcıda bir hafta saklanır (geliştirmede değişen görsel hemen görünsün diye kapalı)
+const MEDIA_CACHE: Record<string, RouteRule> =
+  process.env.NODE_ENV === 'production'
+    ? Object.fromEntries(['/images/**', '/videos/**'].map((path) => [path, { headers: { 'cache-control': 'public, max-age=604800' } }]))
+    : {}
 
 const routeRules: Record<string, RouteRule & { redirect?: string }> = {
+  ...MEDIA_CACHE,
   '/bilgi': { redirect: '/bilgi/iletisim' },
   '/sozlesmeler': { redirect: '/sozlesmeler/kvkk-aydinlatma-metni' },
   '/api/**': { proxy: `${API_ORIGIN}/api/**` },
@@ -94,7 +101,23 @@ export default defineNuxtConfig({
   // atoms/molecules/organisms klasörleri önek olmadan kullanılır: <AppButton>, <ProductCard>, <SiteHeader>
   components: [{ path: '~/components', pathPrefix: false }],
 
-  css: ['~/assets/css/main.css'],
+  css: [
+    // Barlow Condensed: SIL Open Font License ile serbestçe kullanılabilen başlık yazı tipi (projeden sunulur)
+    '@fontsource/barlow-condensed/500.css',
+    '@fontsource/barlow-condensed/600.css',
+    '@fontsource/barlow-condensed/700.css',
+    '~/assets/css/main.css'
+  ],
+
+  // Sayfa kodları bağlantı ekranda görününce değil, üzerine gelinince ya da dokununca önceden indirilir
+  experimental: { defaults: { nuxtLink: { prefetch: true, prefetchOn: { visibility: false, interaction: true } } } },
+
+  hooks: {
+    // Dinamik parçalar (Firebase SDK gibi) önceden indirilmez; yalnızca gerektiğinde yüklenir
+    'build:manifest': (manifest) => {
+      for (const file of Object.values(manifest)) file.dynamicImports = []
+    }
+  },
 
   app: {
     head: {
@@ -105,11 +128,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#262424' }
       ],
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-        // Barlow Condensed: SIL Open Font License ile serbestçe kullanılabilen başlık yazı tipi
-        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap' }
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
       ]
     },
     pageTransition: { name: 'page', mode: 'out-in' }
@@ -133,6 +152,8 @@ export default defineNuxtConfig({
   routeRules,
 
   nitro: {
+    // JS/CSS dosyaları gzip ve brotli ile sıkıştırılmış olarak sunulur
+    compressPublicAssets: true,
     prerender: {
       // Statik sayfalar API'ye ihtiyaç duymaz; bağlantı taraması kapalı tutulur ki
       // `nuxt generate` Express API çalışmıyorken de hatasız tamamlansın.
