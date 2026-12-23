@@ -115,6 +115,12 @@ Tarayıcı ──► Nuxt (localhost:3000)
     - Hidrasyon uyuşmazlığı: oturum ve favoriler, hidrasyon bitmeden yükleniyordu.
     - Tarayıcı çekmecesinin farklı porttaki API'yi engellemesi: proxy ile çözüldü.
 
+## Karanlık tema nasıl çalışıyor?
+
+1. Başlıktaki ay simgesi (`SiteHeader.vue`) `ui.toggleTheme()` fonksiyonunu çağırır (`stores/ui.ts`).
+2. Fonksiyon `<html>` etiketine `data-theme="dark"` ekler ve seçimi `localStorage`'a yazar.
+3. `assets/css/main.css` içinde koyu renk değişkenleri devreye girer; bileşenler `var(--c-bg)`, `var(--c-text)` kullandığı için ayrıca değişmez.
+
 ## 8. Canlı değişiklik alıştırmaları
 
 Her birini savunmadan önce bir kez dene; dosyayı kaydedince site kendini yeniler.
@@ -122,10 +128,11 @@ Her birini savunmadan önce bir kez dene; dosyayı kaydedince site kendini yenil
 | İstek | Nereyi değiştir |
 |---|---|
 | Ücretsiz kargo sınırını 2.000 TL yap | `utils/checkout.ts` → `FREE_SHIPPING_LIMIT = 2000`. Mini sepetteki ilerleme çubuğu ve sepet tutarı kendiliğinden değişir. |
+| Karanlık temanın zemin rengini değiştir | `assets/css/main.css` → `:root[data-theme='dark']` içindeki `--c-bg` |
 | Duyuru şeridine yeni mesaj ekle | `utils/navigation.ts` → `ANNOUNCEMENTS` dizisi |
 | Listede sayfa başına 12 ürün göster | `components/organisms/ProductListing.vue` → `limit: 24` değerini `12` yap |
 | Yeni bir sıralama seçeneği ekle (ör. A–Z) | 4 adım:<br>1. `types/api.ts` → `SortOption` tipine `'name-asc'` ekle.<br>2. `server-api/lib/catalog.ts` → `SORTS` dizisine ve `sortProducts` içine `case 'name-asc'` ekle.<br>3. `utils/productQuery.ts` → `SORTS` ve `SORT_OPTIONS` dizilerine ekle.<br>4. API'yi yeniden başlat. |
-| Birincil düğme rengini değiştir | `assets/css/main.css` → `--c-dark` değişkeni (ya da `components/atoms/AppButton.vue` içindeki `.btn--primary`) |
+| Birincil düğme rengini değiştir | `assets/css/main.css` → `--c-btn` değişkeni; koyu tema için `:root[data-theme='dark']` içindeki `--c-btn` (ya da `components/atoms/AppButton.vue` içindeki `.btn--primary`) |
 | Yeni bir statik sayfa ekle | 3 adım:<br>1. `content/static-pages.ts` dosyasına içerik ekle.<br>2. `pages/` altına `hakkimizda.vue` dosyasının kopyasını yeni adla oluştur.<br>3. `nuxt.config.ts` → `STATIC_ROUTES` listesine yolunu ekle. |
 | Yeni bir API ucu ekle | 2 adım:<br>1. `server-api/routes/content.ts` içine `contentRouter.get('/ornek', …)` ekle.<br>2. Dönüş tipini `types/` altında tanımla. |
 | Ürün kartındaki etiketi (Yeni, Çok Satan) gizle | `components/molecules/ProductCard.vue` → `<AppBadge v-if="product.badge" …>` satırındaki koşulu değiştir |

@@ -242,6 +242,44 @@ Veri çeken her sayfada üç durum vardır:
 
 Herkese açık sayfalarda başlık ve açıklama `usePageSeo` (`useSeoMeta` + canonical) ile verilir. Ürün ve SSS sayfalarında JSON-LD de vardır.
 
+## Ek puan (bonus) maddeleri
+
+| Madde | Durum |
+|---|---|
+| Birim testleri (Vitest) | Var: 51 test (`npm run test`) |
+| Lighthouse performans ≥ 80 | Var: ölçülen beş sayfada telefon 91–98, masaüstü 100 |
+| Karanlık tema | Var: menü düğmesinin yanındaki ay/güneş simgesi |
+| Erişilebilirlik iyileştirmeleri | Klavye odağı, `aria` etiketleri ve "İçeriğe geç" bağlantısı var; ayrı bir denetim yapılmadı |
+| Canlı yayın, çoklu dil | Yapılmadı |
+
+### Lighthouse sonuçları
+
+Ölçüm 23 Aralık 2026'da, üretim derlemesinde (`npm run build`), kendi bilgisayarımızda ve Chrome ile yapıldı. Puanlar bilgisayara ve ölçüme göre birkaç puan değişebilir.
+
+| Sayfa | Telefon (önce) | Telefon | Masaüstü | Erişilebilirlik | En iyi uygulamalar | SEO |
+|---|---|---|---|---|---|---|
+| Ana sayfa | 73 | 96 | 100 | 97 | 100 | 100 |
+| Çok Satanlar (liste) | 91 | 92 | 100 | 99 | 100 | 100 |
+| Ürün sayfası | 91 | 96 | 100 | 100 | 100 | 100 |
+| SSS | 93 | 98 | 100 | 100 | 100 | 100 |
+| Kaykay | 80 | 91 | 100 | 100 | 100 | 100 |
+
+Neler yapıldı:
+- Slayt videosu ve gizli slaytların görselleri sayfa yüklendikten sonra iner; videonun ilk karesi kapak görseli olarak gösterilir.
+- İlk ekrandaki görseller öncelikli (`fetchpriority="high"`), ekran dışındakiler `loading="lazy"` ile yüklenir.
+- Barlow Condensed yazı tipi Google Fonts yerine projeden sunulur (`@fontsource/barlow-condensed`).
+- JS, CSS ve HTML sıkıştırılır (`compressPublicAssets`, `server/plugins/compress-html.ts`); görseller tarayıcıda bir hafta saklanır.
+- Firebase kodu ve diğer sayfaların kodu yalnızca gerektiğinde indirilir.
+
+Yeniden ölçmek için: `npm run build`, `npm run api` ve `node .output/server/index.mjs` çalıştırılır; Chrome'da F12 → Lighthouse açılır. `npm run dev` ile ölçülen puan düşük çıkar, çünkü geliştirme modunda dosyalar küçültülmez.
+
+### Karanlık tema
+
+- Site her zaman açık temayla başlar (orijinali gibi). Seçim tarayıcıda hatırlanır (`vk-theme`).
+- Bütün renkler `assets/css/main.css` içindeki değişkenlerden gelir; `:root[data-theme='dark']` bu değişkenlerin koyu değerlerini verir.
+- Kayıtlı tema ilk boyamadan önce uygulanır (`nuxt.config.ts` içindeki küçük betik), bu yüzden sayfa açılırken beyaz parlama olmaz.
+- Hakkımızda ve Sürdürülebilirlik sayfalarının içeriği kendi renkli zemini olduğu için açık kalır (`.theme-light`).
+
 ## Klasör yapısı
 
 ```
@@ -259,6 +297,7 @@ services/                  Firebase ve demo veri katmanları (ortak sözleşme)
 stores/                    Pinia store'ları
 types/                     paylaşılan TypeScript tipleri (ön yüz + API)
 utils/                     biçimlendirme, doğrulama, URL sorgusu, ödeme hesapları
+server/plugins/            HTML sıkıştırma (Nitro eklentisi)
 server-api/                Express API, örnek JSON veriler, fotoğraf kataloğu (photos.json)
 scripts/                   veri aktarma betiği, Firebase .env ve örnek veri betikleri
 tests/                     Vitest testleri

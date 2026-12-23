@@ -323,6 +323,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Çıktı:** Başlığın sağında "Yeni ekle" düğmesi, adres yoksa siyah "Adres bulunmamaktadır" kutusu. Form `?ekle=1` adresiyle açılır; geri tuşu, "İptal et" ve menü bağlantısı listeye döner. Hesap menüsü footer'a kadar iner.
 - **Kontrol:** Testler, tip kontrolü ve derleme geçti; derlenmiş site demo modunda masaüstü ve telefon genişliğinde denendi.
 
+### 37. Ek puan: Lighthouse ve karanlık tema
+
+- **Amaç:** Gereksinim belgesindeki bonus maddelerinden Lighthouse performans ≥ 80 ve karanlık temayı eklemek.
+- **Lighthouse:** Önce mevcut hâl ölçüldü (telefon: ana sayfa 73, Kaykay 80). Video ve gizli slaytlar sonraya bırakıldı, videolara kapak görseli eklendi, yazı tipi projeden sunuldu, dosyalar sıkıştırıldı, gereksiz ön indirmeler kapatıldı. Sonuç: telefon 91–98, masaüstü 100 (README'de tablo).
+- **Karanlık tema:** Bileşenlerdeki sabit renkler `assets/css/main.css` içindeki değişkenlere bağlandı; birbirine çok yakın gri tonları tek değişkende birleştirildi. Başlığa ay/güneş düğmesi eklendi.
+- **Bulunan hatalar:** HTML sıkıştırması 404 sayfasını boş gösteriyordu, hata sayfası sıkıştırma dışında bırakıldı. Koyu temada büyütülmüş ürün görselinin düğmeleri görünmüyordu, düzeltildi. SSS sayfasında başlık ilk satırın üstüne biniyordu (iki temada da), düzeltildi.
+- **Kontrol:** Vitest 51/51, tip kontrolü ve derleme geçti. 32 sayfa koyu temada ekran görüntüsü ve axe renk karşıtlığı denetimiyle kontrol edildi (hata yok); filtre, arama, hızlı bakış, menü ve beden tablosu ayrıca açıldı.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -356,6 +364,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "orijinalde arama kısmı bu böyle yap birebir aynı" | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
 | Nuxt sürümü | "orijinal kısım böyle yap adreslerim adres ekle kısmı bunlar orijinal halleri birebir aynısını yap" | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
 | Nuxt sürümü | "adreslerim ilk tıklandığında böyle yeni adres ekleye tıklayınca seninki yaptığın sayfa açılacak" | Adreslerim önce listeyi gösteriyor, form "Yeni ekle" ile açılıyor (kayıt 36) |
+| Nuxt sürümü | "hocanın ek puan kısmı varmış onlar neler yapılabilecekleri bana sorup yap" / "karanlık tema ve lighthouse u yap" | Lighthouse puanları yükseltildi, karanlık tema eklendi (kayıt 37) |
 
 ## Öğrencinin kendi kayıtları
 
