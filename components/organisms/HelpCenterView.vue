@@ -741,7 +741,7 @@ watch(
 }
 
 .help__topics {
-  margin: -60px 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
