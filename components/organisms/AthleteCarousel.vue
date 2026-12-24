@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Organism: yatay kaydırmalı sporcu kartları.
-// Sporcunun Instagram hesabı varsa kart o hesabı yeni sekmede açar; yoksa sporcu sayfasını açar.
+// Kart, sporcunun Instagram hesabını yeni sekmede açar.
 // variant: 'default' (Kaykay/BMX: sağ üstte yuvarlak oklar), 'bleed' (Snow: kenardan kenara, oklar iki yanda),
 // 'edge' (Sörf: kartlar sol kenardan başlar). columns: ekranda yan yana tam görünen kart sayısı.
 import type { AthleteCarouselSection } from '~/types'
@@ -59,9 +59,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
     <div class="athletes__viewport">
       <ul ref="track" class="athletes__track" tabindex="0" :aria-label="section.title" @scroll.passive="updateArrows">
-        <li v-for="athlete in section.items" :key="athlete.to" class="athletes__item" :class="{ 'athletes__item--cols': section.columns }" :style="itemStyle">
+        <li v-for="athlete in section.items" :key="athlete.instagram" class="athletes__item" :class="{ 'athletes__item--cols': section.columns }" :style="itemStyle">
           <a
-            v-if="athlete.instagram"
             :href="athlete.instagram"
             target="_blank"
             rel="noopener noreferrer"
@@ -72,11 +71,6 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
             <span v-else class="athlete-card__img athlete-card__slot" aria-hidden="true"></span>
             <span v-if="athlete.name" class="athlete-card__name">{{ athlete.name }}</span>
           </a>
-          <NuxtLink v-else :to="athlete.to" class="athlete-card" :aria-label="athlete.label">
-            <img v-if="athlete.image" class="athlete-card__img" :src="athlete.image" alt="" loading="lazy" draggable="false" />
-            <span v-else class="athlete-card__img athlete-card__slot" aria-hidden="true"></span>
-            <span v-if="athlete.name" class="athlete-card__name">{{ athlete.name }}</span>
-          </NuxtLink>
         </li>
       </ul>
 

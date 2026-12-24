@@ -4,7 +4,7 @@
 import { ABOUT, aboutImg } from '~/content/about'
 
 usePageSeo({
-  title: ABOUT.title,
+  title: 'Vans Hakkında: Off The Wall Hikâyesi',
   description: 'Off The Wall - Since 1966: Vans’ın 1966’dan bugüne yıl yıl hikâyesi.',
   type: 'article',
   image: aboutImg('vans-logo-2.webp')

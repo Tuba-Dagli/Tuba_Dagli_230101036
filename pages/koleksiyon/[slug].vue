@@ -20,7 +20,7 @@ const crumbs = computed(() =>
 )
 
 usePageSeo(() => ({
-  title: collection.value?.title ?? 'Ürünler',
+  title: collection.value?.seoTitle ?? 'Ürünler',
   description: collection.value ? `${collection.value.title}: ${collection.value.productCount} ürün.` : 'Ürün listesi'
 }))
 </script>
@@ -38,6 +38,6 @@ usePageSeo(() => ({
 
 <style scoped>
 .collection__crumbs {
-  padding: 12px var(--page-pad) 0;
+  padding: 32px var(--page-pad) 0;
 }
 </style>

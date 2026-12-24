@@ -96,9 +96,8 @@ export interface Athlete {
   name: string
   label: string
   image: string | null
-  /** Sporcunun Instagram hesabı (yeni sekmede açılır); yoksa sporcu sayfası açılır */
-  instagram: string | null
-  to: string
+  /** Sporcunun Instagram hesabı (yeni sekmede açılır) */
+  instagram: string
 }
 
 export interface AthleteCarouselSection extends SectionBase {
@@ -189,6 +188,8 @@ export type ContentSection =
 export interface ContentPage {
   slug: string
   title: string
+  /** Tarayıcı sekmesindeki başlık */
+  seoTitle: string
   breadcrumb: Array<{ label: string; to: string | null }>
   sections: ContentSection[]
 }

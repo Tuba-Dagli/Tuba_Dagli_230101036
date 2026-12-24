@@ -16,6 +16,8 @@ export interface Campaign {
 export interface Collection {
   slug: string
   title: string
+  /** Tarayıcı sekmesindeki başlık */
+  seoTitle: string
   breadcrumb: Array<{ label: string; to: string | null }>
   productIds: string[]
   /** Hedef sitede görünen toplam ürün sayısı (biliniyorsa) */

@@ -13,6 +13,10 @@ watch(
     imageFailed.value = false
   }
 )
+// Video: orijinaldeki gibi alt ortada ilerleme çubuğu, sağ altta duraklat düğmesi
+const paused = ref(false)
+const playing = ref(false)
+const progress = ref(0)
 const style = computed(() => (props.section.aspect ? { aspectRatio: props.section.aspect } : undefined))
 </script>
 
@@ -29,6 +33,9 @@ const style = computed(() => (props.section.aspect ? { aspectRatio: props.sectio
       :src="section.video"
       :poster="section.poster ?? ''"
       :label="section.alt"
+      :playing="!paused"
+      @state="playing = $event"
+      @progress="progress = $event"
     />
     <img
       v-else-if="section.image && !imageFailed"
@@ -56,6 +63,13 @@ const style = computed(() => (props.section.aspect ? { aspectRatio: props.sectio
       <span v-for="line in section.credit" :key="line">{{ line }}</span>
     </p>
 
+    <template v-if="section.video">
+      <span class="page-hero__progress" aria-hidden="true"><span :style="{ transform: `scaleX(${progress})` }"></span></span>
+      <button type="button" class="page-hero__toggle" :aria-label="playing ? 'Videoyu duraklat' : 'Videoyu oynat'" @click="paused = playing">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path :d="playing ? 'M9 6v12M15 6v12' : 'M8 5l11 7-11 7z'" /></svg>
+      </button>
+    </template>
+
     <!-- Kahramanın tamamını kaplayan bağlantı -->
     <NuxtLink v-if="section.to" :to="section.to" class="page-hero__link" :aria-label="section.title" tabindex="-1" />
   </section>
@@ -67,7 +81,6 @@ const style = computed(() => (props.section.aspect ? { aspectRatio: props.sectio
   overflow: hidden;
   width: 100%;
   aspect-ratio: 16 / 9;
-  max-height: calc(100svh - 132px);
   min-height: 336px;
   color: #fff;
   background: #d9d6d1;
@@ -148,6 +161,50 @@ const style = computed(() => (props.section.aspect ? { aspectRatio: props.sectio
 
 .page-hero__cta:hover {
   opacity: 0.85;
+}
+
+.page-hero__progress {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  z-index: 1;
+  width: 40px;
+  height: 5px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 3px;
+  transform: translateX(-50%);
+}
+
+.page-hero__progress span {
+  display: block;
+  height: 100%;
+  background: #fff;
+  transform-origin: left center;
+}
+
+.page-hero__toggle {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: #222;
+  background: rgba(255, 255, 255, 0.85);
+  border: 0;
+  border-radius: 50%;
+}
+
+.page-hero__toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 2;
 }
 
 /* ---- Sağda, dikeyde ortalı başlık + buton (ör. Snow) ---- */

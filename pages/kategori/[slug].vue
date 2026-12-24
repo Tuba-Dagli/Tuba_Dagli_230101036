@@ -42,6 +42,6 @@ usePageSeo(() => ({
 
 <style scoped>
 .category__top {
-  padding: 12px var(--page-pad) 0;
+  padding: 32px var(--page-pad) 0;
 }
 </style>

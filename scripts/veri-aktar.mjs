@@ -129,6 +129,8 @@ export function routeForView(view, param = null) {
   if (view === 'bilgi') return `/bilgi/${param ?? 'iletisim'}`
   if (view === 'sozlesmeler') return param ? `/sozlesmeler/${param}` : '/sozlesmeler'
   if (STATIC_VIEWS[view]) return STATIC_VIEWS[view]
+  // Orijinalde "Skate Klasikleri" ayrı bir sayfa değildir, kaykay ürünlerinin listesini açar
+  if (view === 'kaykay-skate-klasikleri') return '/koleksiyon/skate-koleksiyonu'
   if (pageIds.has(view)) return `/koleksiyon/${view}`
   // Bölüm bölüm kurulan içerik sayfaları (Kaykay, BMX, Snow, Sörf ve bunların alt sayfaları)
   if (CONTENT_PAGES[view]) return `/spor/${view}`
@@ -197,7 +199,7 @@ const products = allProducts.map((p, index) => {
     images,
     shape: shapeOf(p),
     palette: { primary: colorHex(color), secondary: '#f2efe8', sole: '#f2efe8', pattern: /dama|check/i.test(color) ? 'checker' : 'plain' },
-    badge: BADGES.has(p.badge) ? p.badge : bestSellers.has(p.id) ? 'Çok Satan' : null,
+    badge: BADGES.has(p.badge) ? p.badge : null,
     description: describeProduct(p),
     features: p.features ?? [],
     material: '',
@@ -268,13 +270,47 @@ const categories = TOP.flatMap(([slug, name, image]) => [
 
 // ---- koleksiyonlar ----
 const known = new Set(products.map((product) => product.id))
+// Orijinal sitedeki sayfa yollarında "Anasayfa"dan sonra gelen ara başlıklar
+const ALL_PRODUCTS = { label: 'Tüm Ürünler', to: '/koleksiyon/tum-urunler' }
+const FEATURED = { label: 'Öne Çıkanlar', to: null }
+const PARENT_CRUMB = {
+  'Yeni Gelenler': FEATURED,
+  'Çok Satanlar': FEATURED,
+  'Vans Premium': FEATURED,
+  Ayakkabılar: ALL_PRODUCTS,
+  Giyim: ALL_PRODUCTS,
+  Aksesuarlar: ALL_PRODUCTS
+}
+function breadcrumbOf(page) {
+  const [home, first, ...rest] = (page.breadcrumb ?? [{ label: 'Anasayfa', view: 'home' }, { label: page.title }]).map((crumb) => ({
+    label: crumb.label,
+    to: routeForView(crumb.view)
+  }))
+  const parent = PARENT_CRUMB[first.label]
+  // Ayakkabı modelleri (Old Skool, Authentic …) orijinalde "Classics" altındadır
+  const model = first.label === 'Ayakkabılar' && rest.length ? [{ label: 'Classics', to: '/koleksiyon/core-classics' }] : []
+  return [home, ...(parent ? [parent] : []), first, ...model, ...rest]
+}
+// Orijinal sitedeki sekme başlıkları (sayfa başlığından farklı olanlar)
+const SEO_TITLES = {
+  'cok-satanlar': 'Çok Satan Ayakkabı, Giyim ve Aksesuar',
+  'yeni-gelenler': 'Yeni Gelen Ayakkabı, Giyim ve Aksesuar',
+  'yeni-gelen-ayakkabilar': 'Yeni Gelen Ayakkabı Modelleri',
+  outlet: 'Outlet: İndirimli Ayakkabı, Giyim ve Aksesuar',
+  'vans-premium': 'Premium Ayakkabı, Giyim ve Aksesuar',
+  giyim: 'Giyim Modelleri ve Koleksiyonları',
+  'old-skool': 'Old Skool Ayakkabı Modelleri',
+  kadin: 'Kadın Ayakkabı, Giyim ve Aksesuar',
+  kaykay: 'Skate Dünyası, Sporcular ve Rowan Z3',
+  bmx: 'BMX Dünyası ve Proof WaffleCup',
+  snow: 'Snowboard Koleksiyonu',
+  sorf: 'Sörf Dünyası ve UltraRange 2.0'
+}
 const collections = pages.map((page) => ({
   slug: page.id,
   title: page.title,
-  breadcrumb: (page.breadcrumb ?? [{ label: 'Anasayfa', view: 'home' }, { label: page.title }]).map((crumb) => ({
-    label: crumb.label,
-    to: routeForView(crumb.view)
-  })),
+  seoTitle: SEO_TITLES[page.id] ?? page.title,
+  breadcrumb: breadcrumbOf(page),
   productIds: (pageIds.get(page.id) ?? []).filter((id) => known.has(id)),
   totalCount: page.totalCount ?? null
 }))
@@ -377,8 +413,7 @@ function convertSection(section) {
           name: athlete.name ?? '',
           label: athlete.label,
           image: athlete.image ?? null,
-          instagram: athlete.instagram ?? null,
-          to: routeForView(athlete.view) ?? '/'
+          instagram: athlete.instagram
         }))
       }
     case 'product-shelf':
@@ -425,9 +460,11 @@ function convertSection(section) {
   }
 }
 
-const contentPages = Object.entries(CONTENT_PAGES).map(([slug, page]) => ({
+// Bölümü olmayan kayıtlar (sporcular, Skate Klasikleri) orijinalde sayfa değildir, aktarılmaz
+const contentPages = Object.entries(CONTENT_PAGES).filter(([, page]) => page.sections.length).map(([slug, page]) => ({
   slug,
   title: page.title,
+  seoTitle: SEO_TITLES[slug] ?? page.title,
   breadcrumb: (page.breadcrumb ?? [{ label: 'Anasayfa', view: 'home' }, { label: page.title }]).map((crumb) => ({
     label: crumb.label,
     to: routeForView(crumb.view)

@@ -2,6 +2,7 @@
   {
     "slug": "kaykay",
     "title": "Kaykay",
+    "seoTitle": "Skate Dünyası, Sporcular ve Rowan Z3",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -72,7 +73,7 @@
         "type": "video-banner",
         "title": "Skate Klasikleri",
         "cta": "Alışverişe Başla",
-        "to": "/spor/kaykay-skate-klasikleri",
+        "to": "/koleksiyon/skate-koleksiyonu",
         "videos": [
           {
             "src": "/videos/kaykay/05-skate-klasikleri.mp4",
@@ -94,57 +95,49 @@
             "name": "Zion Wright",
             "label": "Zion Wright",
             "image": "/images/kaykay/sporcular/01-sporcu.avif",
-            "instagram": "https://www.instagram.com/zionwright/",
-            "to": "/spor/kaykay-sporcu-1"
+            "instagram": "https://www.instagram.com/zionwright/"
           },
           {
             "name": "Arisa Trew",
             "label": "Arisa Trew",
             "image": "/images/kaykay/sporcular/02-sporcu.avif",
-            "instagram": "https://www.instagram.com/arisa_trew/",
-            "to": "/spor/kaykay-sporcu-2"
+            "instagram": "https://www.instagram.com/arisa_trew/"
           },
           {
             "name": "Basral Graito",
             "label": "Basral Graito",
             "image": "/images/kaykay/sporcular/03-sporcu.avif",
-            "instagram": "https://www.instagram.com/basralgraito/",
-            "to": "/spor/kaykay-sporcu-3"
+            "instagram": "https://www.instagram.com/basralgraito/"
           },
           {
             "name": "Curren Caples",
             "label": "Curren Caples",
             "image": "/images/kaykay/sporcular/04-sporcu.avif",
-            "instagram": "https://www.instagram.com/currencaples/",
-            "to": "/spor/kaykay-sporcu-4"
+            "instagram": "https://www.instagram.com/currencaples/"
           },
           {
             "name": "Anthony Van Engelen",
             "label": "Anthony Van Engelen",
             "image": "/images/kaykay/sporcular/05-sporcu.avif",
-            "instagram": "https://www.instagram.com/ave/",
-            "to": "/spor/kaykay-sporcu-5"
+            "instagram": "https://www.instagram.com/ave/"
           },
           {
             "name": "Nelly Morville",
             "label": "Nelly Morville",
             "image": "/images/kaykay/sporcular/06-sporcu.avif",
-            "instagram": "https://www.instagram.com/n3ls0n___/",
-            "to": "/spor/kaykay-sporcu-6"
+            "instagram": "https://www.instagram.com/n3ls0n___/"
           },
           {
             "name": "Etienne Gagné",
             "label": "Etienne Gagné",
             "image": "/images/kaykay/sporcular/07-sporcu.avif",
-            "instagram": "https://www.instagram.com/etiennnnnnnne/",
-            "to": "/spor/kaykay-sporcu-7"
+            "instagram": "https://www.instagram.com/etiennnnnnnne/"
           },
           {
             "name": "Pedro Delfino",
             "label": "Pedro Delfino",
             "image": "/images/kaykay/sporcular/08-sporcu.avif",
-            "instagram": "https://www.instagram.com/_pedrodelfino66/",
-            "to": "/spor/kaykay-sporcu-8"
+            "instagram": "https://www.instagram.com/_pedrodelfino66/"
           }
         ]
       },
@@ -170,215 +163,9 @@
     ]
   },
   {
-    "slug": "kaykay-skate-klasikleri",
-    "title": "Skate Klasikleri",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Skate Klasikleri",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-1",
-    "title": "Zion Wright",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Zion Wright",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-2",
-    "title": "Arisa Trew",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Arisa Trew",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-3",
-    "title": "Basral Graito",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Basral Graito",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-4",
-    "title": "Curren Caples",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Curren Caples",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-5",
-    "title": "Anthony Van Engelen",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Anthony Van Engelen",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-6",
-    "title": "Nelly Morville",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Nelly Morville",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-7",
-    "title": "Etienne Gagné",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Etienne Gagné",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "kaykay-sporcu-8",
-    "title": "Pedro Delfino",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Kaykay",
-        "to": "/spor/kaykay"
-      },
-      {
-        "label": "Pedro Delfino",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
     "slug": "bmx",
     "title": "BMX",
+    "seoTitle": "BMX Dünyası ve Proof WaffleCup",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -422,22 +209,19 @@
             "name": "Kevin Peraza",
             "label": "Kevin Peraza",
             "image": "/images/bmx/sporcular/01-sporcu.avif",
-            "instagram": "https://www.instagram.com/kevinperaza/",
-            "to": "/spor/bmx-sporcu-1"
+            "instagram": "https://www.instagram.com/kevinperaza/"
           },
           {
             "name": "Perris Benegas",
             "label": "Perris Benegas",
             "image": "/images/bmx/sporcular/02-sporcu.avif",
-            "instagram": "https://www.instagram.com/perrisbenegas/",
-            "to": "/spor/bmx-sporcu-2"
+            "instagram": "https://www.instagram.com/perrisbenegas/"
           },
           {
             "name": "Courage Adams",
             "label": "Courage Adams",
             "image": "/images/bmx/sporcular/03-sporcu.avif",
-            "instagram": "https://www.instagram.com/courageadams/",
-            "to": "/spor/bmx-sporcu-3"
+            "instagram": "https://www.instagram.com/courageadams/"
           }
         ]
       },
@@ -473,77 +257,9 @@
     ]
   },
   {
-    "slug": "bmx-sporcu-1",
-    "title": "Kevin Peraza",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "BMX",
-        "to": "/spor/bmx"
-      },
-      {
-        "label": "Kevin Peraza",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "bmx-sporcu-2",
-    "title": "Perris Benegas",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "BMX",
-        "to": "/spor/bmx"
-      },
-      {
-        "label": "Perris Benegas",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "bmx-sporcu-3",
-    "title": "Courage Adams",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "BMX",
-        "to": "/spor/bmx"
-      },
-      {
-        "label": "Courage Adams",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
     "slug": "snow",
     "title": "Snow",
+    "seoTitle": "Snowboard Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -765,43 +481,37 @@
             "name": "Mia Brookes",
             "label": "Mia Brookes",
             "image": "/images/snow/sporcular/01-sporcu.avif",
-            "instagram": "https://www.instagram.com/mia_brookes/",
-            "to": "/spor/snow-sporcu-1"
+            "instagram": "https://www.instagram.com/mia_brookes/"
           },
           {
             "name": "Rene Rinnekangas",
             "label": "Rene Rinnekangas",
             "image": "/images/snow/sporcular/02-sporcu.avif",
-            "instagram": "https://www.instagram.com/renerinnekangas/",
-            "to": "/spor/snow-sporcu-2"
+            "instagram": "https://www.instagram.com/renerinnekangas/"
           },
           {
             "name": "Jill Perkins",
             "label": "Jill Perkins",
             "image": "/images/snow/sporcular/03-sporcu.avif",
-            "instagram": "https://www.instagram.com/jill_perkins/",
-            "to": "/spor/snow-sporcu-3"
+            "instagram": "https://www.instagram.com/jill_perkins/"
           },
           {
             "name": "Benny Urban",
             "label": "Benny Urban",
             "image": "/images/snow/sporcular/04-sporcu.avif",
-            "instagram": "https://www.instagram.com/b_urbs/",
-            "to": "/spor/snow-sporcu-4"
+            "instagram": "https://www.instagram.com/b_urbs/"
           },
           {
             "name": "Jake Kuzyk",
             "label": "Jake Kuzyk",
             "image": "/images/snow/sporcular/05-sporcu.avif",
-            "instagram": "https://www.instagram.com/jakekuzyk/",
-            "to": "/spor/snow-sporcu-5"
+            "instagram": "https://www.instagram.com/jakekuzyk/"
           },
           {
             "name": "Ivika Jurgenson",
             "label": "Ivika Jurgenson",
             "image": "/images/snow/sporcular/06-sporcu.avif",
-            "instagram": "https://www.instagram.com/ivikajuergenson/",
-            "to": "/spor/snow-sporcu-6"
+            "instagram": "https://www.instagram.com/ivikajuergenson/"
           }
         ]
       },
@@ -824,146 +534,9 @@
     ]
   },
   {
-    "slug": "snow-sporcu-1",
-    "title": "Mia Brookes",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Mia Brookes",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "snow-sporcu-2",
-    "title": "Rene Rinnekangas",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Rene Rinnekangas",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "snow-sporcu-3",
-    "title": "Jill Perkins",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Jill Perkins",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "snow-sporcu-4",
-    "title": "Benny Urban",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Benny Urban",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "snow-sporcu-5",
-    "title": "Jake Kuzyk",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Jake Kuzyk",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "snow-sporcu-6",
-    "title": "Ivika Jurgenson",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Snow",
-        "to": "/spor/snow"
-      },
-      {
-        "label": "Ivika Jurgenson",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
     "slug": "sorf",
     "title": "Sörf",
+    "seoTitle": "Sörf Dünyası ve UltraRange 2.0",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1064,124 +637,28 @@
             "name": "Holly Wawn",
             "label": "Holly Wawn",
             "image": "/images/surf/sporcular/01-sporcu.avif",
-            "instagram": "https://www.instagram.com/hollywawn/",
-            "to": "/spor/sorf-sporcu-1"
+            "instagram": "https://www.instagram.com/hollywawn/"
           },
           {
             "name": "Grant Noble",
             "label": "Grant Noble",
             "image": "/images/surf/sporcular/02-sporcu.avif",
-            "instagram": "https://www.instagram.com/grantnoble_/",
-            "to": "/spor/sorf-sporcu-2"
+            "instagram": "https://www.instagram.com/grantnoble_/"
           },
           {
             "name": "Chelsea Woody",
             "label": "Chelsea Woody",
             "image": "/images/surf/sporcular/03-sporcu.avif",
-            "instagram": "https://www.instagram.com/chel.bythe.sea/",
-            "to": "/spor/sorf-sporcu-3"
+            "instagram": "https://www.instagram.com/chel.bythe.sea/"
           },
           {
             "name": "Pua Desoto",
             "label": "Pua Desoto",
             "image": "/images/surf/sporcular/04-sporcu.avif",
-            "instagram": "https://www.instagram.com/puadesoto/",
-            "to": "/spor/sorf-sporcu-4"
+            "instagram": "https://www.instagram.com/puadesoto/"
           }
         ]
       }
     ]
-  },
-  {
-    "slug": "sorf-sporcu-1",
-    "title": "Holly Wawn",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Sörf",
-        "to": "/spor/sorf"
-      },
-      {
-        "label": "Holly Wawn",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "sorf-sporcu-2",
-    "title": "Grant Noble",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Sörf",
-        "to": "/spor/sorf"
-      },
-      {
-        "label": "Grant Noble",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "sorf-sporcu-3",
-    "title": "Chelsea Woody",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Sörf",
-        "to": "/spor/sorf"
-      },
-      {
-        "label": "Chelsea Woody",
-        "to": null
-      }
-    ],
-    "sections": []
-  },
-  {
-    "slug": "sorf-sporcu-4",
-    "title": "Pua Desoto",
-    "breadcrumb": [
-      {
-        "label": "Anasayfa",
-        "to": "/"
-      },
-      {
-        "label": "Aksiyon Sporları",
-        "to": null
-      },
-      {
-        "label": "Sörf",
-        "to": "/spor/sorf"
-      },
-      {
-        "label": "Pua Desoto",
-        "to": null
-      }
-    ],
-    "sections": []
   }
 ]

@@ -32,8 +32,6 @@ function linksOf(section: ContentSection): string[] {
       return [...section.links.map((item) => item.to), ...section.cards.map((item) => item.to)]
     case 'video-banner':
       return [section.to]
-    case 'athlete-carousel':
-      return section.items.filter((item) => !item.instagram).map((item) => item.to)
     case 'media-trio':
       return section.items.flatMap((item) => (item.to ? [item.to] : []))
     case 'model-cards':
@@ -49,6 +47,16 @@ describe('aksiyon sporu sayfaları', () => {
       const page = db.contentPages.find((item) => item.slug === slug)
       expect(page?.sections.length).toBeGreaterThan(3)
       expect(page?.sections[0]?.type).toBe('hero')
+    }
+  })
+
+  it('içeriksiz sayfa yoktur ve her sporcu kartı Instagram hesabına gider', () => {
+    for (const page of db.contentPages) {
+      expect(page.sections.length, page.slug).toBeGreaterThan(0)
+      for (const section of page.sections) {
+        if (section.type !== 'athlete-carousel') continue
+        for (const athlete of section.items) expect(athlete.instagram, athlete.label).toMatch(/^https:\/\/www\.instagram\.com\//)
+      }
     }
   })
 

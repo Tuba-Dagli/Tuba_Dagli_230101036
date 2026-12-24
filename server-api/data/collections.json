@@ -2,6 +2,7 @@
   {
     "slug": "kisa-hazir",
     "title": "MTE Koleksiyonu",
+    "seoTitle": "MTE Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -68,6 +69,7 @@
   {
     "slug": "kpop-demon-hunters",
     "title": "KPop Demon Hunters",
+    "seoTitle": "KPop Demon Hunters",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -102,6 +104,7 @@
   {
     "slug": "vansza",
     "title": "VANSZA",
+    "seoTitle": "VANSZA",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -135,6 +138,7 @@
   {
     "slug": "pringle-of-scotland",
     "title": "Pringle of Scotland x Vans",
+    "seoTitle": "Pringle of Scotland x Vans",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -169,6 +173,7 @@
   {
     "slug": "aod-slam-jam",
     "title": "A.O.D. by Slam Jam",
+    "seoTitle": "A.O.D. by Slam Jam",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -204,6 +209,7 @@
   {
     "slug": "music-t-shirts",
     "title": "Music T-Shirts",
+    "seoTitle": "Music T-Shirts",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -239,6 +245,7 @@
   {
     "slug": "rowan-koleksiyonu",
     "title": "Rowan Koleksiyonu",
+    "seoTitle": "Rowan Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -271,6 +278,7 @@
   {
     "slug": "kaykay-skate-rowan-z3",
     "title": "Skate Rowan Z3",
+    "seoTitle": "Skate Rowan Z3",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -303,6 +311,7 @@
   {
     "slug": "skate-koleksiyonu",
     "title": "Skate Koleksiyonu",
+    "seoTitle": "Skate Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -366,6 +375,7 @@
   {
     "slug": "kaykay-skate-half-cab-wafflecup",
     "title": "Skate Half Cab",
+    "seoTitle": "Skate Half Cab",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -400,6 +410,7 @@
   {
     "slug": "kaykay-skate-era-wafflecup",
     "title": "Skate Era",
+    "seoTitle": "Skate Era",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -439,6 +450,7 @@
   {
     "slug": "bmx-proof-wafflecup",
     "title": "Yeni BMX Proof WaffleCup",
+    "seoTitle": "Yeni BMX Proof WaffleCup",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -463,6 +475,7 @@
   {
     "slug": "bmx-koleksiyonu",
     "title": "BMX Koleksiyonu",
+    "seoTitle": "BMX Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -497,6 +510,7 @@
   {
     "slug": "snowboard-koleksiyonu",
     "title": "Snowboard Koleksiyonu",
+    "seoTitle": "Snowboard Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -531,6 +545,7 @@
   {
     "slug": "snow-kadin-koleksiyonu",
     "title": "Kadın Koleksiyonu",
+    "seoTitle": "Kadın Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -564,6 +579,7 @@
   {
     "slug": "progress-snowboard-botu",
     "title": "Progress Snowboard Botu",
+    "seoTitle": "Progress Snowboard Botu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -588,6 +604,7 @@
   {
     "slug": "snow-erkek-koleksiyonu",
     "title": "Erkek Koleksiyonu",
+    "seoTitle": "Erkek Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -621,6 +638,7 @@
   {
     "slug": "super-standard-snowboard-botu",
     "title": "Super Standard Snowboard Botu",
+    "seoTitle": "Super Standard Snowboard Botu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -645,6 +663,7 @@
   {
     "slug": "snow-model-aura",
     "title": "Aura",
+    "seoTitle": "Aura",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -672,6 +691,7 @@
   {
     "slug": "snow-model-hi-standard",
     "title": "Hi-Standard",
+    "seoTitle": "Hi-Standard",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -698,6 +718,7 @@
   {
     "slug": "snow-model-encore",
     "title": "Encore",
+    "seoTitle": "Encore",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -726,6 +747,7 @@
   {
     "slug": "snow-model-invado",
     "title": "Invado",
+    "seoTitle": "Invado",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -753,6 +775,7 @@
   {
     "slug": "sorf-koleksiyonu",
     "title": "Sörf Koleksiyonu",
+    "seoTitle": "Sörf Koleksiyonu",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -790,6 +813,7 @@
   {
     "slug": "sorf-sortlar",
     "title": "Şortlar",
+    "seoTitle": "Şortlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -827,6 +851,7 @@
   {
     "slug": "sorf-sandalet-ve-terlik",
     "title": "Sandalet ve Terlik",
+    "seoTitle": "Sandalet ve Terlik",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -862,6 +887,7 @@
   {
     "slug": "sorf-crosspath-xc",
     "title": "Crosspath XC",
+    "seoTitle": "Crosspath XC",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -899,6 +925,7 @@
   {
     "slug": "sorf-crosspath",
     "title": "Crosspath",
+    "seoTitle": "Crosspath",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -935,6 +962,7 @@
   {
     "slug": "sorf-ultrarange",
     "title": "UltraRange",
+    "seoTitle": "UltraRange",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -984,6 +1012,7 @@
   {
     "slug": "sorf-ultrarange-2-0",
     "title": "UltraRange™ 2.0",
+    "seoTitle": "UltraRange™ 2.0",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1029,6 +1058,7 @@
   {
     "slug": "kaykay-yeni-gelenler",
     "title": "Yeni Gelenler",
+    "seoTitle": "Yeni Gelenler",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1070,10 +1100,15 @@
   {
     "slug": "cok-satan-ayakkabilar",
     "title": "Çok Satan Ayakkabılar",
+    "seoTitle": "Çok Satan Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Çok Satanlar",
@@ -1106,10 +1141,15 @@
   {
     "slug": "cok-satan-giyim",
     "title": "Çok Satan Giyim",
+    "seoTitle": "Çok Satan Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Çok Satanlar",
@@ -1145,10 +1185,15 @@
   {
     "slug": "cok-satan-aksesuarlar",
     "title": "Çok Satan Aksesuarlar",
+    "seoTitle": "Çok Satan Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Çok Satanlar",
@@ -1184,10 +1229,15 @@
   {
     "slug": "vans-premium",
     "title": "Vans Premium",
+    "seoTitle": "Premium Ayakkabı, Giyim ve Aksesuar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Vans Premium",
@@ -1221,6 +1271,7 @@
   {
     "slug": "kadin-outlet",
     "title": "Kadın Outlet",
+    "seoTitle": "Kadın Outlet",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1306,6 +1357,7 @@
   {
     "slug": "erkek-outlet",
     "title": "Erkek Outlet",
+    "seoTitle": "Erkek Outlet",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1395,6 +1447,7 @@
   {
     "slug": "cocuk-outlet",
     "title": "Çocuk Outlet",
+    "seoTitle": "Çocuk Outlet",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -1502,10 +1555,15 @@
   {
     "slug": "yeni-gelenler",
     "title": "Yeni Gelenler",
+    "seoTitle": "Yeni Gelen Ayakkabı, Giyim ve Aksesuar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Yeni Gelenler",
@@ -1781,10 +1839,15 @@
   {
     "slug": "yeni-gelen-ayakkabilar",
     "title": "Yeni Gelen Ayakkabılar",
+    "seoTitle": "Yeni Gelen Ayakkabı Modelleri",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Yeni Gelenler",
@@ -1933,10 +1996,15 @@
   {
     "slug": "yeni-gelen-giyim",
     "title": "Yeni Gelen Giyim",
+    "seoTitle": "Yeni Gelen Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Yeni Gelenler",
@@ -2056,10 +2124,15 @@
   {
     "slug": "yeni-gelen-aksesuarlar",
     "title": "Yeni Gelen Aksesuarlar",
+    "seoTitle": "Yeni Gelen Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Yeni Gelenler",
@@ -2106,10 +2179,15 @@
   {
     "slug": "cok-satanlar",
     "title": "Çok Satanlar",
+    "seoTitle": "Çok Satan Ayakkabı, Giyim ve Aksesuar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Öne Çıkanlar",
+        "to": null
       },
       {
         "label": "Çok Satanlar",
@@ -2183,6 +2261,7 @@
   {
     "slug": "outlet",
     "title": "Outlet",
+    "seoTitle": "Outlet: İndirimli Ayakkabı, Giyim ve Aksesuar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -2400,14 +2479,23 @@
   {
     "slug": "old-skool",
     "title": "Old Skool",
+    "seoTitle": "Old Skool Ayakkabı Modelleri",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Old Skool",
@@ -2467,14 +2555,23 @@
   {
     "slug": "authentic",
     "title": "Authentic",
+    "seoTitle": "Authentic",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Authentic",
@@ -2524,14 +2621,23 @@
   {
     "slug": "sk8-hi",
     "title": "Sk8-Hi",
+    "seoTitle": "Sk8-Hi",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Sk8-Hi",
@@ -2555,14 +2661,23 @@
   {
     "slug": "slip-on",
     "title": "Slip-On",
+    "seoTitle": "Slip-On",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Slip-On",
@@ -2595,14 +2710,23 @@
   {
     "slug": "era",
     "title": "Era",
+    "seoTitle": "Era",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Era",
@@ -2630,14 +2754,23 @@
   {
     "slug": "knu-skool",
     "title": "Knu Skool",
+    "seoTitle": "Knu Skool",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
       },
       {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
+      },
+      {
         "label": "Ayakkabılar",
         "to": null
+      },
+      {
+        "label": "Classics",
+        "to": "/koleksiyon/core-classics"
       },
       {
         "label": "Knu Skool",
@@ -2660,10 +2793,15 @@
   {
     "slug": "giyim",
     "title": "Giyim",
+    "seoTitle": "Giyim Modelleri ve Koleksiyonları",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
       },
       {
         "label": "Giyim",
@@ -2868,10 +3006,15 @@
   {
     "slug": "aksesuarlar",
     "title": "Aksesuarlar",
+    "seoTitle": "Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
         "to": "/"
+      },
+      {
+        "label": "Tüm Ürünler",
+        "to": "/koleksiyon/tum-urunler"
       },
       {
         "label": "Aksesuarlar",
@@ -2965,6 +3108,7 @@
   {
     "slug": "kadin-classic",
     "title": "Classic",
+    "seoTitle": "Classic",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3018,6 +3162,7 @@
   {
     "slug": "kadin-kaykay",
     "title": "Kaykay",
+    "seoTitle": "Kaykay",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3084,6 +3229,7 @@
   {
     "slug": "kadin-bilekli",
     "title": "Bilekli Ayakkabılar",
+    "seoTitle": "Bilekli Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3129,6 +3275,7 @@
   {
     "slug": "kadin-bileksiz",
     "title": "Bileksiz Ayakkabılar",
+    "seoTitle": "Bileksiz Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3268,6 +3415,7 @@
   {
     "slug": "kadin-mte",
     "title": "Kadın MTE",
+    "seoTitle": "Kadın MTE",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3334,6 +3482,7 @@
   {
     "slug": "kadin-sandalet-terlik",
     "title": "Sandalet ve Terlik",
+    "seoTitle": "Sandalet ve Terlik",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3368,6 +3517,7 @@
   {
     "slug": "kadin-hoodie-sweatshirt",
     "title": "Hoodie & Sweatshirtler",
+    "seoTitle": "Hoodie & Sweatshirtler",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3408,6 +3558,7 @@
   {
     "slug": "kadin-tshirt-ust-giyim",
     "title": "T-Shirt, Gömlek & Üst Giyim",
+    "seoTitle": "T-Shirt, Gömlek & Üst Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3480,6 +3631,7 @@
   {
     "slug": "kadin-pantolon-jean-sort",
     "title": "Pantolon, Jean & Şort",
+    "seoTitle": "Pantolon, Jean & Şort",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3523,6 +3675,7 @@
   {
     "slug": "kadin-elbise-etek",
     "title": "Elbise & Etek",
+    "seoTitle": "Elbise & Etek",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3555,6 +3708,7 @@
   {
     "slug": "kadin-mont-ceket",
     "title": "Mont & Ceket",
+    "seoTitle": "Mont & Ceket",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3595,6 +3749,7 @@
   {
     "slug": "kadin-giyim",
     "title": "Kadın Giyim",
+    "seoTitle": "Kadın Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3715,6 +3870,7 @@
   {
     "slug": "kadin-canta-sirt-cantasi",
     "title": "Çanta & Sırt Çantası",
+    "seoTitle": "Çanta & Sırt Çantası",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3769,6 +3925,7 @@
   {
     "slug": "kadin-sapka-bere",
     "title": "Şapka & Bere",
+    "seoTitle": "Şapka & Bere",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3809,6 +3966,7 @@
   {
     "slug": "kadin-corap",
     "title": "Çorap",
+    "seoTitle": "Çorap",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3844,6 +4002,7 @@
   {
     "slug": "kadin-diger-aksesuar",
     "title": "Diğer Aksesuarlar",
+    "seoTitle": "Diğer Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3874,6 +4033,7 @@
   {
     "slug": "kadin-aksesuarlar",
     "title": "Kadın Aksesuarlar",
+    "seoTitle": "Kadın Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -3954,6 +4114,7 @@
   {
     "slug": "kadin",
     "title": "Kadın",
+    "seoTitle": "Kadın Ayakkabı, Giyim ve Aksesuar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4281,6 +4442,7 @@
   {
     "slug": "erkek-classics",
     "title": "Classics",
+    "seoTitle": "Classics",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4344,6 +4506,7 @@
   {
     "slug": "erkek-kaykay",
     "title": "Kaykay",
+    "seoTitle": "Kaykay",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4410,6 +4573,7 @@
   {
     "slug": "erkek-bilekli",
     "title": "Bilekli Ayakkabılar",
+    "seoTitle": "Bilekli Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4465,6 +4629,7 @@
   {
     "slug": "erkek-bileksiz",
     "title": "Bileksiz Ayakkabılar",
+    "seoTitle": "Bileksiz Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4610,6 +4775,7 @@
   {
     "slug": "erkek-mte",
     "title": "Erkek MTE",
+    "seoTitle": "Erkek MTE",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4676,6 +4842,7 @@
   {
     "slug": "erkek-sandalet-terlik",
     "title": "Sandalet ve Terlik",
+    "seoTitle": "Sandalet ve Terlik",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4710,6 +4877,7 @@
   {
     "slug": "erkek-ayakkabilar",
     "title": "Erkek Ayakkabılar",
+    "seoTitle": "Erkek Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4890,6 +5058,7 @@
   {
     "slug": "erkek-hoodie-sweatshirt",
     "title": "Hoodie & Sweatshirtler",
+    "seoTitle": "Hoodie & Sweatshirtler",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -4930,6 +5099,7 @@
   {
     "slug": "erkek-tshirt-gomlek",
     "title": "T-Shirt & Gömlek",
+    "seoTitle": "T-Shirt & Gömlek",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5003,6 +5173,7 @@
   {
     "slug": "erkek-pantolon-jean",
     "title": "Pantolon & Jean",
+    "seoTitle": "Pantolon & Jean",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5042,6 +5213,7 @@
   {
     "slug": "erkek-ceket-mont",
     "title": "Ceket & Mont",
+    "seoTitle": "Ceket & Mont",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5085,6 +5257,7 @@
   {
     "slug": "erkek-sort",
     "title": "Şort",
+    "seoTitle": "Şort",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5129,6 +5302,7 @@
   {
     "slug": "erkek-giyim",
     "title": "Erkek Giyim",
+    "seoTitle": "Erkek Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5264,6 +5438,7 @@
   {
     "slug": "erkek",
     "title": "Erkek",
+    "seoTitle": "Erkek",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5608,6 +5783,7 @@
   {
     "slug": "erkek-canta-sirt-cantasi",
     "title": "Çanta & Sırt Çantası",
+    "seoTitle": "Çanta & Sırt Çantası",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5657,6 +5833,7 @@
   {
     "slug": "erkek-sapka-bere",
     "title": "Şapka & Bere",
+    "seoTitle": "Şapka & Bere",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5698,6 +5875,7 @@
   {
     "slug": "erkek-corap",
     "title": "Çorap",
+    "seoTitle": "Çorap",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5733,6 +5911,7 @@
   {
     "slug": "erkek-diger-aksesuar",
     "title": "Diğer Aksesuarlar",
+    "seoTitle": "Diğer Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5762,6 +5941,7 @@
   {
     "slug": "erkek-aksesuarlar",
     "title": "Erkek Aksesuarlar",
+    "seoTitle": "Erkek Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5837,6 +6017,7 @@
   {
     "slug": "cocuk-genc-ayakkabilari",
     "title": "Genç Ayakkabıları (8-14 Yaş)",
+    "seoTitle": "Genç Ayakkabıları (8-14 Yaş)",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5886,6 +6067,7 @@
   {
     "slug": "cocuk-4-8-ayakkabilari",
     "title": "Çocuk Ayakkabıları (4-8 Yaş)",
+    "seoTitle": "Çocuk Ayakkabıları (4-8 Yaş)",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5939,6 +6121,7 @@
   {
     "slug": "cocuk-ilk-adim-ayakkabilari",
     "title": "İlk Adım Ayakkabıları (1-4 Yaş)",
+    "seoTitle": "İlk Adım Ayakkabıları (1-4 Yaş)",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -5982,6 +6165,7 @@
   {
     "slug": "cocuk-bebek-ayakkabilari",
     "title": "Bebek Ayakkabıları (0-1 Yaş)",
+    "seoTitle": "Bebek Ayakkabıları (0-1 Yaş)",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6010,6 +6194,7 @@
   {
     "slug": "cocuk-ayakkabilar",
     "title": "Çocuk Ayakkabıları",
+    "seoTitle": "Çocuk Ayakkabıları",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6104,6 +6289,7 @@
   {
     "slug": "cocuk-giyim",
     "title": "Çocuk Giyim",
+    "seoTitle": "Çocuk Giyim",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6150,6 +6336,7 @@
   {
     "slug": "cocuk-canta-sirt-cantasi",
     "title": "Çanta & Sırt Çantası",
+    "seoTitle": "Çanta & Sırt Çantası",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6189,6 +6376,7 @@
   {
     "slug": "cocuk-sapka-bere",
     "title": "Şapka ve Bere",
+    "seoTitle": "Şapka ve Bere",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6225,6 +6413,7 @@
   {
     "slug": "cocuk-corap",
     "title": "Çorap",
+    "seoTitle": "Çorap",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6253,6 +6442,7 @@
   {
     "slug": "cocuk-diger-aksesuar",
     "title": "Diğer Aksesuarlar",
+    "seoTitle": "Diğer Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6281,6 +6471,7 @@
   {
     "slug": "cocuk-aksesuarlar",
     "title": "Çocuk Aksesuarlar",
+    "seoTitle": "Çocuk Aksesuarlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6333,6 +6524,7 @@
   {
     "slug": "cocuk",
     "title": "Çocuk",
+    "seoTitle": "Çocuk",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6479,6 +6671,7 @@
   {
     "slug": "ozel-koleksiyonlar",
     "title": "Özel Koleksiyonlar",
+    "seoTitle": "Özel Koleksiyonlar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6546,6 +6739,7 @@
   {
     "slug": "ayakkabilar",
     "title": "Ayakkabılar",
+    "seoTitle": "Ayakkabılar",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6807,6 +7001,7 @@
   {
     "slug": "kadin-ayakkabilar",
     "title": "Kadın Ayakkabıları",
+    "seoTitle": "Kadın Ayakkabıları",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -6980,6 +7175,7 @@
   {
     "slug": "tum-urunler",
     "title": "Tüm Ürünler",
+    "seoTitle": "Tüm Ürünler",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -7508,6 +7704,7 @@
   {
     "slug": "sezon-indirimi",
     "title": "Sezon İndirimi",
+    "seoTitle": "Sezon İndirimi",
     "breadcrumb": [
       {
         "label": "Anasayfa",
@@ -7688,6 +7885,7 @@
   {
     "slug": "core-classics",
     "title": "Core Classics",
+    "seoTitle": "Core Classics",
     "breadcrumb": [
       {
         "label": "Anasayfa",
