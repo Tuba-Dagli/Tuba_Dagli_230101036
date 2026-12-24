@@ -2,14 +2,14 @@
 // Molecule: sayfa konum yolu
 import type { BreadcrumbItem } from '~/types'
 
-defineProps<{ items: BreadcrumbItem[] }>()
+withDefaults(defineProps<{ items: BreadcrumbItem[]; linkLast?: boolean }>(), { linkLast: false })
 </script>
 
 <template>
   <nav class="breadcrumb" aria-label="Sayfa konumu">
     <ol>
       <li v-for="(item, index) in items" :key="`${item.label}-${index}`">
-        <NuxtLink v-if="item.to && index < items.length - 1" :to="item.to">{{ item.label }}</NuxtLink>
+        <NuxtLink v-if="item.to && (linkLast || index < items.length - 1)" :to="item.to">{{ item.label }}</NuxtLink>
         <span v-else aria-current="page">{{ item.label }}</span>
       </li>
     </ol>
@@ -51,6 +51,6 @@ a:hover {
 }
 
 span[aria-current] {
-  color: var(--c-muted);
+  color: var(--c-text);
 }
 </style>

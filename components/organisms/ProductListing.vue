@@ -119,18 +119,17 @@ const chips = computed<ActiveChip[]>(() => {
 
 <template>
   <section class="listing">
-    <header class="listing__header">
-      <div>
-        <AppHeading :level="1" variant="page">{{ title }}</AppHeading>
-        <p v-if="description" class="listing__description">{{ description }}</p>
-      </div>
+    <header v-if="description || $slots.header" class="listing__header">
+      <p v-if="description" class="listing__description">{{ description }}</p>
       <slot name="header" />
     </header>
 
+    <!-- Orijinaldeki gibi başlık, "Filtrele" ve ürün sayısı kaydırınca birlikte üstte kalır -->
     <div ref="listTop" class="listing__toolbar">
+      <AppHeading :level="1" variant="page" class="listing__title">{{ title }}</AppHeading>
       <button type="button" class="listing__filter-btn" :aria-expanded="ui.activeDrawer === 'filters'" @click="openFilters">
         Filtrele
-        <AppIcon name="filter" :size="20" />
+        <AppIcon name="filter" :size="18" />
       </button>
       <p class="listing__count" aria-live="polite">{{ countText }}</p>
     </div>
@@ -205,13 +204,18 @@ const chips = computed<ActiveChip[]>(() => {
   top: var(--header-offset, var(--header-h));
   z-index: 5;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 24px;
-  margin-top: 12px;
-  padding: 12px 0;
+  gap: 12px 24px;
+  margin: 0 calc(-1 * var(--page-pad));
+  padding: 12px var(--page-pad);
   background: var(--c-bg);
   transition: top 0.3s ease;
   scroll-margin-top: calc(var(--header-h) + 8px);
+}
+
+.listing__title {
+  flex: 0 0 100%;
 }
 
 .listing__filter-btn {

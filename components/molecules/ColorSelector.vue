@@ -15,7 +15,7 @@ defineProps<{ variants: Array<Pick<Product, 'id' | 'slug' | 'color' | 'images'>>
         :aria-current="variant.id === currentId ? 'true' : undefined"
         :title="variant.color.name"
       >
-        <AppImage :src="variant.images[0] ?? ''" :alt="variant.color.name" ratio="70 / 88" />
+        <AppImage :src="variant.images[0] ?? ''" :alt="variant.color.name" ratio="4 / 5" />
       </NuxtLink>
     </li>
   </ul>
@@ -23,9 +23,9 @@ defineProps<{ variants: Array<Pick<Product, 'id' | 'slug' | 'color' | 'images'>>
 
 <style scoped>
 .colors {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -33,7 +33,6 @@ defineProps<{ variants: Array<Pick<Product, 'id' | 'slug' | 'color' | 'images'>>
 
 .colors__item {
   display: block;
-  width: 70px;
   border: 1px solid transparent;
 }
 

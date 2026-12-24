@@ -71,11 +71,11 @@ const features = computed(() => props.product.features.join(', '))
       <p v-if="product.badge && !compact" class="card__badge">{{ product.badge }}</p>
       <h3 class="card__name"><NuxtLink :to="to">{{ product.name }}</NuxtLink></h3>
       <p v-if="features && !compact" class="card__features">{{ features }}</p>
-      <p v-if="product.variantCount > 1 && !compact" class="card__colors">{{ product.variantCount }} Renk</p>
+      <p v-if="product.variantCount > 0 && !compact" class="card__colors">{{ product.variantCount }} Renk</p>
       <p class="card__price">
         <template v-if="oldPrice">
           <s class="card__old-price">{{ oldPrice }}</s>
-          <span class="card__sale-price">{{ price }}<template v-if="product.discountRate"> (-{{ product.discountRate }}%)</template></span>
+          <span class="card__sale-price">{{ price }}</span>
         </template>
         <template v-else>{{ price }}</template>
       </p>

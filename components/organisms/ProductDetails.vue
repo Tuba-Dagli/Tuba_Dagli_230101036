@@ -4,7 +4,7 @@
 import type { Product } from '~/types'
 
 const props = defineProps<{ product: Product }>()
-const open = reactive({ description: true, features: false, shipping: false, importer: false })
+const open = reactive({ description: false, features: false, shipping: false, importer: false })
 const code = computed(() => props.product.id.toUpperCase())
 </script>
 
@@ -37,10 +37,6 @@ const code = computed(() => props.product.id.toUpperCase())
 </template>
 
 <style scoped>
-.details {
-  max-width: 900px;
-}
-
 .details p + p {
   margin-top: 8px;
 }

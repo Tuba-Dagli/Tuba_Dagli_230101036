@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Organism: ürün görsel galerisi — masaüstünde iki sütunlu ızgara (tek görsel tüm genişliği kaplar), mobilde kaydırmalı.
 // Orijinal sitedeki gibi fare görselin üzerindeyken görsel yerinde büyür ve imleci izler; tıklayınca büyük görüntüleyici açılır.
-const props = defineProps<{ images: string[]; alt: string; badge?: string | null }>()
+const props = defineProps<{ images: string[]; alt: string }>()
 
 const zoomIndex = ref<number | null>(null)
 const slider = ref<HTMLElement | null>(null)
@@ -52,7 +52,6 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
 
 <template>
   <div class="gallery">
-    <p v-if="badge" class="gallery__badge"><AppBadge :text="badge" /></p>
     <div ref="slider" class="gallery__grid" :class="{ 'gallery__grid--single': images.length === 1 }" @scroll.passive="onSliderScroll">
       <button
         v-for="(image, index) in images"
@@ -66,7 +65,7 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
         @click="zoomIndex = index"
       >
         <span class="gallery__zoom" :style="hoverIndex === index ? { transformOrigin: origin } : undefined">
-          <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" :ratio="images.length === 1 ? '4 / 3' : '1 / 1'" fit="contain" :eager="index < 2" :priority="index === 0" />
+          <AppImage :src="image" :alt="`${alt} — görsel ${index + 1}`" :ratio="images.length === 1 ? '4 / 3' : '4 / 5'" :fit="images.length === 1 ? 'contain' : 'cover'" :eager="index < 2" :priority="index === 0" />
         </span>
       </button>
     </div>
@@ -89,13 +88,6 @@ watch(zoomIndex, (value) => document.body.classList.toggle('is-locked', value !=
 <style scoped>
 .gallery {
   position: relative;
-}
-
-.gallery__badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  z-index: 2;
 }
 
 .gallery__grid {

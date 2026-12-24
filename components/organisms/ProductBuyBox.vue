@@ -1,5 +1,6 @@
 <script setup lang="ts">
-// Organism: ürün detay sağ paneli — ad, fiyat, renk varyantları, beden, adet, sepete ekle, favori.
+// Organism: ürün detay sağ paneli — ad, fiyat, renk varyantları, beden, sepete ekle, favori.
+// Orijinaldeki gibi adet burada değil, sepette değiştirilir.
 // Mobilde ana buton görünmezken altta yapışkan "Sepete Ekle" çubuğu çıkar.
 import type { BreadcrumbItem, Product } from '~/types'
 
@@ -10,27 +11,23 @@ const { addToCart } = useCart()
 const { isFavorite, toggleFavorite } = useFavorites()
 
 const size = ref('')
-const quantity = ref(1)
 const sizeError = ref(false)
 const addButton = ref<HTMLElement | null>(null)
 const showStickyBar = ref(false)
 
 const soldOut = computed(() => props.product.sizes.every((item) => item.stock === 0))
 const selectedStock = computed(() => props.product.sizes.find((item) => item.label === size.value)?.stock ?? 0)
-const maxQuantity = computed(() => Math.max(1, Math.min(10, selectedStock.value || 10)))
 const favorite = computed(() => isFavorite(props.product.id))
-const summary = computed(() => `${props.product.typeLabel} · ${props.product.color.name}`)
+const summary = computed(() => props.product.features.join(', '))
 const allVariants = computed(() => (props.variants.length ? props.variants : [props.product]))
 
 watch(size, () => {
   sizeError.value = false
-  quantity.value = Math.min(quantity.value, maxQuantity.value)
 })
 watch(
   () => props.product.id,
   () => {
     size.value = ''
-    quantity.value = 1
   }
 )
 
@@ -40,7 +37,7 @@ function add(): void {
     document.getElementById('pdp-sizes')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
     return
   }
-  addToCart(props.product, size.value, quantity.value)
+  addToCart(props.product, size.value)
 }
 
 let observer: IntersectionObserver | undefined
@@ -56,7 +53,7 @@ onBeforeUnmount(() => observer?.disconnect())
 
 <template>
   <div class="buybox">
-    <Breadcrumb :items="breadcrumb" />
+    <Breadcrumb :items="breadcrumb" link-last />
     <div class="buybox__title-row">
       <AppHeading :level="1" variant="small" class="buybox__name">{{ product.name }}</AppHeading>
       <button
@@ -69,13 +66,12 @@ onBeforeUnmount(() => observer?.disconnect())
         <AppIcon :name="favorite ? 'heart-filled' : 'heart'" />
       </button>
     </div>
-    <p class="buybox__summary">{{ summary }}</p>
+    <p v-if="summary" class="buybox__summary">{{ summary }}</p>
     <ProductPrice :price="product.price" :old-price="product.oldPrice" />
-    <a href="#yorumlar" class="buybox__rating"><RatingSummary :rating="product.rating" :count="product.reviewCount" /></a>
 
     <div class="buybox__block">
-      <p class="buybox__label">Renk: <strong>{{ product.color.name }}</strong></p>
       <ColorSelector :variants="allVariants" :current-id="product.id" />
+      <p class="buybox__color">Renk: {{ product.color.name }}</p>
     </div>
 
     <div id="pdp-sizes" class="buybox__block">
@@ -88,19 +84,14 @@ onBeforeUnmount(() => observer?.disconnect())
       <p v-else-if="size && selectedStock > 0 && selectedStock <= 3" class="buybox__stock">Bu bedende son {{ selectedStock }} ürün!</p>
     </div>
 
-    <div class="buybox__block buybox__qty">
-      <QuantitySelector v-model="quantity" :max="maxQuantity" />
-    </div>
-
-    <div ref="addButton">
+    <div ref="addButton" class="buybox__add">
       <AppButton block size="lg" :disabled="soldOut" @click="add">{{ soldOut ? 'Tükendi' : 'Sepete Ekle' }}</AppButton>
     </div>
 
     <ul class="buybox__info">
       <li><AppIcon name="truck" :size="20" /> 2500 TL ve üzeri ücretsiz kargo</li>
       <li><AppIcon name="return" :size="20" /> Ücretsiz ve kolay iade seçeneği</li>
-      <li><AppIcon name="lock" :size="20" /> 7.500 TL ve üzeri vade farksız 6 taksit fırsatı</li>
-      <li><AppIcon name="store" :size="20" /> <NuxtLink to="/magazalar">Bir mağazada bul</NuxtLink></li>
+      <li><AppIcon name="check" :size="20" /> 7.500 TL ve üzeri vade farksız 6 taksit fırsatı</li>
     </ul>
 
     <Transition name="fade">
@@ -153,15 +144,13 @@ onBeforeUnmount(() => observer?.disconnect())
   line-height: 16px;
 }
 
-.buybox__rating {
-  display: inline-block;
-  margin-top: 8px;
-  color: inherit;
-  text-decoration: none;
+.buybox__color {
+  margin-top: 12px;
+  font-size: 12px;
 }
 
 .buybox__block {
-  margin-top: 20px;
+  margin-top: 12px;
 }
 
 .buybox__label-row {
@@ -173,7 +162,8 @@ onBeforeUnmount(() => observer?.disconnect())
 .buybox__label {
   display: block;
   margin-bottom: 8px;
-  font-size: 14px;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .buybox__link {
@@ -181,7 +171,7 @@ onBeforeUnmount(() => observer?.disconnect())
   padding: 0;
   background: none;
   border: 0;
-  font-size: 13px;
+  font-size: 12px;
   text-decoration: underline;
 }
 
@@ -198,16 +188,17 @@ onBeforeUnmount(() => observer?.disconnect())
   font-weight: 600;
 }
 
-.buybox__qty {
-  margin-bottom: 16px;
+.buybox__add {
+  margin-top: 24px;
 }
 
 .buybox__info {
   display: grid;
-  gap: 10px;
-  margin: 20px 0 0;
-  padding: 0;
-  font-size: 13px;
+  gap: 20px;
+  margin: 40px 0 0;
+  padding: 0 0 36px;
+  border-bottom: 1px solid var(--c-line);
+  font-size: 14px;
   list-style: none;
 }
 
@@ -215,10 +206,6 @@ onBeforeUnmount(() => observer?.disconnect())
   display: flex;
   align-items: center;
   gap: 10px;
-}
-
-.buybox__info a {
-  color: var(--c-text);
 }
 
 .buybox__sticky {

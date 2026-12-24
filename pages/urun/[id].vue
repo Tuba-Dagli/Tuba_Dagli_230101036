@@ -11,17 +11,16 @@ const { product, variants, similar, pending, error, refresh } = await useProduct
 throwIfNotFound(error.value, 'Ürün')
 
 const errorText = computed(() => (error.value ? apiErrorMessage(error.value) : ''))
-const GENDER_LABEL: Record<string, string> = { kadin: 'Kadın', erkek: 'Erkek', cocuk: 'Çocuk' }
+// Orijinaldeki gibi: Tüm Ürünler > Ayakkabılar
+const GROUP_CRUMBS: Record<string, BreadcrumbItem> = {
+  ayakkabi: { label: 'Ayakkabılar', to: '/koleksiyon/ayakkabilar' },
+  giyim: { label: 'Giyim', to: '/koleksiyon/giyim' },
+  aksesuar: { label: 'Aksesuarlar', to: '/koleksiyon/aksesuarlar' }
+}
 const breadcrumb = computed<BreadcrumbItem[]>(() => {
-  const item = product.value
-  if (!item) return []
-  const gender = item.gender === 'unisex' ? null : item.gender
-  return [
-    { label: 'Ana Sayfa', to: '/' },
-    ...(gender ? [{ label: GENDER_LABEL[gender] ?? gender, to: `/kategori/${gender}` }] : []),
-    { label: item.typeLabel, to: item.categorySlugs[0] ? `/kategori/${item.categorySlugs[0]}` : undefined },
-    { label: item.name }
-  ]
+  const slug = product.value?.categorySlugs.find((item) => (item.split('-').pop() ?? '') in GROUP_CRUMBS)
+  const group = slug ? GROUP_CRUMBS[slug.split('-').pop() ?? ''] : undefined
+  return [{ label: 'Tüm Ürünler', to: '/koleksiyon/tum-urunler' }, ...(group ? [group] : [])]
 })
 
 onMounted(() => {
@@ -67,7 +66,7 @@ useHead(() => ({
     </div>
     <template v-else>
       <div class="pdp__top">
-        <ProductGallery :images="product.images" :alt="`${product.name} ${product.color.name}`" :badge="product.badge" />
+        <ProductGallery :images="product.images" :alt="`${product.name} ${product.color.name}`" />
         <div class="pdp__panel">
           <ProductBuyBox :product="product" :variants="variants" :breadcrumb="breadcrumb" class="pdp__buybox" />
         </div>
@@ -88,7 +87,7 @@ useHead(() => ({
 
 .pdp__top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(320px, 21.25vw, 408px);
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 408px);
   align-items: start;
 }
 
