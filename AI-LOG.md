@@ -331,6 +331,13 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bulunan hatalar:** HTML sıkıştırması 404 sayfasını boş gösteriyordu, hata sayfası sıkıştırma dışında bırakıldı. Koyu temada büyütülmüş ürün görselinin düğmeleri görünmüyordu, düzeltildi. SSS sayfasında başlık ilk satırın üstüne biniyordu (iki temada da), düzeltildi.
 - **Kontrol:** Vitest 51/51, tip kontrolü ve derleme geçti. 32 sayfa koyu temada ekran görüntüsü ve axe renk karşıtlığı denetimiyle kontrol edildi (hata yok); filtre, arama, hızlı bakış, menü ve beden tablosu ayrıca açıldı.
 
+### 38. README'yi sadeleştirme ve gereksinim denetimi
+
+- **Amaç:** README okunamayacak kadar uzundu; kısa ve okunur hâle getirmek. Projeyi gereksinim belgesiyle yeniden karşılaştırmak.
+- **Çıktı:** README yeniden yazıldı (içindekiler, iki komutla kurulum, sayfa ve render tabloları). API uçları, Lighthouse tablosu ve sayfa ayrıntıları `docs/DETAYLAR.md` dosyasına taşındı.
+- **Düzeltilen yanlışlar:** Belgelerde eski kalan sayılar (124 ürün → 527, 30 molekül → 33, 23 API ucu → 25, 36 statik sayfa → 39, raporda 40 test → 51) kodla karşılaştırılıp düzeltildi.
+- **Kontrol:** Proje boş bir klasöre yeniden indirilip kuruldu: `npm install`, 51 test, tip kontrolü, `build` ve `generate` hatasız. 40 sayfa üretim derlemesinde açıldı, konsolda hata ya da hidrasyon uyarısı çıkmadı.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler aynen, yazıldıkları sırayla aktarılmıştır.
@@ -365,6 +372,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Nuxt sürümü | "orijinal kısım böyle yap adreslerim adres ekle kısmı bunlar orijinal halleri birebir aynısını yap" | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
 | Nuxt sürümü | "adreslerim ilk tıklandığında böyle yeni adres ekleye tıklayınca seninki yaptığın sayfa açılacak" | Adreslerim önce listeyi gösteriyor, form "Yeni ekle" ile açılıyor (kayıt 36) |
 | Nuxt sürümü | "hocanın ek puan kısmı varmış onlar neler yapılabilecekleri bana sorup yap" / "karanlık tema ve lighthouse u yap" | Lighthouse puanları yükseltildi, karanlık tema eklendi (kayıt 37) |
+| Nuxt sürümü | "hocanın gereksinimlerine göre değerlendir eksik var mı bir de readme dosyasını okuyamıyorum" | Gereksinimler yeniden denetlendi, README sadeleştirildi (kayıt 38) |
 
 ## Öğrencinin kendi kayıtları
 

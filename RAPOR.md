@@ -22,7 +22,7 @@ Projede Claude'u (Anthropic) kodlama ajanı olarak kullandım. Hangi istekleri v
 
 - Gereksinim belgesini kontrol listesine çevirdi; kod yazılmadan önce klasör yapısını ve Atomic Design katmanlarını birlikte planladık.
 - Bileşenlerin, sayfaların, store'ların, Express API'sinin ve Firestore kurallarının büyük kısmının ilk sürümünü yazdı.
-- Veri dosyalarını JSON'a aktaran betiği ve 40 Vitest testini yazdı. Testler, aktarılan içerikteki her bağlantının ve ürünün gerçekten var olduğunu da kontrol ediyor.
+- Veri dosyalarını JSON'a aktaran betiği ve 51 Vitest testini yazdı. Testler, aktarılan içerikteki her bağlantının ve ürünün gerçekten var olduğunu da kontrol ediyor.
 - Proje benim bilgisayarımda çalışırken sayfaları tarayıcıda açıp orijinal siteyle karşılaştırdı, bulduğu farkları düzeltti.
 - README, kurulum betikleri ve rapor gibi belgelerin taslaklarını hazırladı; bu raporun taslağı da onunla hazırlandı, son hâlini ben düzenledim.
 
