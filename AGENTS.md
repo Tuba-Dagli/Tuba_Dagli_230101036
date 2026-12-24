@@ -78,6 +78,6 @@ Bu repoda çalışan yapay zeka ajanları (Claude, Copilot, Cursor vb.) aşağı
 
 ## Değişiklik yaparken
 
-- API'ye yeni uç ekliyorsan `types/api.ts` tipini, README'deki uç listesini ve gerekiyorsa `tests/` testlerini güncelle.
+- API'ye yeni uç ekliyorsan `types/api.ts` tipini, `docs/DETAYLAR.md` içindeki uç listesini ve gerekiyorsa `tests/` testlerini güncelle.
 - Her anlamlı değişiklikten sonra `npm run test` ve `npm run typecheck` çalıştır.
 - Yapay zeka ile yapılan her önemli adımı `AI-LOG.md` dosyasına ekle.
