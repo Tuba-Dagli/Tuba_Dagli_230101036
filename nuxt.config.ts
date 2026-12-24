@@ -102,10 +102,12 @@ export default defineNuxtConfig({
   components: [{ path: '~/components', pathPrefix: false }],
 
   css: [
-    // Barlow Condensed: SIL Open Font License ile serbestçe kullanılabilen başlık yazı tipi (projeden sunulur)
-    '@fontsource/barlow-condensed/500.css',
-    '@fontsource/barlow-condensed/600.css',
-    '@fontsource/barlow-condensed/700.css',
+    // Orijinaldeki Vans yazı tipine en yakın, SIL Open Font License ile serbestçe kullanılabilen yazı tipleri (projeden sunulur):
+    // Hanken Grotesk gövde metni, Barlow Semi Condensed büyük başlıklar için
+    '@fontsource-variable/hanken-grotesk/index.css',
+    '@fontsource/barlow-semi-condensed/500.css',
+    '@fontsource/barlow-semi-condensed/600.css',
+    '@fontsource/barlow-semi-condensed/700.css',
     '~/assets/css/main.css'
   ],
 

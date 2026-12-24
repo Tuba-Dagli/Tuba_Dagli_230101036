@@ -75,8 +75,8 @@
 }
 
 :root {
-  --font-body: Arial, Helvetica, sans-serif;
-  --font-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  --font-body: 'Hanken Grotesk Variable', Arial, Helvetica, sans-serif;
+  --font-display: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif;
 
   --header-h: 64px;
   --announcement-h: 31px;

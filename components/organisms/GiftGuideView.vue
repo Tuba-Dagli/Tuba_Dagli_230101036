@@ -220,7 +220,7 @@ const accordions = computed(() => [
 .gift-hero__title a,
 .gift-meet__title,
 .gift-card__title,
-.gift-acc__title { font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; }
+.gift-acc__title { font-family: var(--font-display); }
 .gift {
   background: var(--c-bg);
   color: var(--c-text);

@@ -160,7 +160,7 @@ const scrollToShelf = (): void => document.getElementById('look-shelf')?.scrollI
 .look__text { padding: 24px; }
 .look__title {
   margin: 0 0 16px;
-  font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  font-family: var(--font-display);
   font-size: 80px;
   font-weight: 500;
   line-height: 72px;
