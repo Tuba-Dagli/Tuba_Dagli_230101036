@@ -52,7 +52,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
   - Hatalar tek biçimdedir: `{ error: { code, message, status } }` (`BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
   - CORS açıktır, yanıtlar tiplidir.
 - **Firebase:** Auth + Firestore. 7 koleksiyon (misafir siparişleri dahil), güvenlik kuralları ve `*.client.ts` eklentisi.
-- **Vitest:** `tests/` altında 7 dosyada 51 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, hesap işlemleri (parola değiştirme, üyelik iptali), URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
+- **Vitest:** `tests/` altında 7 dosyada 52 test: katalog (filtre paneli dahil), doğrulama (kart, T.C. kimlik, doğum tarihi), ödeme hesapları, biçimlendirme, hesap işlemleri (parola değiştirme, üyelik iptali), URL sorgusu ve veri dosyalarından aktarılan içerik (bağlantılar, ürünler, bilgi bankası araması).
 
 ## API uç noktaları
 
@@ -171,7 +171,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 Neler yapıldı:
 - Slayt videosu ve gizli slaytların görselleri sayfa yüklendikten sonra iner; videonun ilk karesi kapak görseli olarak gösterilir.
 - İlk ekrandaki görseller öncelikli (`fetchpriority="high"`), ekran dışındakiler `loading="lazy"` ile yüklenir.
-- Barlow Condensed yazı tipi Google Fonts yerine projeden sunulur (`@fontsource/barlow-condensed`).
+- Hanken Grotesk ve Barlow Semi Condensed yazı tipleri Google Fonts yerine projeden sunulur (`@fontsource`).
 - JS, CSS ve HTML sıkıştırılır (`compressPublicAssets`, `server/plugins/compress-html.ts`); görseller tarayıcıda bir hafta saklanır.
 - Firebase kodu ve diğer sayfaların kodu yalnızca gerektiğinde indirilir.
 
@@ -199,7 +199,7 @@ Yeniden ölçmek için: `npm run build`, `npm run api` ve `node .output/server/i
 - Geliştirme modunda (`npm run dev`) 404 ve hata sayfalarında Nuxt'un geliştirici hata penceresi sağ altta görünür. Üretim derlemesinde görünmez.
 - Proje klasörünün yolunda Türkçe karakter (ör. `vans_webödevi`) varsa `nuxt build` sırasında zararsız bir "could not be resolved" uyarısı çıkar. Derleme başarıyla tamamlanır.
 - Hediye rehberindeki kart ve kapak videoları Vans CDN adresinden yüklenir. Bağlantı yoksa ya da CDN yavaşsa kapakta yerel yılbaşı videosu oynar, kartlarda o kişinin yerel kombin fotoğrafı görünür.
-- Spor sayfalarındaki bazı alt sayfalar (ör. Skate Klasikleri, sporcu sayfaları) henüz içerik eklenmediği için sayfa yolu, başlık ve "içerik yakında" notuyla açılır. Instagram hesabı olan sporcu kartları hesabı yeni sekmede açar.
+- Orijinal sitedeki gibi sporcuların ayrı sayfası yoktur; sporcu kartları Instagram hesabını yeni sekmede açar. "Skate Klasikleri" kaykay ürünlerinin listesine gider.
 
 ## Git geçmişi hakkında not
 

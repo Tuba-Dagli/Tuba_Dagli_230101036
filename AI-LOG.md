@@ -338,6 +338,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Düzeltilen yanlışlar:** Belgelerde eski kalan sayılar (124 ürün → 527, 30 molekül → 33, 23 API ucu → 25, 36 statik sayfa → 39, raporda 40 test → 51) kodla karşılaştırılıp düzeltildi.
 - **Kontrol:** Proje boş bir klasöre yeniden indirilip kuruldu: `npm install`, 51 test, tip kontrolü, `build` ve `generate` hatasız. 40 sayfa üretim derlemesinde açıldı, konsolda hata ya da hidrasyon uyarısı çıkmadı.
 
+### 39. Orijinal siteyle sayfa sayfa karşılaştırma
+
+- **İstek:** İçeriksiz spor alt sayfalarını düzelt; siteyi orijinaliyle karşılaştırıp farkları gider.
+- **Bulgu:** Skate Klasikleri ve 21 sporcu sayfası boştu. İlk denemede bu sayfalar yeni içerikle dolduruldu; orijinale bakılınca böyle sayfaların olmadığı görüldü ve o çalışma geri alındı.
+- **Çıktı:** Boş sayfalar kaldırıldı; Skate Klasikleri ürün listesine, sporcular yalnızca Instagram'a gidiyor. Liste başlığı, sayfa yolları, sekme başlıkları, ürün sayfası paneli, fiyat satırı, footer, menü, çerez bildirimi, giriş, SSS ve 404 sayfaları orijinale eşitlendi. Yazı tipi, serbest lisanslı en yakın benzerleriyle değiştirildi.
+- **Bilerek bırakılan farklar:** Karanlık tema düğmesi ve ürün yorumları projenin kendi özellikleridir.
+- **Kontrol:** 52 test, tip kontrolü ve derleme geçti; sayfalar masaüstü, telefon ve karanlık temada açıldı.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler özetlenerek, verildikleri sırayla aktarılmıştır.

@@ -2,7 +2,7 @@
 
 **Ders:** Web Programlama — Dönem Projesi · **Hedef site:** vans.com.tr · **Teknolojiler:** Nuxt 3, Vue 3, TypeScript, Pinia, Express, Firebase
 
-Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 51 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
+Hedef site olarak vans.com.tr'yi seçtim. Sitede kampanya slaytları, spor sayfaları, hediye rehberi, bilgi tabanı, mağaza bulucu ve üye olmadan ödeme gibi farklı türde çok sayıda sayfa ve pencere olduğu için hem render modlarını hem de iki veri kaynağını gerçekten kullanmam gerekti. Teslimden önceki son kontrolde 52 birim testi, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
 ## 1. Karşılaştığım zorluklar
 
@@ -22,7 +22,7 @@ Projede Claude'u (Anthropic) kodlama ajanı olarak kullandım. Hangi istekleri v
 
 - Gereksinim belgesini kontrol listesine çevirdi; kod yazılmadan önce klasör yapısını ve Atomic Design katmanlarını birlikte planladık.
 - Bileşenlerin, sayfaların, store'ların, Express API'sinin ve Firestore kurallarının büyük kısmının ilk sürümünü yazdı.
-- Veri dosyalarını JSON'a aktaran betiği ve 51 Vitest testini yazdı. Testler, aktarılan içerikteki her bağlantının ve ürünün gerçekten var olduğunu da kontrol ediyor.
+- Veri dosyalarını JSON'a aktaran betiği ve 52 Vitest testini yazdı. Testler, aktarılan içerikteki her bağlantının ve ürünün gerçekten var olduğunu da kontrol ediyor.
 - Proje benim bilgisayarımda çalışırken sayfaları tarayıcıda açıp orijinal siteyle karşılaştırdı, bulduğu farkları düzeltti.
 - README, kurulum betikleri ve rapor gibi belgelerin taslaklarını hazırladı; bu raporun taslağı da onunla hazırlandı, son hâlini ben düzenledim.
 

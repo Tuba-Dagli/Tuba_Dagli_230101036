@@ -171,7 +171,7 @@ Neden: Kullanıcıya özel veri gösteriyor, arama motoru gerekmiyor.
 
 | Madde | Durum |
 |---|---|
-| Birim testleri | Var: 51 test |
+| Birim testleri | Var: 52 test |
 | Lighthouse performans ≥ 80 | Var: beş sayfada telefon 91–98, masaüstü 100 |
 | Karanlık tema | Var: menü düğmesinin yanındaki ay simgesi |
 | Erişilebilirlik | Klavye odağı, `aria` etiketleri, "İçeriğe geç" bağlantısı |
@@ -185,7 +185,7 @@ Neden: Kullanıcıya özel veri gösteriyor, arama motoru gerekmiyor.
 - İletişim formu ve e-bülten bir yere gönderilmez.
 - Mağaza haritası çizimdir, gerçek harita servisi değildir.
 - Orijinalde her ürünün 4–6 fotoğrafı var, burada 1–2 fotoğraf var.
-- Bazı spor alt sayfaları "içerik yakında" notuyla açılır.
+- Vans'ın yazı tipi özel lisanslıdır; yerine benzeri olan Hanken Grotesk ve Barlow Semi Condensed kullanılır.
 - Hediye rehberi videoları Vans'ın adresinden yüklenir; internet yoksa yerel video veya fotoğraf gösterilir.
 
 ## 9. Diğer belgeler
