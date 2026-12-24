@@ -1,13 +1,14 @@
 <script setup lang="ts">
-// Sipariş takibi (SSG): doğrulanmış form; sorgu tarayıcıda, giriş yapılmış hesabın siparişlerinde yapılır
+// Sipariş sorgulama (SSG): doğrulanmış form; sorgu tarayıcıda, giriş yapılmış hesabın siparişlerinde yapılır
 const auth = useAuthStore()
 const ui = useUiStore()
 
-const form = reactive({ orderNo: '' })
+const form = reactive({ orderNo: '', email: '' })
 const result = ref<'idle' | 'not-found' | 'login'>('idle')
 const searching = ref(false)
 const { validate, touch, errorOf } = useFormValidation(form, {
-  orderNo: [rules.required('Sipariş numarası zorunludur.'), (value) => /^VK\d{6}$/i.test(String(value).trim()) || 'Sipariş numarası VK ve 6 rakamdan oluşur.']
+  orderNo: [rules.required('Sipariş numarası zorunludur.'), (value) => /^VK\d{6}$/i.test(String(value).trim()) || 'Sipariş numarası VK ve 6 rakamdan oluşur.'],
+  email: [rules.required('E-posta adresi zorunludur.'), rules.email()]
 })
 
 async function submit(): Promise<void> {
@@ -20,7 +21,8 @@ async function submit(): Promise<void> {
   searching.value = true
   try {
     const order = await useServices().data.getOrder(uid, form.orderNo.trim().toUpperCase())
-    if (order) await navigateTo(`/hesabim/siparislerim/${order.id}`)
+    const sameEmail = order?.email.trim().toLocaleLowerCase('en') === form.email.trim().toLocaleLowerCase('en')
+    if (order && sameEmail) await navigateTo(`/hesabim/siparislerim/${order.id}`)
     else result.value = 'not-found'
   } catch {
     result.value = 'not-found'
@@ -29,52 +31,56 @@ async function submit(): Promise<void> {
   }
 }
 
-usePageSeo({ title: 'Sipariş Takibi', description: 'Sipariş numaranla siparişinin durumunu öğren.' })
+usePageSeo({ title: 'Sipariş Sorgulama', description: 'Sipariş numaran ve e-posta adresinle siparişinin durumunu öğren.' })
 </script>
 
 <template>
   <section class="tracking">
-    <Breadcrumb :items="[{ label: 'Ana Sayfa', to: '/' }, { label: 'Sipariş Takibi' }]" />
-    <AppHeading :level="1" variant="page" class="tracking__title">Sipariş Takibi</AppHeading>
-    <p class="tracking__lead">Sipariş numaran onay e-postasında ve Hesabım › Siparişlerim sayfasında yer alır (ör. VK100245).</p>
+    <AppHeading :level="1" variant="page">Sipariş Sorgulama</AppHeading>
+    <p class="tracking__lead">Siparişinizi görüntülemek için lütfen sipariş numarasını ve sipariş oluşturduğunuz e-posta adresini giriniz.</p>
     <form class="tracking__form" novalidate @submit.prevent="submit">
-      <FormField label="Sipariş numarası" for-id="tracking-no" :error="errorOf('orderNo')" required>
-        <AppInput id="tracking-no" v-model="form.orderNo" placeholder="VK000000" :maxlength="8" :invalid="!!errorOf('orderNo')" @blur="touch('orderNo')" />
+      <FormField label="Sipariş Numarası" for-id="tracking-no" :error="errorOf('orderNo')" required>
+        <AppInput id="tracking-no" v-model="form.orderNo" :maxlength="8" :invalid="!!errorOf('orderNo')" @blur="touch('orderNo')" />
       </FormField>
-      <AppButton type="submit" :loading="searching">Sorgula</AppButton>
+      <FormField label="E-Posta adresi" for-id="tracking-email" :error="errorOf('email')" required>
+        <AppInput id="tracking-email" v-model="form.email" type="email" autocomplete="email" :invalid="!!errorOf('email')" @blur="touch('email')" />
+      </FormField>
+      <AppButton type="submit" class="tracking__submit" :loading="searching">Sipariş Sorgula</AppButton>
     </form>
     <p v-if="result === 'login'" class="tracking__msg" role="status">
       Siparişini görmek için hesabına giriş yapmalısın.
       <button type="button" @click="ui.openModal('login')">Giriş yap</button>
     </p>
     <p v-else-if="result === 'not-found'" class="tracking__msg tracking__msg--error" role="status">
-      Bu numarayla hesabına ait bir sipariş bulunamadı. Numarayı kontrol edip tekrar dene.
+      Bu numara ve e-posta ile hesabına ait bir sipariş bulunamadı. Bilgileri kontrol edip tekrar dene.
     </p>
   </section>
 </template>
 
 <style scoped>
 .tracking {
-  max-width: 640px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 16px var(--page-pad) 64px;
-}
-
-.tracking__title {
-  margin: 8px 0 8px;
+  padding: 72px 24px 64px;
+  text-align: center;
 }
 
 .tracking__lead {
-  margin-bottom: 20px;
-  color: var(--c-muted-2);
-  font-size: 14px;
+  margin: 20px 0 24px;
+  font-size: 13px;
+  line-height: 18px;
 }
 
 .tracking__form {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: 12px;
+  gap: 16px;
+  text-align: left;
+}
+
+.tracking__submit {
+  justify-self: center;
+  min-width: 160px;
+  text-transform: none;
 }
 
 .tracking__msg {
@@ -94,11 +100,5 @@ usePageSeo({ title: 'Sipariş Takibi', description: 'Sipariş numaranla sipariş
   border: 0;
   font-weight: 600;
   text-decoration: underline;
-}
-
-@media (max-width: 575px) {
-  .tracking__form {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 </style>
