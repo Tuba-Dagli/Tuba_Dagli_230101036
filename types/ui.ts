@@ -1,4 +1,4 @@
-export type DrawerName = 'cart' | 'menu' | 'search' | 'filters' | 'quickView'
+export type DrawerName = 'cart' | 'menu' | 'search' | 'quickView' | 'sizes'
 
 export type ModalName = 'login' | 'address' | 'sizeGuide'
 

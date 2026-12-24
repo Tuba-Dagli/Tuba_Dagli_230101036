@@ -76,10 +76,10 @@ onBeforeUnmount(() => observer?.disconnect())
 
     <div id="pdp-sizes" class="buybox__block">
       <div class="buybox__label-row">
-        <label class="buybox__label" for="pdp-size">Beden</label>
+        <span class="buybox__label">Beden</span>
         <button type="button" class="buybox__link" @click="ui.openModal('sizeGuide')">Beden Tablosu</button>
       </div>
-      <SizeSelector id="pdp-size" v-model="size" :sizes="product.sizes" :invalid="sizeError" />
+      <SizeSelector id="pdp-size" :selected="size" :invalid="sizeError" @open="ui.openDrawer('sizes')" />
       <p v-if="sizeError" class="buybox__error" role="alert">Lütfen bir beden seç.</p>
       <p v-else-if="size && selectedStock > 0 && selectedStock <= 3" class="buybox__stock">Bu bedende son {{ selectedStock }} ürün!</p>
     </div>
@@ -93,6 +93,13 @@ onBeforeUnmount(() => observer?.disconnect())
       <li><AppIcon name="return" :size="20" /> Ücretsiz ve kolay iade seçeneği</li>
       <li><AppIcon name="check" :size="20" /> 7.500 TL ve üzeri vade farksız 6 taksit fırsatı</li>
     </ul>
+
+    <BaseDrawer :open="ui.activeDrawer === 'sizes'" title="Hızlı Görünüm" @close="ui.closeDrawer()">
+      <SizeList v-model="size" :sizes="product.sizes" :price="product.price" name="pdp-size-list" :invalid="sizeError" />
+      <template #footer>
+        <AppButton block class="buybox__drawer-add" :disabled="soldOut" @click="add">Sepete Ekle</AppButton>
+      </template>
+    </BaseDrawer>
 
     <Transition name="fade">
       <div v-if="showStickyBar && !soldOut" class="buybox__sticky">
@@ -206,6 +213,10 @@ onBeforeUnmount(() => observer?.disconnect())
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.buybox__drawer-add {
+  text-transform: uppercase;
 }
 
 .buybox__sticky {
