@@ -364,7 +364,6 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 | Orijinal sitede kayıt olmadan ödeme seçeneği var; ödeme ekranını buna göre düzelt. Teslim için gereken rapor ve video metnini de hazırla. | Misafir olarak ödeme, footer alt satırı, rapor ve video metni (kayıt 28) |
 | GitHub deposunda gereksiz dosya olup olmadığını kontrol et. | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
 | Misafir ödeme ekranını gönderdiğim orijinal ekran görüntüsüne göre düzelt; Firebase'de başka neyi kontrol etmemiz gerektiğini açıkla. | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
-| Projenin bitip bitmediğini hocanın gereksinimlerine göre değerlendir, 100 üzerinden puan tahmini ver; Firebase ve Git dahil bütün kontrolleri yap. | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
 | Filtreleme bölümünü, görselin üzerine gelince olan davranışı ve ürün galerisini orijinaldeki gibi yap; ödevi de puanla. | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
 | Kayıt ekranını gönderdiğim orijinal ekran görüntüsüne göre düzenle. | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
 | Gereksinim belgesine göre, telif bölümü dışında eksik kalan bir şey olup olmadığını kontrol et. | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
