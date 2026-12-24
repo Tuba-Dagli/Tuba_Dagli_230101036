@@ -375,8 +375,14 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 
 ## Öğrencinin kendi kayıtları
 
-Firebase kurulumu, demo videosu ve elle yapılan diğer değişiklikler buraya eklenir.
+Bu bölümde kendi yaptığım işler ve yapay zekanın çıktısında fark edip düzelttirdiğim yerler var. Düzeltmelerin kodunu Claude yazdı.
 
-| Tarih | Araç | İstek | Sonuç / yaptığım değişiklik |
+| Tarih | Araç | Ne yaptım / ne istedim | Sonuç |
 |---|---|---|---|
-| | | | |
+| 18.12.2026 | Firebase konsolu | Firebase projesini açtım ve `.env` ayarını yaptım. | Site Firebase ile çalıştı. Anahtarları yapay zekaya vermedim. |
+| 21.12.2026 | Firebase konsolu | Misafir siparişleri için `guestOrders` kuralını Firestore kurallarına ekleyip yayınladım. | Üye olmadan verilen siparişler Firestore'a yazılabildi. |
+| 21.12.2026 | Site, Firebase konsolu | Deneme siparişi verdim ve oluşan kayıtları konsolda açıp baktım. | `addresses` ve `guestOrders` belgelerinin oluştuğunu gördüm. |
+| 21.12.2026 | Orijinal site, Claude | Misafir ödeme ekranını ve boş sepeti orijinaliyle karşılaştırdım, farklı olduklarını görüp düzeltilmesini istedim. | İkisi de orijinal düzene getirildi (kayıt 30). |
+| 21.12.2026 | Orijinal site, Claude | Filtre panelinin, görselin üzerine gelince olan davranışın ve ürün galerisinin farklı olduğunu fark ettim. | Düzeltildi. Galeride ürün başına 1–2 fotoğraf kaldı, bu eksik README'de yazılı (kayıt 31). |
+| 22.12.2026 | Orijinal site, Claude | Kayıt ekranının ve arama panelinin orijinal görüntülerini çıkarıp aynısını istedim. | İkisi de orijinal düzene getirildi (kayıt 32 ve 34). |
+| 22.12.2026 | Orijinal site, Claude | Yenilenen Adreslerim sayfasını denedim. Form hemen açılıyordu; orijinalde önce kayıtlı adresler görünüyor. | Form artık "Yeni ekle" düğmesiyle açılıyor (kayıt 36). |
