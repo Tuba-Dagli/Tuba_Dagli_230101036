@@ -24,7 +24,6 @@ export const useCartStore = defineStore('cart', () => {
       total: round(subtotal + shippingFee)
     }
   })
-  const remainingForFreeShipping = computed(() => Math.max(0, FREE_SHIPPING_LIMIT - totals.value.subtotal))
 
   function round(value: number): number {
     return Math.round(value * 100) / 100
@@ -71,5 +70,5 @@ export const useCartStore = defineStore('cart', () => {
     hydrated.value = true
   }
 
-  return { items, hydrated, count, isEmpty, totals, remainingForFreeShipping, add, updateQuantity, remove, clear, merge, markHydrated }
+  return { items, hydrated, count, isEmpty, totals, add, updateQuantity, remove, clear, merge, markHydrated }
 })

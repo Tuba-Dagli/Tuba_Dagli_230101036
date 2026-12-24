@@ -8,6 +8,8 @@ export const useUiStore = defineStore('ui', () => {
   const activeDrawer = ref<DrawerName | null>(null)
   const activeModal = ref<ModalName | null>(null)
   const quickViewId = ref<string | null>(null)
+  /** Mini sepet ürün eklendiği için mi açıldı? (başlık buna göre değişir) */
+  const cartJustAdded = ref(false)
   const editingAddress = ref<Address | null>(null)
   const toasts = ref<Toast[]>([])
   const cookieConsent = ref<'accepted' | 'rejected' | null>('accepted')
@@ -21,7 +23,13 @@ export const useUiStore = defineStore('ui', () => {
 
   function openDrawer(name: DrawerName): void {
     activeModal.value = null
+    cartJustAdded.value = false
     activeDrawer.value = name
+  }
+
+  function openCartAdded(): void {
+    openDrawer('cart')
+    cartJustAdded.value = true
   }
 
   function closeDrawer(): void {
@@ -87,6 +95,7 @@ export const useUiStore = defineStore('ui', () => {
     activeDrawer,
     activeModal,
     quickViewId,
+    cartJustAdded,
     editingAddress,
     toasts,
     cookieConsent,
@@ -94,6 +103,7 @@ export const useUiStore = defineStore('ui', () => {
     addressesVersion,
     isOverlayOpen,
     openDrawer,
+    openCartAdded,
     closeDrawer,
     openQuickView,
     openModal,

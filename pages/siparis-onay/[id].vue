@@ -70,7 +70,7 @@ useSeoMeta({ title: 'Siparişin alındı', robots: 'noindex' })
       <div class="confirm__grid">
         <div class="confirm__box">
           <h2>Ürünler</h2>
-          <CartItemRow v-for="item in order.items" :key="item.key" :item="item" compact readonly />
+          <CartItemRow v-for="item in order.items" :key="item.key" :item="item" compact />
         </div>
         <div class="confirm__side">
           <div class="confirm__box">

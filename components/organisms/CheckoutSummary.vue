@@ -22,7 +22,7 @@ const totalText = computed(() => formatPrice(total.value))
     <div class="summary__body" :class="{ 'is-open': open }">
       <h2 class="summary__title">Sipariş Özeti</h2>
       <ul class="summary__items">
-        <li v-for="item in cart.items" :key="item.key"><CartItemRow :item="item" compact readonly /></li>
+        <li v-for="item in cart.items" :key="item.key"><CartItemRow :item="item" compact /></li>
       </ul>
       <OrderTotals
         :subtotal="cart.totals.subtotal"

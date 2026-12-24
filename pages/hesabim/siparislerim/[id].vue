@@ -55,7 +55,7 @@ useSeoMeta({ title: () => `Sipariş ${id}`, robots: 'noindex' })
       <div class="order__grid">
         <div class="order__box">
           <h2>Ürünler</h2>
-          <CartItemRow v-for="item in order.items" :key="item.key" :item="item" compact readonly />
+          <CartItemRow v-for="item in order.items" :key="item.key" :item="item" compact />
         </div>
         <div class="order__side">
           <div class="order__box">

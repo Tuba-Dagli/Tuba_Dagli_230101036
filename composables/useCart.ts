@@ -26,7 +26,7 @@ export function useCart() {
       },
       quantity
     )
-    ui.openDrawer('cart')
+    ui.openCartAdded()
     return true
   }
 
@@ -35,7 +35,6 @@ export function useCart() {
     totals: computed(() => cart.totals),
     count: computed(() => cart.count),
     isEmpty: computed(() => cart.isEmpty),
-    remainingForFreeShipping: computed(() => cart.remainingForFreeShipping),
     addToCart,
     updateQuantity: cart.updateQuantity,
     remove: cart.remove
