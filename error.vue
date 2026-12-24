@@ -11,9 +11,9 @@ const notFound = computed(() => props.error.statusCode === 404)
 const title = computed(() => (notFound.value ? 'Sayfa bulunamadı' : 'Bir şeyler ters gitti'))
 const message = computed(() =>
   notFound.value
-    ? props.error.statusMessage && props.error.statusMessage !== 'Page Not Found'
+    ? props.error.statusMessage && !['Page Not Found', 'Sayfa bulunamadı'].includes(props.error.statusMessage)
       ? `${props.error.statusMessage}. Bağlantı eskimiş ya da ürün kaldırılmış olabilir.`
-      : 'Aradığın sayfa ya da dosya mevcut değil veya başka bir yere taşınmış olabilir.'
+      : 'Aradığınız sayfa veya dosya mevcut değil veya başka bir yere taşınmış.'
     : 'Beklenmeyen bir hata oluştu. Lütfen biraz sonra tekrar dene.'
 )
 
@@ -32,13 +32,11 @@ const retry = (): void => {
     <section class="error-page">
       <img :src="BACKGROUND" alt="" class="error-page__bg" aria-hidden="true" />
       <div class="error-page__body">
-        <p class="error-page__code">Hata {{ error.statusCode }}</p>
         <AppHeading :level="1" variant="display" class="error-page__title">{{ title }}</AppHeading>
         <p class="error-page__text">{{ message }}</p>
         <div class="error-page__actions">
           <AppButton variant="outline" class="error-page__btn" @click="goHome">Ana Sayfaya Dön</AppButton>
           <AppButton v-if="!notFound" variant="outline" class="error-page__btn" @click="retry">Tekrar dene</AppButton>
-          <AppButton v-else variant="outline" class="error-page__btn" to="/kampanya/yeni-gelenler" @click="clearError()">Yeni gelenlere göz at</AppButton>
         </div>
       </div>
     </section>
@@ -82,13 +80,6 @@ const retry = (): void => {
   gap: 16px;
   max-width: 720px;
   padding: 56px var(--page-pad);
-}
-
-.error-page__code {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .error-page__title {

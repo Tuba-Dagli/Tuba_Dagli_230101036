@@ -32,7 +32,7 @@ useSeoMeta({ title: 'Giriş Yap', description: 'Hesabına giriş yap; siparişle
 <style scoped>
 .auth-card {
   width: min(400px, 100%);
-  padding: 32px 0;
+  padding: 20px 0 32px;
 }
 
 .auth-card__title {

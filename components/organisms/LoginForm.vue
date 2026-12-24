@@ -42,7 +42,7 @@ function fillDemo(): void {
 
 <template>
   <form class="login-form" novalidate @submit.prevent="submit">
-    <FormField label="E-posta" :for-id="ids.email" :error="errorOf('email')" required>
+    <FormField label="E-Posta" :for-id="ids.email" :error="errorOf('email')">
       <AppInput
         :id="ids.email"
         v-model="form.email"
@@ -53,7 +53,7 @@ function fillDemo(): void {
         @blur="touch('email')"
       />
     </FormField>
-    <FormField label="Parola" :for-id="ids.password" :error="errorOf('password')" required>
+    <FormField label="Parola" :for-id="ids.password" :error="errorOf('password')">
       <div class="login-form__password">
         <AppInput
           :id="ids.password"
@@ -74,7 +74,7 @@ function fillDemo(): void {
       </div>
     </FormField>
 
-    <AppCheckbox v-model="remember">Beni hatırla</AppCheckbox>
+    <AppCheckbox v-model="remember">Beni Hatırla?</AppCheckbox>
 
     <p v-if="auth.errorMessage.value" class="login-form__error" role="alert">{{ auth.errorMessage.value }}</p>
 
@@ -121,6 +121,10 @@ function fillDemo(): void {
   align-self: center;
   color: var(--c-text);
   font-size: 14px;
+  text-decoration: none;
+}
+
+.login-form__forgot:hover {
   text-decoration: underline;
 }
 

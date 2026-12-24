@@ -4,7 +4,7 @@
 import { labelOf } from '~/content/help-center'
 
 usePageSeo({
-  title: labelOf('sss') ?? 'Bilgi tabanı',
+  title: 'Sık Sorulan Sorular ve Yardım',
   description: 'Vans bilgi tabanı: sipariş, ödeme, teslimat, iade, beden tabloları ve kampanyalar.',
   type: 'article'
 })

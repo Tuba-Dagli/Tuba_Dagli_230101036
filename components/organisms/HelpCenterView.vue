@@ -17,7 +17,7 @@ const helpLink = (slug: string): string => `/bilgi/${slug}`
 // Sol menüde açık olan üst başlıklar (aktif sayfanın üst başlığı hep açılır)
 const expanded = ref<Set<string>>(new Set())
 watch(
-  parent,
+  () => parent.value ?? nav.find((item) => item.slug === props.slug && item.children),
   (item) => {
     if (item) expanded.value = new Set([...expanded.value, item.slug])
   },
@@ -284,7 +284,7 @@ watch(
 
         <!-- SSS konu listesi -->
         <template v-else-if="slug === 'sss'">
-          <h1 class="help__title">Sık Sorulan Sorular</h1>
+          <h1 class="help__title">SSS</h1>
           <ul class="help__topics">
             <li v-for="child in sssChildren" :key="child.slug">
               <NuxtLink :to="helpLink(child.slug)" class="help__topic">
@@ -463,7 +463,7 @@ watch(
 }
 
 .help__chev--right {
-  transform: rotate(-90deg);
+  transform: rotate(180deg);
 }
 
 /* İçerik ortak */
