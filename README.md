@@ -153,7 +153,7 @@ Neden: Kullanıcıya özel veri gösteriyor, arama motoru gerekmiyor.
 |---|---|---|
 | Sayfa | 15 | 58 |
 | Layout | 4 | 4 |
-| Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 33 / 52 |
+| Atom / Molekül / Organizma | 15 / 12 / 8 | 19 / 35 / 52 |
 | Pinia store | 5 | 6 |
 | Composable | 6 | 12 |
 | Middleware | 3 | 5 |
@@ -172,7 +172,7 @@ Neden: Kullanıcıya özel veri gösteriyor, arama motoru gerekmiyor.
 | Madde | Durum |
 |---|---|
 | Birim testleri | Var: 52 test |
-| Lighthouse performans ≥ 80 | Var: beş sayfada telefon 91–98, masaüstü 100 |
+| Lighthouse performans ≥ 80 | Var: beş sayfada telefon 93–100, masaüstü 100 |
 | Karanlık tema | Var: menü düğmesinin yanındaki ay simgesi |
 | Erişilebilirlik | Klavye odağı, `aria` etiketleri, "İçeriğe geç" bağlantısı |
 | Canlı yayın, çoklu dil | Yapılmadı |

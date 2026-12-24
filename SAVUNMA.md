@@ -127,7 +127,7 @@ Her birini savunmadan önce bir kez dene; dosyayı kaydedince site kendini yenil
 
 | İstek | Nereyi değiştir |
 |---|---|
-| Ücretsiz kargo sınırını 2.000 TL yap | `utils/checkout.ts` → `FREE_SHIPPING_LIMIT = 2000`. Mini sepetteki ilerleme çubuğu ve sepet tutarı kendiliğinden değişir. |
+| Ücretsiz kargo sınırını 2.000 TL yap | `utils/checkout.ts` → `FREE_SHIPPING_LIMIT = 2000`. Sepet ve ödemedeki kargo ücreti kendiliğinden değişir. |
 | Karanlık temanın zemin rengini değiştir | `assets/css/main.css` → `:root[data-theme='dark']` içindeki `--c-bg` |
 | Duyuru şeridine yeni mesaj ekle | `utils/navigation.ts` → `ANNOUNCEMENTS` dizisi |
 | Listede sayfa başına 12 ürün göster | `components/organisms/ProductListing.vue` → `limit: 24` değerini `12` yap |

@@ -346,6 +346,16 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Bilerek bırakılan farklar:** Karanlık tema düğmesi ve ürün yorumları projenin kendi özellikleridir.
 - **Kontrol:** 52 test, tip kontrolü ve derleme geçti; sayfalar masaüstü, telefon ve karanlık temada açıldı.
 
+### 40. Karşılaştırmanın ikinci bölümü: filtre, sepet ve yardımcı sayfalar
+
+- **İstek:** İlk karşılaştırmada bakılmayan sayfaları da orijinalle karşılaştır, farkları gider.
+- **Filtre:** Panel çekmece olmaktan çıktı; orijinaldeki gibi ürünlerin solunda (dar ekranda üstünde) açılıyor ve düğme "Filtreyi Gizle" oluyor. Sıralama yuvarlak, diğer seçenekler kare kutulu; renkler yuvarlak örneklerle gösteriliyor.
+- **Beden seçimi:** Ürün kartındaki "+" ve ürün sayfasındaki "Beden Seç", fiyatlı beden listesini gösteren "Hızlı Görünüm" çekmecesini açıyor (`SizeList`).
+- **Sepet:** Sepet sayfası ve mini sepet yeniden düzenlendi (`CartLine`); silme onayı ve kupon alanı eklendi, orijinalde olmayan ücretsiz kargo çubuğu kaldırıldı.
+- **Diğer sayfalar:** Sipariş sorgulama formuna e-posta eklendi, ülke seçimi 30 ülkeli bayraklı listeye çevrildi (`flag-icons`, MIT lisanslı). Hediye rehberi, sözleşmeler, bilgi tabanı ve Sürdürülebilirlik sayfalarının düzeni zaten aynıydı.
+- **Bilinen sınır:** Projede tanımlı kupon yoktur; kupon alanı her koda "geçerli değil" yanıtı verir.
+- **Kontrol:** 52 test, tip kontrolü ve derleme geçti; filtreleme, beden seçme, sepete ekleme ve silme masaüstü, telefon ve karanlık temada tıklanarak denendi. Lighthouse yeniden ölçüldü.
+
 ## Öğrencinin verdiği istekler (prompt'lar)
 
 İstekler özetlenerek, verildikleri sırayla aktarılmıştır.

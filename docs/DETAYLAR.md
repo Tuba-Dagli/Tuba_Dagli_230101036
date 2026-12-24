@@ -59,7 +59,7 @@ Firebase istemcisi yalnızca tarayıcıda başlatılır (`plugins/firebase.clien
 | Uç nokta | Açıklama |
 |---|---|
 | `GET /api/health` | Sağlık kontrolü |
-| `GET /api/products` | Liste. Filtreler: `q, category, brand, gender, genders, group, kind, inStock, type, color, size, minPrice, maxPrice, onSale, isNew, bestSeller, tag, ids`. Sıralama: `sort` (`recommended, price-asc, price-desc, newest, bestseller, discount, rating`). Sayfalama: `page`, `limit`. Yanıttaki `facets`: cinsiyet, renk ailesi, ürün tipi, kategori, beden, stok ve fiyat aralığı. |
+| `GET /api/products` | Liste. Filtreler: `q, category, brand, gender, genders, group, kind, inStock, type, color, size, minPrice, maxPrice, onSale, isNew, bestSeller, tag, ids`. Sıralama: `sort` (`recommended, price-asc, price-desc, newest, bestseller, discount, rating, relevance`). Sayfalama: `page`, `limit`. Yanıttaki `facets`: cinsiyet, renk ailesi, ürün tipi, kategori, beden, stok ve fiyat aralığı. |
 | `GET /api/products/:id` | Ürün detayı (id veya slug) |
 | `GET /api/products/:id/variants` | Renk varyantları |
 | `GET /api/products/:id/similar` | Benzer ürünler |
@@ -118,7 +118,7 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
 - **Alışveriş:**
   - `/` ana sayfa
   - `/koleksiyon/[slug]` orijinal sitedeki 106 liste sayfası (Kışa Hazır, Kadın › Kaykay, Outlet …)
-  - `/kategori/[slug]` liste: orijinal sitedeki gibi soldan açılan "Filtrele" çekmecesi (Sıralama, Cinsiyet, Renk, Ürün Tipi, Kategori, Stok Durumu, Beden, iki uçlu fiyat çubuğu; altta "Temizle" ve "Uygula (N)"), "Daha Fazla Göster" ile sayfalama (`?sayfa=2`)
+  - `/kategori/[slug]` liste: orijinal sitedeki gibi sayfa içinde açılan "Filtrele" paneli; geniş ekranda ürünlerin solunda, dar ekranda üstünde (Sıralama, Cinsiyet, Renk, Ürün Tipi, Kategori, Stok Durumu, Beden, iki uçlu fiyat çubuğu), "Daha Fazla Göster" ile sayfalama (`?sayfa=2`)
   - `/arama`
   - `/urun/[id]` detay: galeri, renk varyantları, beden, yorumlar, benzer ürünler
   - `/marka`, `/marka/[slug]` seriler
@@ -151,22 +151,22 @@ Sayfalar orijinal sitedeki gibi birkaç ortak iskelete ayrılır; aynı türdeki
   - `error.vue`: 404 ve genel hata
   - `[...slug].vue`: eşleşmeyen adres → 404
 - **Modal ve çekmeceler:**
-  - mini sepet, ana menü (mobil menü), filtre çekmecesi
+  - mini sepet, ana menü (mobil menü)
   - adres modalı, giriş modalı, beden tablosu
-  - hızlı bakış, arama paneli (orijinaldeki gibi: "Trend Olanlar" etiketleri, üç model kartı, yardım bağlantıları; yazınca öneriler)
+  - hızlı görünüm (beden listesi; ürün kartındaki "+" ve ürün sayfasındaki "Beden Seç" açar), sepetten çıkarma onayı, arama paneli (orijinaldeki gibi: "Trend Olanlar" etiketleri, üç model kartı, yardım bağlantıları; yazınca öneriler)
   - bildirim (toast), çerez onayı
 
 ## Lighthouse sonuçları
 
-Ölçüm 23 Aralık 2026'da, üretim derlemesinde (`npm run build`), kendi bilgisayarımızda ve Chrome ile yapıldı. Puanlar bilgisayara ve ölçüme göre birkaç puan değişebilir.
+Ölçüm 24 Aralık 2026'da, üretim derlemesinde (`npm run build`), kendi bilgisayarımızda ve Chrome ile yapıldı. Puanlar bilgisayara ve ölçüme göre birkaç puan değişebilir.
 
 | Sayfa | Telefon (önce) | Telefon | Masaüstü | Erişilebilirlik | En iyi uygulamalar | SEO |
 |---|---|---|---|---|---|---|
-| Ana sayfa | 73 | 96 | 100 | 97 | 100 | 100 |
-| Çok Satanlar (liste) | 91 | 92 | 100 | 99 | 100 | 100 |
+| Ana sayfa | 73 | 97 | 100 | 97 | 100 | 100 |
+| Çok Satanlar (liste) | 91 | 94 | 100 | 99 | 100 | 100 |
 | Ürün sayfası | 91 | 96 | 100 | 100 | 100 | 100 |
-| SSS | 93 | 98 | 100 | 100 | 100 | 100 |
-| Kaykay | 80 | 91 | 100 | 100 | 100 | 100 |
+| SSS | 93 | 100 | 100 | 100 | 100 | 100 |
+| Kaykay | 80 | 93 | 100 | 100 | 100 | 100 |
 
 Neler yapıldı:
 - Slayt videosu ve gizli slaytların görselleri sayfa yüklendikten sonra iner; videonun ilk karesi kapak görseli olarak gösterilir.
