@@ -195,7 +195,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
   background: none;
   border: 0;
   font-size: 16px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 24px;
   text-align: left;
   text-decoration: none;
@@ -264,9 +264,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
   width: 40px;
   height: 40px;
   padding: 0;
-  color: #fff;
-  background: none;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  border-radius: 50%;
+  color: #000;
+  background: #fff;
+  border: 0;
 }
 </style>

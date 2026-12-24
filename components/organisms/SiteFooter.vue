@@ -77,9 +77,9 @@ function subscribe(email: string): void {
 
 .footer__main {
   display: grid;
-  grid-template-columns: minmax(0, 407px) minmax(0, 407px);
-  justify-content: space-between;
-  gap: 32px;
+  /* Orijinaldeki gibi e-bülten, bağlantı bölümlerinin altında aynı sütundadır */
+  grid-template-columns: clamp(340px, 26.6vw, 408px);
+  gap: 24px;
   padding: 24px var(--page-pad) 0;
 }
 

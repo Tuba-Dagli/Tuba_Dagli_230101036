@@ -153,11 +153,19 @@ const accountLabel = computed(() => (auth.isLoggedIn ? `Hesabım (${auth.firstNa
   transition: background-color 0.2s ease;
 }
 
+.icon-btn :deep(path) {
+  stroke-width: 2;
+}
+
 .icon-btn:hover {
   background: var(--c-surface-2);
 }
 
-.header--overlay:not(.header--solid) .icon-btn:hover {
+.header--overlay:not(.header--solid) .icon-btn :deep(path) {
+  stroke-width: 2;
+}
+
+.icon-btn:hover {
   background: #2b2b2b;
 }
 

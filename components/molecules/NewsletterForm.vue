@@ -22,7 +22,7 @@ function submit(): void {
   <form class="newsletter" :class="{ 'newsletter--dark': dark }" novalidate @submit.prevent="submit">
     <label class="newsletter__title" for="newsletter-email">En güncel haberler ve özel teklifler için e-bültene kaydolun</label>
     <div class="newsletter__row">
-      <input id="newsletter-email" v-model="email" type="email" placeholder="E-posta adresiniz..." autocomplete="email" />
+      <input id="newsletter-email" v-model="email" type="email" placeholder="E-Posta adresiniz..." autocomplete="email" />
       <button type="submit" aria-label="Kaydol"><AppIcon name="arrow-right" :size="20" /></button>
     </div>
     <AppCheckbox v-model="consent" class="newsletter__consent">
@@ -43,7 +43,7 @@ function submit(): void {
   display: block;
   margin-bottom: 5px;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 16px;
   text-transform: uppercase;
 }

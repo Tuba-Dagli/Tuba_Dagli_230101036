@@ -7,7 +7,7 @@ const props = withDefaults(defineProps<{ name: IconName; size?: number; label?: 
 const PATHS: Record<IconName, string> = {
   menu: 'M3 6h18M3 12h18M3 18h18',
   search: 'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14z M16.5 16.5L21 21',
-  user: 'M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8z M4 21c0-4 4-6 8-6s8 2 8 6',
+  user: 'M12 3a3.2 3.2 0 1 0 0 6.4a3.2 3.2 0 1 0 0-6.4z M5.5 21v-6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v6',
   heart: 'M12 20s-7-4.5-9-9c-1.3-3 .8-6.5 4.3-6.5 2 0 3.6 1.2 4.7 2.8 1.1-1.6 2.7-2.8 4.7-2.8 3.5 0 5.6 3.5 4.3 6.5-2 4.5-9 9-9 9z',
   'heart-filled': 'M12 20s-7-4.5-9-9c-1.3-3 .8-6.5 4.3-6.5 2 0 3.6 1.2 4.7 2.8 1.1-1.6 2.7-2.8 4.7-2.8 3.5 0 5.6 3.5 4.3 6.5-2 4.5-9 9-9 9z',
   bag: 'M5 8h14l-1 12H6L5 8z M9 8V7a3 3 0 0 1 6 0v1',
@@ -18,7 +18,7 @@ const PATHS: Record<IconName, string> = {
   'chevron-up': 'M6 15l6-6 6 6',
   plus: 'M12 5v14M5 12h14',
   minus: 'M5 12h14',
-  filter: 'M4 7h16M7 12h10M10 17h4',
+  filter: 'M3 6h10 M17 6h4 M13 3.5v5 M3 12h4 M11 12h10 M11 9.5v5 M3 18h10 M17 18h4 M13 15.5v5',
   check: 'M5 12l5 5 9-10',
   truck: 'M2 6h12v10H2z M14 10h4l3 3v3h-7 M6 19a1.5 1.5 0 1 0 0-3a1.5 1.5 0 1 0 0 3z M17 19a1.5 1.5 0 1 0 0-3a1.5 1.5 0 1 0 0 3z',
   return: 'M9 14L4 9l5-5 M4 9h11a5 5 0 0 1 0 10h-3',
