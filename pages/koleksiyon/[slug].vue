@@ -19,6 +19,9 @@ const crumbs = computed(() =>
   }))
 )
 
+// Orijinalde Çok Satanlar sayfasında panel "Çok Satanlar" seçili açılır
+const defaultSort = slug === 'cok-satanlar' ? 'bestseller' : 'recommended'
+
 usePageSeo(() => ({
   title: collection.value?.seoTitle ?? 'Ürünler',
   description: collection.value ? `${collection.value.title}: ${collection.value.productCount} ürün.` : 'Ürün listesi'
@@ -30,7 +33,7 @@ usePageSeo(() => ({
     <div v-if="error" class="page-section"><ErrorState :message="errorText" @retry="refresh()" /></div>
     <template v-else-if="collection">
       <div class="collection__crumbs"><Breadcrumb :items="crumbs" /></div>
-      <ProductListing :fetch-key="`collection:${slug}`" :title="collection.title" :base-query="{ collection: slug }" />
+      <ProductListing :fetch-key="`collection:${slug}`" :title="collection.title" :base-query="{ collection: slug }" :default-sort="defaultSort" />
     </template>
     <div v-else class="state-center" aria-busy="true"><AppSpinner :size="36" /></div>
   </div>

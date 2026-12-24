@@ -1,7 +1,7 @@
 <script setup lang="ts">
-// Organism: filtre paneli — orijinal sitedeki "Filtrele" çekmecesinin bölümleri, aynı sırayla:
+// Organism: filtre paneli — orijinal sitedeki "Filtrele" panelinin bölümleri, aynı sırayla:
 // Sıralama, Cinsiyet, Renk, Ürün Tipi, Kategori, Stok Durumu, Beden, Fiyat.
-// Seçim hemen uygulanır (liste ve "Uygula (N)" sayısı güncellenir); çekmecenin alt düğmeleri ProductListing'dedir.
+// Seçim hemen uygulanır. Sıralama tek seçimli (yuvarlak), diğerleri çok seçimlidir (kare kutu).
 import type { FacetValue, Gender, ProductFacets, ProductGroup, ProductQuery, SortOption } from '~/types'
 
 const props = defineProps<{ facets: ProductFacets | null; query: ProductQuery; sort: SortOption }>()
@@ -37,9 +37,7 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
     <FilterGroup v-model:open="open.sort" title="Sıralama">
       <ul class="filters__list">
         <li v-for="option in sortOptions" :key="option.value">
-          <button type="button" class="filters__item" :class="{ 'is-selected': sort === option.value }" :aria-pressed="sort === option.value" @click="emit('sort', option.value)">
-            {{ option.label }}
-          </button>
+          <AppRadio :model-value="sort" name="listing-sort" :value="option.value" :label="option.label" @update:model-value="emit('sort', option.value)" />
         </li>
       </ul>
     </FilterGroup>
@@ -50,9 +48,7 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
       <FilterGroup v-if="facets.genders.length" v-model:open="open.genders" title="Cinsiyet" :count="countOf('genders')">
         <ul class="filters__list">
           <li v-for="facet in facets.genders" :key="facet.value">
-            <button type="button" class="filters__item" :class="{ 'is-selected': isSelected('genders', facet.value) }" :aria-pressed="isSelected('genders', facet.value)" @click="toggle('genders', facet.value)">
-              {{ label(facet) }}
-            </button>
+            <AppCheckbox :model-value="isSelected('genders', facet.value)" :label="label(facet)" @update:model-value="toggle('genders', facet.value)" />
           </li>
         </ul>
       </FilterGroup>
@@ -62,7 +58,7 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
           <li v-for="facet in facets.colors" :key="facet.value">
             <button type="button" class="filters__color" :class="{ 'is-selected': isSelected('color', facet.value) }" :aria-pressed="isSelected('color', facet.value)" @click="toggle('color', facet.value)">
               <span class="filters__dot" :style="{ background: facet.hex }" aria-hidden="true"></span>
-              {{ facet.label }}
+              <span class="filters__color-name">{{ facet.label }}</span>
             </button>
           </li>
         </ul>
@@ -71,9 +67,7 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
       <FilterGroup v-if="facets.groups.length" v-model:open="open.group" title="Ürün Tipi" :count="countOf('group')">
         <ul class="filters__list">
           <li v-for="facet in facets.groups" :key="facet.value">
-            <button type="button" class="filters__item" :class="{ 'is-selected': isSelected('group', facet.value) }" :aria-pressed="isSelected('group', facet.value)" @click="toggle('group', facet.value)">
-              {{ label(facet) }}
-            </button>
+            <AppCheckbox :model-value="isSelected('group', facet.value)" :label="label(facet)" @update:model-value="toggle('group', facet.value)" />
           </li>
         </ul>
       </FilterGroup>
@@ -81,17 +75,13 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
       <FilterGroup v-if="facets.kinds.length" v-model:open="open.kind" title="Kategori" :count="countOf('kind')">
         <ul class="filters__list">
           <li v-for="facet in facets.kinds" :key="facet.value">
-            <button type="button" class="filters__item" :class="{ 'is-selected': isSelected('kind', facet.value) }" :aria-pressed="isSelected('kind', facet.value)" @click="toggle('kind', facet.value)">
-              {{ label(facet) }}
-            </button>
+            <AppCheckbox :model-value="isSelected('kind', facet.value)" :label="label(facet)" @update:model-value="toggle('kind', facet.value)" />
           </li>
         </ul>
       </FilterGroup>
 
       <FilterGroup v-model:open="open.stock" title="Stok Durumu" :count="inStock ? 1 : 0">
-        <button type="button" class="filters__item" :class="{ 'is-selected': inStock }" :aria-pressed="inStock" @click="emit('update', { inStock: inStock ? undefined : true })">
-          Stoğu Olanlar
-        </button>
+        <AppCheckbox :model-value="inStock" label="Stoğu Olanlar" @update:model-value="emit('update', { inStock: inStock ? undefined : true })" />
       </FilterGroup>
 
       <FilterGroup v-if="facets.sizes.length" v-model:open="open.size" title="Beden" :count="countOf('size')">
@@ -126,84 +116,73 @@ const priceSelected = computed(() => (props.query.minPrice != null || props.quer
 
 .filters__list {
   display: grid;
-  gap: 4px;
+  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.filters__item {
-  padding: 6px 0;
-  color: var(--c-text);
-  background: none;
-  border: 0;
-  font-size: 14px;
-  line-height: 20px;
-  text-align: left;
-}
-
-.filters__item:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.filters__item.is-selected {
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .filters__colors {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px 4px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .filters__color {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
   width: 100%;
-  padding: 6px 8px;
+  padding: 4px 0;
   color: var(--c-text);
-  background: var(--c-surface-2);
-  border: 1px solid transparent;
-  font-size: 14px;
-  text-align: left;
+  background: none;
+  border: 0;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.filters__color-name {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .filters__color.is-selected {
-  border-color: var(--c-text);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .filters__dot {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
   border: 1px solid var(--c-line);
   border-radius: 50%;
-  flex-shrink: 0;
+}
+
+.is-selected .filters__dot {
+  outline: 2px solid var(--c-text);
+  outline-offset: 2px;
 }
 
 .filters__sizes {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 6px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .filters__sizes button {
-  width: 100%;
+  min-width: 46px;
   height: 40px;
+  padding: 0 12px;
   color: var(--c-text);
   background: var(--c-bg);
-  border: 1px solid var(--c-line-strong);
-  border-radius: 2px;
+  border: 1px solid var(--c-line);
   font-size: 12px;
 }
 

@@ -3,7 +3,7 @@
 import type { LocationQuery, LocationQueryRaw } from 'vue-router'
 import type { Gender, ProductGroup, ProductQuery, SortOption } from '~/types'
 
-const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller']
+const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller', 'relevance']
 const GENDERS: Gender[] = ['kadin', 'erkek', 'cocuk', 'unisex']
 const GROUPS: ProductGroup[] = ['ayakkabi', 'giyim', 'aksesuar']
 
@@ -90,7 +90,7 @@ export const SORT_OPTIONS: Array<{ value: SortOption; label: string }> = [
   { value: 'newest', label: 'Yeni Gelenler' },
   { value: 'bestseller', label: 'Çok Satanlar' },
   { value: 'discount', label: 'İndirime Göre' },
-  { value: 'rating', label: 'En Yüksek Puan' }
+  { value: 'relevance', label: 'En Alakalı' }
 ]
 
 /** Sabit sayfa filtrelerinin (kategori, kampanya…) üzerine URL'deki tanımlı alanları yazar */

@@ -10,13 +10,14 @@ const props = withDefaults(
     baseQuery?: ProductQuery
     endpoint?: '/products' | '/search'
     description?: string
+    /** Adreste sıralama yokken panelde seçili görünen sıralama */
+    defaultSort?: SortOption
   }>(),
-  { baseQuery: () => ({}), endpoint: '/products', description: '' }
+  { baseQuery: () => ({}), endpoint: '/products', description: '', defaultSort: 'recommended' }
 )
 
 const route = useRoute()
 const router = useRouter()
-const ui = useUiStore()
 
 const userQuery = computed(() => queryToProductQuery(route.query))
 const query = computed<ProductQuery>(() => ({ ...mergeProductQuery(props.baseQuery, userQuery.value), limit: 24 }))
@@ -66,14 +67,14 @@ function scrollToList(): void {
 }
 
 const sort = computed<SortOption>({
-  get: () => userQuery.value.sort ?? 'recommended',
-  set: (value) => update({ sort: value === 'recommended' ? undefined : value })
+  get: () => userQuery.value.sort ?? props.defaultSort,
+  set: (value) => update({ sort: value === props.defaultSort ? undefined : value })
 })
 
-// Orijinal sitedeki gibi "Filtrele" her genişlikte soldan açılan çekmeceyi açar
-function openFilters(): void {
-  ui.openDrawer('filters')
-}
+// Orijinal sitedeki gibi "Filtrele" sayfanın içinde panel açar: geniş ekranda ürünlerin solunda,
+// dar ekranda ürünlerin üstünde; düğmenin yazısı "Filtreyi Gizle" olur.
+const filtersOpen = ref(false)
+const filterText = computed(() => (filtersOpen.value ? 'Filtreyi Gizle' : 'Filtrele'))
 const sortValue = computed(() => sort.value)
 
 // Seçili filtreler etiket olarak gösterilir; her biri tek tıkla kaldırılabilir.
@@ -127,8 +128,8 @@ const chips = computed<ActiveChip[]>(() => {
     <!-- Orijinaldeki gibi başlık, "Filtrele" ve ürün sayısı kaydırınca birlikte üstte kalır -->
     <div ref="listTop" class="listing__toolbar">
       <AppHeading :level="1" variant="page" class="listing__title">{{ title }}</AppHeading>
-      <button type="button" class="listing__filter-btn" :aria-expanded="ui.activeDrawer === 'filters'" @click="openFilters">
-        Filtrele
+      <button type="button" class="listing__filter-btn" :aria-expanded="filtersOpen" aria-controls="listing-filters" @click="filtersOpen = !filtersOpen">
+        {{ filterText }}
         <AppIcon name="filter" :size="18" />
       </button>
       <p class="listing__count" aria-live="polite">{{ countText }}</p>
@@ -139,7 +140,10 @@ const chips = computed<ActiveChip[]>(() => {
       <li><button type="button" class="listing__clear" @click="clearAll">Tümünü temizle</button></li>
     </ul>
 
-    <div class="listing__layout">
+    <div class="listing__layout" :class="{ 'has-filters': filtersOpen }">
+      <aside v-show="filtersOpen" id="listing-filters" class="listing__filters" aria-label="Filtreler">
+        <FilterPanel v-if="filtersOpen" :facets="facets" :query="userQuery" :sort="sortValue" @update="update" @sort="sort = $event" />
+      </aside>
       <div class="listing__content">
         <ErrorState v-if="error" :message="errorText" @retry="refresh()" />
         <template v-else>
@@ -162,18 +166,6 @@ const chips = computed<ActiveChip[]>(() => {
         </template>
       </div>
     </div>
-
-    <BaseDrawer :open="ui.activeDrawer === 'filters'" title="Filtrele" side="left" width="420px" @close="ui.closeDrawer()">
-      <div class="listing__drawer">
-        <FilterPanel :facets="facets" :query="userQuery" :sort="sortValue" @update="update" @sort="sort = $event" />
-      </div>
-      <template #footer>
-        <div class="listing__drawer-actions">
-          <button type="button" class="listing__drawer-clear" :disabled="!filtered" @click="clearAll">Temizle</button>
-          <button type="button" class="listing__drawer-apply" @click="ui.closeDrawer()">Uygula ({{ meta.total }})</button>
-        </div>
-      </template>
-    </BaseDrawer>
   </section>
 </template>
 
@@ -276,45 +268,57 @@ const chips = computed<ActiveChip[]>(() => {
   pointer-events: none;
 }
 
-.listing__drawer {
-  padding: 0 24px 24px;
-}
-
-.listing__drawer-actions {
+.listing__layout.has-filters {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: 350px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
 }
 
-.listing__drawer-clear,
-.listing__drawer-apply {
-  height: 48px;
-  border: 1px solid var(--c-text);
-  font-size: 16px;
-  font-weight: 600;
+.listing__filters {
+  position: sticky;
+  top: calc(var(--header-offset, var(--header-h)) + 80px);
+  max-height: calc(100vh - var(--header-offset, var(--header-h)) - 80px);
+  padding-bottom: 24px;
+  overflow-y: auto;
+  transition: top 0.3s ease;
 }
 
-.listing__drawer-clear {
-  color: var(--c-text);
-  background: var(--c-bg);
+@media (max-width: 1279px) {
+  .listing__layout.has-filters {
+    grid-template-columns: 252px minmax(0, 1fr);
+  }
 }
 
-.listing__drawer-clear:disabled {
-  color: var(--c-disabled-text);
-  border-color: var(--c-line);
-  cursor: not-allowed;
-}
+/* Dar ekranda başlık ve sayı solda, "Filtrele" sağda; panel ürünlerin üstünde açılır */
+@media (max-width: 1023px) {
+  .listing__layout.has-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-.listing__drawer-apply {
-  color: #fff;
-  background: var(--c-dark);
+  .listing__filters {
+    position: static;
+    max-height: none;
+  }
+
+  .listing__toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 16px;
+  }
+
+  .listing__count {
+    grid-row: 2;
+    margin-left: 0;
+  }
+
+  .listing__filter-btn {
+    grid-row: 1;
+    grid-column: 2;
+  }
 }
 
 @media (max-width: 575px) {
-  .listing__toolbar {
-    gap: 12px;
-  }
-
   .listing__count {
     font-size: 14px;
   }

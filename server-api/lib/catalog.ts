@@ -17,7 +17,7 @@ import type {
 import { db } from './db'
 import { badRequest, notFound } from './errors'
 
-const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller']
+const SORTS: SortOption[] = ['recommended', 'newest', 'price-asc', 'price-desc', 'discount', 'rating', 'bestseller', 'relevance']
 const GENDERS: Gender[] = ['kadin', 'erkek', 'cocuk', 'unisex']
 const GROUPS: ProductGroup[] = ['ayakkabi', 'giyim', 'aksesuar']
 

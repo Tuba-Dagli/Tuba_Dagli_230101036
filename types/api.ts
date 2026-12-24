@@ -1,6 +1,6 @@
 import type { Gender, Product } from './product'
 
-export type SortOption = 'recommended' | 'newest' | 'price-asc' | 'price-desc' | 'discount' | 'rating' | 'bestseller'
+export type SortOption = 'recommended' | 'newest' | 'price-asc' | 'price-desc' | 'discount' | 'rating' | 'bestseller' | 'relevance'
 
 /** Filtre panelindeki "Ürün Tipi": ürünün ana grubu */
 export type ProductGroup = 'ayakkabi' | 'giyim' | 'aksesuar'
