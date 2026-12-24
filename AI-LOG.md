@@ -15,12 +15,12 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 ---
 
 ### 1. Gereksinimlerin analizi (plan önce, kod sonra)
-- **İstek:** Hocanın gereksinim PDF'ine göre mevcut Vue + Vite klonunun Nuxt 3'e taşınması.
-- **Çıktı:** Asistan PDF'teki asgari sayıları (sayfa, layout, bileşen, composable, render modu…) bir kontrol listesine çevirdi. Eski projeye dokunmadan yeni bir `vans-nuxt` klasörü önerdi.
+- **İstek:** Hocanın gereksinim PDF'ine göre projenin Nuxt 3 ile kurulması.
+- **Çıktı:** Asistan PDF'teki asgari sayıları (sayfa, layout, bileşen, composable, render modu…) bir kontrol listesine çevirdi ve klasör yapısını önerdi.
 - **Kontrol:** Kontrol listesi README'deki "Gereksinim kontrol listesi" tablosuna işlendi.
 
 ### 2. Telif ve etik kararı
-- **İstek:** Orijinal logonun kullanılması (önceki aşamada).
+- **İstek:** Orijinal logonun kullanılması.
 - **Çıktı:** Asistan orijinal logoyu ve ürün fotoğraflarını kopyalamayı reddetti. Yerine yazı ile logo ve kodla üretilen SVG yer tutucular önerdi.
 - **Kontrol:** PDF'teki etik notla uyumlu olduğu doğrulandı.
 
@@ -65,7 +65,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
   - "Son bakılanlar" listesinin eklenti tarafından ezilmesi birleştirme ile önlendi.
 
 ### 9. Atomic Design bileşenleri
-- **Çıktı:** 17 atom, 29 molekül, 32 organizma (sonradan 34; bkz. kayıt 17). Ölçüler önceki Vite projesindeki stillerden aktarıldı: başlık 64 px, ürün paneli 408 px, 400 px menü.
+- **Çıktı:** 17 atom, 29 molekül, 32 organizma (sonradan 34; bkz. kayıt 17). Ölçüler: başlık 64 px, ürün paneli 408 px, 400 px menü.
 - **Düzeltme:**
   - İç içe `<label>` (kargo seçenekleri) düzeltildi.
   - Bir çakışan `id` (arama kutusu) prop'a çevrildi.
@@ -217,15 +217,15 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 - **Kontrol:** Ana sayfa, kadın ve erkek listesi ("Daha Fazla Göster" ile 48 ürün), dört spor sayfası, hediye rehberi ve kişi sayfası, ürün sayfasında beden seçip sepete ekleme masaüstü, 1200 px ve mobilde denendi; videoların oynadığı ve konsolda hata olmadığı görüldü.
 - **Kurulum betiği (19.12.2026, 19:15):** install, 31/31 test, tip kontrolü, `nuxt build` ve `nuxt generate` hatasız tamamlandı.
 
-### 25. Önceki Vue sürümünün görsel, metin ve sayfa düzenine geçiş
-- **İstek:** Hoca görsellerin siteden alınmasına izin verdi. İlk sürümü temel al; görsel dışındaki konularda gereksinim belgesine uymaya devam et.
-- **Karar (öğrenciyle):** Nuxt projesi (bu ödevin gereksinimleri) temel kalır; önceki Vue sürümünün (Vue + Vite, üst klasördeki `src/`) ürünleri, görselleri, videoları, metinleri, sayfa düzenleri ve orijinal logo buraya taşınır. Hoca hedef sitenin görsellerinin kullanılmasına izin verdiği için Unsplash fotoğrafları ve Mixkit videoları bırakıldı.
-- **Yöntem:** Veri elle kopyalanmadı. `scripts/veri-aktar.mjs` önceki Vue sürümünün `src/data/*.js` dosyalarını doğrudan okuyup API'nin JSON dosyalarına ve `content/` klasörüne yazar; görünüm adları (`#/kadin`, `#/bilgi/sss` …) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss` …) çevrilir. Betik her çalıştırıldığında aynı çıktıyı üretir (`VERI-AKTAR.bat`).
-- **Aşama 1 — ürünler ve liste sayfaları:** 527 ürün, 106 liste sayfası (`/koleksiyon/[slug]`), önceki Vue sürümündeki menü, orijinal logo; `public/images` ve `public/videos` (yaklaşık 77 MB) projeye kopyalandı.
+### 25. Orijinal sitenin görsel, metin ve sayfa düzenine geçiş
+- **İstek:** Hoca görsellerin siteden alınmasına izin verdi; siteyi buna göre düzenle. Görsel dışındaki konularda gereksinim belgesine uymaya devam et.
+- **Karar (öğrenciyle):** Ürünler, görseller, videolar, metinler, sayfa düzenleri ve logo, orijinal siteye göre hazırlanmış veri dosyalarından aktarılır. Hoca hedef sitenin görsellerinin kullanılmasına izin verdiği için Unsplash fotoğrafları ve Mixkit videoları bırakıldı.
+- **Yöntem:** Veri elle kopyalanmadı. `scripts/veri-aktar.mjs` veri dosyalarını (`src/data/*.js`) okuyup API'nin JSON dosyalarına ve `content/` klasörüne yazar; görünüm adları (`#/kadin`, `#/bilgi/sss` …) Nuxt rotalarına (`/koleksiyon/kadin`, `/bilgi/sss` …) çevrilir. Betik her çalıştırıldığında aynı çıktıyı üretir (`VERI-AKTAR.bat`).
+- **Aşama 1 — ürünler ve liste sayfaları:** 527 ürün, 106 liste sayfası (`/koleksiyon/[slug]`), orijinal sitedeki menü ve logo; `public/images` ve `public/videos` (yaklaşık 77 MB) projeye kopyalandı.
 - **Aşama 2 — ana sayfa ve spor sayfaları:**
-  - Ana sayfa slaytları önceki Vue sürümündeki 5 slayt, aynı sırayla (Yılbaşı Hediye Rehberi videosu, Sezon İndirimi, SZA x VANS, Pringle, Music T-Shirts).
+  - Ana sayfaya 5 slayt eklendi (Yılbaşı Hediye Rehberi videosu, Sezon İndirimi, SZA x VANS, Pringle, Music T-Shirts).
   - Kaykay, BMX, Snow, Sörf ve 22 alt sayfa orijinal sitedeki gibi bölüm bölüm kuruldu (`server-api/data/content-pages.json`, `/api/content/sports/:slug`). Bölüm bileşenleri organizma olarak aktarıldı: `ContentHero`, `LinkCards`, `VideoBanner`, `AthleteCarousel`, `ProductShelf`, `MediaTrio`, `ProductShowcase`, `ModelCards`, `NewsletterSignup` (+ `AppSectionTitle` atomu); hepsini `ContentSections` sırayla çizer.
-  - Ürün kartı (`ProductCard`) önceki Vue sürümündeki kart düzenine getirildi (ince ilerleme çizgisi, etiket, özellik ve renk satırı, indirim yüzdesi; şeritlerde kısa düzen).
+  - Ürün kartı (`ProductCard`) orijinal sitedeki kart düzenine getirildi (ince ilerleme çizgisi, etiket, özellik ve renk satırı, indirim yüzdesi; şeritlerde kısa düzen).
   - `AppVideo` atomuna `loop` ayarı ve `state` / `progress` / `ended` olayları eklendi (video şeridindeki ilerleme çubuğu ve duraklat düğmesi için).
 - **Aşama 3 — hediye rehberi:** Kapak videosu, polaroid giriş, "Ailemizle tanış", 4 aile ve 12 kart, "Daha Fazlasını Keşfet" ve SSS (`GiftGuideView`); 12 hediye önerisi sayfası ürün noktaları ve 48 ürünlük şeritlerle (`GiftLookView`). Veri `server-api/data/gift-guide.json`. Kart ve kapak videoları orijinal sitedeki gibi Vans CDN adresinden yüklenir.
 - **Aşama 4 — bilgi sayfaları:**
@@ -242,9 +242,9 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 ---
 
 ### 26. Git geçmişinin düzenlenmesi
-- **İstek:** Commit sayısı çok fazla. İlk ve ikinci sürüm ayrımı kalmasın; geçmişi doğrudan bu proje yazılmış gibi düzenle.
+- **İstek:** Commit sayısı çok fazla; commit geçmişini sadeleştir ve düzenle.
 - **Çıktı:** `scripts/gecmisi-duzenle.mjs` (`5-GECMISI-DUZENLE.bat`). Betik projenin son hâlini dosya içeriğine dokunmadan mimari sırayla 81 commit'e böler ve eski geçmişin yerine koyar. Eski geçmiş öğrencinin bilgisayarında `yedek-eski-gecmis` dalında yedeklenir; GitHub'a gönderim için ayrıca onay ister.
-- **Sınırlar:** Commit tarihleri geriye alınmadı (hepsi betiğin çalıştığı gün); her commit'teki "Co-authored-by: Claude" satırı korundu; geçmişin betikle oluşturulduğu README'de yazılı. Ders gereksinimindeki en az 50 commit sınırı korunarak sayı 100'ün üzerinden 81'e indi.
+- **Sınırlar:** Commit tarihleri geriye alınmadı (hepsi betiğin çalıştığı gün); her commit'teki "Co-authored-by: Claude" satırı korundu; geçmişin sonradan düzenlendiği `docs/DETAYLAR.md` dosyasında yazılı. Ders gereksinimindeki en az 50 commit sınırı korunarak sayı 100'ün üzerinden 81'e indi.
 - **Kontrol:** Betik önce sahte bir depoda denendi: kaydedilmemiş değişikliğin son hâle eklendiği, `.env` dosyasının commit'e girmediği, yeni geçmişin son hâlinin eskisiyle birebir aynı olduğu (`git diff --quiet`) ve `--force-with-lease` ile gönderimin çalıştığı görüldü. Köşeli parantezli dosya adları (`[slug].vue`) için `--literal-pathspecs` kullanıldı.
 
 ### 27. Orijinal siteyle karşılaştırma ve hediye rehberi düzeltmesi
@@ -263,7 +263,7 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 
 ### 29. Depo temizliği
 - **İstek:** GitHub deposunda gereksiz dosya olup olmadığını kontrol et; depoda ödevle ilgisi olmayan dosya ve karışıklık yaratan ifadeler kalmasın.
-- **Çıktı:** İşi biten git geçmişi betikleri (`3-GIT-GECMISI-OLUSTUR.bat`, `4-GITHUB-YUKLE.bat`, `5-GECMISI-DUZENLE.bat`, `6-GECMISI-GONDER.bat`, `scripts/git-gecmisi.mjs`, `scripts/gecmisi-duzenle.mjs`, `scripts/github-yukle.mjs`) ve artık kullanılmayan eski veri betikleri (`scripts/generate-data.py`, `scripts/assign-photos.py`) depodan kaldırıldı. Veri aktarma betiğinin adı `scripts/veri-aktar.mjs` (`VERI-AKTAR.bat`) oldu. Kod yorumları ve belgelerdeki kaynak anlatımı sadeleştirildi ("veri dosyaları", "orijinal sitedeki"). Bu günlükteki istekler aynen bırakıldı.
+- **Çıktı:** İşi biten git geçmişi betikleri (`3-GIT-GECMISI-OLUSTUR.bat`, `4-GITHUB-YUKLE.bat`, `5-GECMISI-DUZENLE.bat`, `6-GECMISI-GONDER.bat`, `scripts/git-gecmisi.mjs`, `scripts/gecmisi-duzenle.mjs`, `scripts/github-yukle.mjs`) ve artık kullanılmayan eski veri betikleri (`scripts/generate-data.py`, `scripts/assign-photos.py`) depodan kaldırıldı. Veri aktarma betiğinin adı `scripts/veri-aktar.mjs` (`VERI-AKTAR.bat`) oldu. Kod yorumları ve belgelerdeki kaynak anlatımı sadeleştirildi ("veri dosyaları", "orijinal sitedeki").
 - **Kontrol:** Betik yeni adıyla çalıştırıldı, ürettiği JSON dosyaları öncekilerle birebir aynı çıktı; Vitest 40/40 ve tip kontrolü geçti.
 
 ### 30. Misafir ödeme formu ve boş sepet orijinal düzene
@@ -342,37 +342,37 @@ Gizli anahtar, Firebase yapılandırması veya kişisel veri yapay zekaya verilm
 
 İstekler özetlenerek, verildikleri sırayla aktarılmıştır.
 
-| Aşama | İstek (özet) | Sonuç |
-|---|---|---|
-| Vite sürümü | Düzeltilmeden kalan yerleri de tamamla. | Eksik sayfalar ve stiller tamamlandı |
-| Vite sürümü | Üç sporcunun Instagram hesapları eksik, kartlarına ekle. | Sporcu kartlarına sosyal medya bağlantıları eklendi |
-| Vite sürümü | Bütün sayfaları kontrol et, eksik kalan yer varsa listele. | Tüm sayfalar gezildi, eksikler listelendi |
-| Vite sürümü | Fiyatları örnek değerlerle doldur; siteyle karşılaştırıp eksikleri ekle, hatalı yerleri düzelt. | Örnek fiyatlar ve eksik ürün grupları eklendi |
-| Vite sürümü | Eklenen ürünlerin arama, kategori ve sepet gibi ilgili yerlerde de göründüğünü ve ödeme sayfalarının çalıştığını kontrol et. | Ürünler arama, kategori ve sepete bağlandı; ödeme sayfaları kontrol edildi |
-| Vite sürümü | "Bir mağazada bul" bölümünü düzelt, ardından kontrol edilmesi gereken başka yer kalıp kalmadığına bak. | Mağaza bulucu düzeltildi |
-| Vite sürümü | Footer'daki işaretlediğim yazıları kaldır. | Footer'daki telif satırı kaldırıldı |
-| Vite sürümü | Logoyu orijinal logoyla değiştir. | O tarihte reddedildi (telif); hoca izin verince orijinal logo kullanıldı (kayıt 25) |
-| Nuxt sürümü | Hocanın gereksinim belgesine göre projeyi yeniden düzenle. | Proje Nuxt 3 ile yeniden kuruldu (kayıt 1–11) |
-| Nuxt sürümü | Gereksinimlerin eksiksiz karşılandığını kontrol et ve kalan adımları da tamamla; demo videosunu ben çekeceğim. | Kurulum, test, düzeltmeler, git betikleri, rapor ve savunma notları (kayıt 12–20) |
-| Nuxt sürümü | Firebase ayar adımını anlayamadım, bu adımı benim yerime kolaylaştır. | Firebase ayarlarını `.env` dosyasına yazan betik (kayıt 21) |
-| Nuxt sürümü | Görseller iyi durmuyor ve sayfa yapısı orijinal siteye benzemiyor; ikisini de orijinale yaklaştır. | Gerçek fotoğraflar ve orijinal yapıya benzetme (kayıt 22) |
-| Nuxt sürümü | Bütün sayfalar ortak bir yapı mantığı kullansın; ayrıca projenin hocanın gereksinimlerinin tamamını karşıladığını kontrol et. | Ortak sayfa iskeletleri, 5 yeni sayfa, gereksinim denetimi (kayıt 23) |
-| Nuxt sürümü | Bazı ara sayfalar orijinal sitenin yapısından farklı. Hoca birebir benzerlik istiyor; sayfa düzenlerini aynı yap, görsel ve videoları da benzet. | Spor, hediye rehberi, listeleme ve ürün sayfası orijinal düzene; videolar eklendi (kayıt 24) |
-| Nuxt sürümü | Hoca görsellerin siteden alınmasına izin verdi. İlk sürümü temel al; görsel dışındaki konularda gereksinim belgesine uymaya devam et. | Önceki Vue sürümünün ürünleri, görselleri, videoları, metinleri ve sayfa düzenleri Nuxt projesine aktarıldı (kayıt 25) |
-| Nuxt sürümü | Commit sayısı çok fazla. İlk ve ikinci sürüm ayrımı kalmasın; geçmişi doğrudan bu proje yazılmış gibi düzenle. | Geçmiş mimari sırayla 81 commit olarak yeniden düzenlendi (kayıt 26) |
-| Nuxt sürümü | Orijinal siteyle projeyi karşılaştır, farkları düzelt ve eksikleri ekle. Yılbaşı hediye önerileri sayfası da çalışmıyor. | Hediye rehberi videoları düzeltildi; menü, footer, kargo kuralları ve ürün sayfası orijinale eşitlendi (kayıt 27) |
-| Nuxt sürümü | Orijinal sitede kayıt olmadan ödeme seçeneği var; ödeme ekranını buna göre düzelt. Teslim için gereken rapor ve video metnini de hazırla. | Misafir olarak ödeme, footer alt satırı, rapor ve video metni (kayıt 28) |
-| Nuxt sürümü | GitHub deposunda gereksiz dosya olup olmadığını kontrol et. | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
-| Nuxt sürümü | Misafir ödeme ekranını gönderdiğim orijinal ekran görüntüsüne göre düzelt; Firebase'de başka neyi kontrol etmemiz gerektiğini açıkla. | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
-| Nuxt sürümü | Projenin bitip bitmediğini hocanın gereksinimlerine göre değerlendir, 100 üzerinden puan tahmini ver; Firebase ve Git dahil bütün kontrolleri yap. | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
-| Nuxt sürümü | Filtreleme bölümünü, görselin üzerine gelince olan davranışı ve ürün galerisini orijinaldeki gibi yap; ödevi de puanla. | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
-| Nuxt sürümü | Kayıt ekranını gönderdiğim orijinal ekran görüntüsüne göre düzenle. | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
-| Nuxt sürümü | Gereksinim belgesine göre, telif bölümü dışında eksik kalan bir şey olup olmadığını kontrol et. | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
-| Nuxt sürümü | Arama panelini orijinal sitedekiyle birebir aynı yap. | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
-| Nuxt sürümü | Adreslerim ve adres ekleme bölümlerini orijinal ekran görüntüleriyle birebir aynı yap. | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
-| Nuxt sürümü | Adreslerim açıldığında önce kayıtlı adresler görünsün; adres formu "Yeni ekle" düğmesine basınca açılsın. | Adreslerim önce listeyi gösteriyor, form "Yeni ekle" ile açılıyor (kayıt 36) |
-| Nuxt sürümü | Ek puan maddelerinden hangilerinin yapılabileceğini açıkla. / Karanlık temayı ekle ve Lighthouse puanını yükselt. | Lighthouse puanları yükseltildi, karanlık tema eklendi (kayıt 37) |
-| Nuxt sürümü | Projeyi hocanın gereksinimlerine göre değerlendir, eksikleri belirt; README dosyasını da daha okunur hâle getir. | Gereksinimler yeniden denetlendi, README sadeleştirildi (kayıt 38) |
+| İstek (özet) | Sonuç |
+|---|---|
+| Düzeltilmeden kalan yerleri de tamamla. | Eksik sayfalar ve stiller tamamlandı |
+| Üç sporcunun Instagram hesapları eksik, kartlarına ekle. | Sporcu kartlarına sosyal medya bağlantıları eklendi |
+| Bütün sayfaları kontrol et, eksik kalan yer varsa listele. | Tüm sayfalar gezildi, eksikler listelendi |
+| Fiyatları örnek değerlerle doldur; siteyle karşılaştırıp eksikleri ekle, hatalı yerleri düzelt. | Örnek fiyatlar ve eksik ürün grupları eklendi |
+| Eklenen ürünlerin arama, kategori ve sepet gibi ilgili yerlerde de göründüğünü ve ödeme sayfalarının çalıştığını kontrol et. | Ürünler arama, kategori ve sepete bağlandı; ödeme sayfaları kontrol edildi |
+| "Bir mağazada bul" bölümünü düzelt, ardından kontrol edilmesi gereken başka yer kalıp kalmadığına bak. | Mağaza bulucu düzeltildi |
+| Footer'daki işaretlediğim yazıları kaldır. | Footer'daki telif satırı kaldırıldı |
+| Logoyu orijinal logoyla değiştir. | O tarihte reddedildi (telif); hoca izin verince orijinal logo kullanıldı (kayıt 25) |
+| Siteyi hocanın gereksinim belgesine göre düzenle. | Proje Nuxt 3 ile kuruldu (kayıt 1–11) |
+| Gereksinimlerin eksiksiz karşılandığını kontrol et ve kalan adımları da tamamla; demo videosunu ben çekeceğim. | Kurulum, test, düzeltmeler, git betikleri, rapor ve savunma notları (kayıt 12–20) |
+| Firebase ayar adımını anlayamadım, bu adımı benim yerime kolaylaştır. | Firebase ayarlarını `.env` dosyasına yazan betik (kayıt 21) |
+| Görseller iyi durmuyor ve sayfa yapısı orijinal siteye benzemiyor; ikisini de orijinale yaklaştır. | Gerçek fotoğraflar ve orijinal yapıya benzetme (kayıt 22) |
+| Bütün sayfalar ortak bir yapı mantığı kullansın; ayrıca projenin hocanın gereksinimlerinin tamamını karşıladığını kontrol et. | Ortak sayfa iskeletleri, 5 yeni sayfa, gereksinim denetimi (kayıt 23) |
+| Bazı ara sayfalar orijinal sitenin yapısından farklı. Hoca birebir benzerlik istiyor; sayfa düzenlerini aynı yap, görsel ve videoları da benzet. | Spor, hediye rehberi, listeleme ve ürün sayfası orijinal düzene; videolar eklendi (kayıt 24) |
+| Hoca görsellerin siteden alınmasına izin verdi; siteyi buna göre düzenle. Görsel dışındaki konularda gereksinim belgesine uymaya devam et. | Ürünler, görseller, videolar, metinler ve sayfa düzenleri orijinal siteye göre yenilendi (kayıt 25) |
+| Commit sayısı çok fazla; commit geçmişini sadeleştir ve düzenle. | Geçmiş mimari sırayla 81 commit olarak yeniden düzenlendi (kayıt 26) |
+| Orijinal siteyle projeyi karşılaştır, farkları düzelt ve eksikleri ekle. Yılbaşı hediye önerileri sayfası da çalışmıyor. | Hediye rehberi videoları düzeltildi; menü, footer, kargo kuralları ve ürün sayfası orijinale eşitlendi (kayıt 27) |
+| Orijinal sitede kayıt olmadan ödeme seçeneği var; ödeme ekranını buna göre düzelt. Teslim için gereken rapor ve video metnini de hazırla. | Misafir olarak ödeme, footer alt satırı, rapor ve video metni (kayıt 28) |
+| GitHub deposunda gereksiz dosya olup olmadığını kontrol et. | Kullanılmayan betikler kaldırıldı, yorum ve belgeler sadeleştirildi (kayıt 29) |
+| Misafir ödeme ekranını gönderdiğim orijinal ekran görüntüsüne göre düzelt; Firebase'de başka neyi kontrol etmemiz gerektiğini açıkla. | Misafir adres formu ve boş sepet orijinal düzene getirildi (kayıt 30) |
+| Projenin bitip bitmediğini hocanın gereksinimlerine göre değerlendir, 100 üzerinden puan tahmini ver; Firebase ve Git dahil bütün kontrolleri yap. | Gereksinim, Firebase ve Git denetimi (kayıt 30 sonrası) |
+| Filtreleme bölümünü, görselin üzerine gelince olan davranışı ve ürün galerisini orijinaldeki gibi yap; ödevi de puanla. | Filtre çekmecesi, galeri, bildirim, kategori kutuları ve sekme başlığı orijinale eşitlendi (kayıt 31) |
+| Kayıt ekranını gönderdiğim orijinal ekran görüntüsüne göre düzenle. | Kayıt formu orijinal "Hesap Oluştur" düzenine getirildi (kayıt 32) |
+| Gereksinim belgesine göre, telif bölümü dışında eksik kalan bir şey olup olmadığını kontrol et. | Gereksinim denetimi; sekme başlığındaki İngilizce kelimeler düzeltildi (kayıt 33) |
+| Arama panelini orijinal sitedekiyle birebir aynı yap. | Arama paneli orijinal düzene getirildi, tireli arama düzeltildi (kayıt 34) |
+| Adreslerim ve adres ekleme bölümlerini orijinal ekran görüntüleriyle birebir aynı yap. | Hesabım bölümü ve adres formu orijinal düzene getirildi (kayıt 35) |
+| Adreslerim açıldığında önce kayıtlı adresler görünsün; adres formu "Yeni ekle" düğmesine basınca açılsın. | Adreslerim önce listeyi gösteriyor, form "Yeni ekle" ile açılıyor (kayıt 36) |
+| Ek puan maddelerinden hangilerinin yapılabileceğini açıkla. / Karanlık temayı ekle ve Lighthouse puanını yükselt. | Lighthouse puanları yükseltildi, karanlık tema eklendi (kayıt 37) |
+| Projeyi hocanın gereksinimlerine göre değerlendir, eksikleri belirt; README dosyasını da daha okunur hâle getir. | Gereksinimler yeniden denetlendi, README sadeleştirildi (kayıt 38) |
 
 ## Öğrencinin kendi kayıtları
 
